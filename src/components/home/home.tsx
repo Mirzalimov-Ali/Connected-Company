@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import Navbar from './navbar'
-import { AdBox, AdContainer, AdWrapper, AllAplicationsButton, Applied, Chart, ChartData, ChartDataBox, ChartDataDiv, ChartDataLineOne, ChartDataLineTwo, ChartDataMiniDiv, ChartWrapper, Company, HomeWrapper, JobDesc, JobDiv, JobH1, JobLine, JobMidLine, JobOpen, JobStatistic, JobStatisticRight, JobStatistics, JobStatisticsHeader, JobStatisticsHeaderLeft, JobStatisticsLeft, JobStatisticsRight, JobTitle, Line, PostBox, PostDescription, Postings, PostingsWrapper, PostLineDiv, PostLineOne, PostLineThree, PostName, Procent, SavedContainer, SavedItem, SavedItemBottom, SavedItemTop, SavedWorkTitle, StatusBox, StatusContainer, StatusContainerLeft, StatusContainerRight, StatusH1, StatusImgWrapper, StatusP, Summary, Tablist, TabsText, UserNumber, WelcomeBox, WelcomeBoxButton, WelcomeBoxLeft, WelcomeLeftText } from './style'
+import { AdBox, AdContainer, AdImg, AdWrapper, AllAplicationsButton, Applied, Chart, ChartColorData, ChartData, ChartDataBox, ChartDataDiv, ChartDataLineOne, ChartDataLineTwo, ChartDataMiniDiv, ChartDate, ChartWrapper, ColorLine, ColorMiniDiv, Company, HomeWrapper, JobDesc, JobDiv, JobH1, JobLine, JobMidLine, JobOpen, JobStatistic, JobStatisticRight, JobStatistics, JobStatisticsHeader, JobStatisticsHeaderLeft, JobStatisticsLeft, JobStatisticsRight, JobTitle, Line, PostBox, PostDescription, Postings, PostingsDiv, PostingsWrapper, PostLineDiv, PostLineOne, PostLineThree, PostName, Procent, SavedContainer, SavedItem, SavedItemBottom, SavedItemTop, SavedWorkTitle, StatusBox, StatusContainer, StatusContainerLeft, StatusContainerRight, StatusH1, StatusImgWrapper, StatusP, Summary, Tablist, TabsText, UserNumber, WelcomeBox, WelcomeBoxButton, WelcomeBoxLeft, WelcomeLeftText, WelcomeRight } from './style'
 import { Link } from 'react-router-dom'
 import JobStatisticsChart from './jobStatisticsChart';
 
@@ -12,6 +12,13 @@ import womens from "../../assets/womens-img.png";
 import userImg1 from "../../assets/user-icon1.png";
 import userImg2 from "../../assets/user-icon2.png";
 import userImg3 from "../../assets/user-icon3.png";
+
+import manImage from '../../assets/man.svg'
+
+const getRandomColor = () => {
+  const colors = ['#AFBCFF', '#FECFF9', '#CDE8BF', '#FFECA7', '#D2C7DE', '#BDE3F6'];
+  return colors[Math.floor(Math.random() * colors.length)];
+};
 
 function Home() {
   const [ statistics, setStatistics ] = useState<string>("week");
@@ -29,19 +36,20 @@ function Home() {
               <WelcomeLeftText>“ Hello, <span>URconnection</span>, Welcome!</WelcomeLeftText>
               <WelcomeBoxButton><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 17V7M7 12H17" stroke="#6E86FF" stroke-width="1.5" stroke-linecap="round"/></svg>Create new job listing</WelcomeBoxButton>
             </WelcomeBoxLeft>
+            <WelcomeRight src={manImage} alt="" />
           </WelcomeBox>
         </HomeWrapper>
 
         <PostingsWrapper> 
           <Link to={"/postings"} style={{textDecoration: "none"}}>
-            <div style={{display: "flex"}}>
+            <PostingsDiv>
               <h2>View all postings</h2>
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none"><path d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/></svg>
-            </div>
+            </PostingsDiv>
           </Link>
 
           <Postings>
-            <PostBox>
+            <PostBox borderColor={getRandomColor()}>
               <PostLineOne>
                 <div style={{display: "flex", alignItems: "center", gap: "15px"}}>
                   <div style={{display:"flex", justifyContent: "center", alignItems: 'center'}}><svg xmlns="http://www.w3.org/2000/svg" width="37" height="40" viewBox="0 0 37 40" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M13.9844 3.33333C13.9844 1.49238 15.4564 0 17.2723 0C20.7044 0 24.0771 0.907734 27.0572 2.63353C30.0373 4.35933 32.5218 6.84347 34.2652 9.84057C36.0086 12.8377 36.9506 16.244 36.9981 19.7231C37.0456 23.2022 36.197 26.6337 34.5361 29.6786C32.8752 32.7235 30.4595 35.2764 27.5277 37.0852C24.5958 38.894 21.2492 39.896 17.8185 39.9923C14.3877 40.0887 10.9915 39.2759 7.96541 37.6344C4.93929 35.993 2.38793 33.5795 0.563367 30.6325C-0.401998 29.0732 0.0622274 27.0158 1.60024 26.0371C3.13826 25.0584 5.16765 25.5291 6.13301 27.0883C7.34939 29.053 9.0503 30.662 11.0677 31.7563C13.0851 32.8506 15.3492 33.3924 17.6364 33.3282C19.9236 33.264 22.1546 32.596 24.1092 31.3901C26.0638 30.1843 27.6743 28.4823 28.7815 26.4524C29.8888 24.4225 30.4545 22.1348 30.4228 19.8154C30.3911 17.496 29.7632 15.2251 28.6009 13.227C27.4386 11.229 25.7823 9.57288 23.7956 8.42235C21.8088 7.27182 19.5603 6.66667 17.2723 6.66667C15.4564 6.66667 13.9844 5.17428 13.9844 3.33333Z" fill="#9322C8"/></svg><Procent style={{position: "absolute"}}>67%</Procent></div>
@@ -68,7 +76,7 @@ function Home() {
               </AllAplicationsButton>
             </PostBox>
 
-            <PostBox>
+            <PostBox borderColor={getRandomColor()}>
               <PostLineOne>
                 <div style={{display: "flex", alignItems: "center", gap: "15px"}}>
                   <div style={{display:"flex", justifyContent: "center", alignItems: 'center'}}><svg xmlns="http://www.w3.org/2000/svg" width="37" height="40" viewBox="0 0 37 40" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M13.9844 3.33333C13.9844 1.49238 15.4564 0 17.2723 0C20.7044 0 24.0771 0.907734 27.0572 2.63353C30.0373 4.35933 32.5218 6.84347 34.2652 9.84057C36.0086 12.8377 36.9506 16.244 36.9981 19.7231C37.0456 23.2022 36.197 26.6337 34.5361 29.6786C32.8752 32.7235 30.4595 35.2764 27.5277 37.0852C24.5958 38.894 21.2492 39.896 17.8185 39.9923C14.3877 40.0887 10.9915 39.2759 7.96541 37.6344C4.93929 35.993 2.38793 33.5795 0.563367 30.6325C-0.401998 29.0732 0.0622274 27.0158 1.60024 26.0371C3.13826 25.0584 5.16765 25.5291 6.13301 27.0883C7.34939 29.053 9.0503 30.662 11.0677 31.7563C13.0851 32.8506 15.3492 33.3924 17.6364 33.3282C19.9236 33.264 22.1546 32.596 24.1092 31.3901C26.0638 30.1843 27.6743 28.4823 28.7815 26.4524C29.8888 24.4225 30.4545 22.1348 30.4228 19.8154C30.3911 17.496 29.7632 15.2251 28.6009 13.227C27.4386 11.229 25.7823 9.57288 23.7956 8.42235C21.8088 7.27182 19.5603 6.66667 17.2723 6.66667C15.4564 6.66667 13.9844 5.17428 13.9844 3.33333Z" fill="#9322C8"/></svg><Procent style={{position: "absolute"}}>67%</Procent></div>
@@ -92,7 +100,7 @@ function Home() {
   <path d="M14 7L19 12L14 17" stroke="#161C1C" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div></AllAplicationsButton>
             </PostBox>
-            <PostBox>
+            <PostBox borderColor={getRandomColor()}>
               <PostLineOne>
                 <div style={{display: "flex", alignItems: "center", gap: "15px"}}>
                   <div style={{display:"flex", justifyContent: "center", alignItems: 'center'}}><svg xmlns="http://www.w3.org/2000/svg" width="37" height="40" viewBox="0 0 37 40" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M13.9844 3.33333C13.9844 1.49238 15.4564 0 17.2723 0C20.7044 0 24.0771 0.907734 27.0572 2.63353C30.0373 4.35933 32.5218 6.84347 34.2652 9.84057C36.0086 12.8377 36.9506 16.244 36.9981 19.7231C37.0456 23.2022 36.197 26.6337 34.5361 29.6786C32.8752 32.7235 30.4595 35.2764 27.5277 37.0852C24.5958 38.894 21.2492 39.896 17.8185 39.9923C14.3877 40.0887 10.9915 39.2759 7.96541 37.6344C4.93929 35.993 2.38793 33.5795 0.563367 30.6325C-0.401998 29.0732 0.0622274 27.0158 1.60024 26.0371C3.13826 25.0584 5.16765 25.5291 6.13301 27.0883C7.34939 29.053 9.0503 30.662 11.0677 31.7563C13.0851 32.8506 15.3492 33.3924 17.6364 33.3282C19.9236 33.264 22.1546 32.596 24.1092 31.3901C26.0638 30.1843 27.6743 28.4823 28.7815 26.4524C29.8888 24.4225 30.4545 22.1348 30.4228 19.8154C30.3911 17.496 29.7632 15.2251 28.6009 13.227C27.4386 11.229 25.7823 9.57288 23.7956 8.42235C21.8088 7.27182 19.5603 6.66667 17.2723 6.66667C15.4564 6.66667 13.9844 5.17428 13.9844 3.33333Z" fill="#9322C8"/></svg><Procent style={{position: "absolute"}}>67%</Procent></div>
@@ -155,7 +163,29 @@ function Home() {
             <Line/>
             <ChartWrapper>
               <Chart>
-                <JobStatisticsChart/>
+                <div style={{display: "flex", flexDirection:"column", alignItems: "center", marginLeft: "-55px"}}>
+                  <JobStatisticsChart />
+                  <ChartDate>
+                    <p>Mon</p>
+                    <p>Tue</p>
+                    <p>Wed</p>
+                    <p>Thu</p>
+                    <p>Fri</p>
+                    <p>Sat</p>
+                    <p>Sun</p>
+                  </ChartDate>
+                </div>
+                
+                <ChartColorData>
+                  <div>
+                    <span style={{background: "#E3D3FB"}}/>
+                    <p>Job View</p>
+                  </div>
+                  <div>
+                    <span style={{background: "#C4DFDD"}}/>
+                    <p>Job Applied</p>
+                  </div>
+                </ChartColorData>
               </Chart>
               <ChartData>
                 <ChartDataBox>
@@ -238,10 +268,37 @@ function Home() {
                 <JobMidLine style={{width: "20px", background: "#FFB836"}}/>
                 <JobMidLine style={{width: "16px", background: "#FF6550"}}/>
               </JobLine>
+              <ColorLine>
+                <div style={{width: "150px"}}>
+                  <ColorMiniDiv style={{background: "#9C88FF"}}/>
+                  <p>Full Time : <span>45</span></p>
+                </div>
+                <div>
+                  <ColorMiniDiv style={{background: "#FFB836"}}/>
+                  <p>Internship : <span>32</span></p>
+                </div>
+              </ColorLine>
+              <ColorLine>
+                <div style={{width: "150px"}}>
+                  <ColorMiniDiv style={{background: "#6ECDB3"}}/>
+                  <p>Part-Time : <span>24</span></p>
+                </div>
+                <div>
+                  <ColorMiniDiv style={{background: "#FF6550"}}/>
+                  <p>Contract : <span>30</span></p>
+                </div>
+              </ColorLine>
+              <ColorLine>
+                <div style={{width: "150px"}}>
+                  <ColorMiniDiv style={{background: "#26A4FF"}}/>
+                  <p>Remote : <span>22</span></p>
+                </div>
+              </ColorLine>
             </Summary>
           </JobStatisticRight>
         </JobStatistics>
         
+        {/* Status */}
         <StatusContainer>
           <StatusContainerLeft>
             <StatusH1>Recruitment status</StatusH1>
@@ -259,6 +316,7 @@ function Home() {
           </StatusContainerRight>
         </StatusContainer>
 
+        {/* Ad */}
         <AdContainer>
           <h1>Hiring Foreign employees is incredibly simple with Connected!</h1>
           <div style={{display:"flex", alignItems:"center", gap:"11px"}}>
@@ -279,7 +337,7 @@ function Home() {
                 <p>Follow simple steps, you will post a job so easy and fast</p>
               </AdBox>
             </AdWrapper>
-            <img src={womens} alt=""  style={{position:"relative", top:"-30px"}}/>
+            <AdImg src={womens} alt="" />
           </div>
         </AdContainer>
 
@@ -288,13 +346,13 @@ function Home() {
           <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
               <SavedWorkTitle>
                 <p>Saved Workers</p>
-                <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g id="ic:round-navigate-next">
-                <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
-                </g>
+                  <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g id="ic:round-navigate-next">
+                  <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
+                  </g>
                 </svg>
               </SavedWorkTitle>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg1} alt="" />
@@ -329,7 +387,7 @@ function Home() {
                 </div>
               </SavedItemBottom>
             </SavedItem>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg2} alt="" />
@@ -364,7 +422,7 @@ function Home() {
                 </div>
               </SavedItemBottom>
             </SavedItem>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg3} alt="" />
@@ -399,7 +457,7 @@ function Home() {
                 </div>
               </SavedItemBottom>
             </SavedItem>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg1} alt="" />
@@ -446,7 +504,7 @@ function Home() {
                 </g>
                 </svg>
               </SavedWorkTitle>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg1} alt="" />
@@ -481,7 +539,7 @@ function Home() {
                 </div>
               </SavedItemBottom>
             </SavedItem>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg2} alt="" />
@@ -516,7 +574,7 @@ function Home() {
                 </div>
               </SavedItemBottom>
             </SavedItem>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg3} alt="" />
@@ -551,7 +609,7 @@ function Home() {
                 </div>
               </SavedItemBottom>
             </SavedItem>
-            <SavedItem>
+            <SavedItem borderColor={getRandomColor()}>
               <SavedItemTop>
                 <div style={{display:"flex", gap:"22px", }}>
                   <img src={userImg1} alt="" />

@@ -40,13 +40,13 @@ function Navbar() {
                             </Menu>
                         </Dropdown>
                         <Link
-                            to={'/sign-up'}
+                            to={'/profile'}
                             style={{textDecoration: 'none'}}
                         >
                             <NavbarLink>Profile</NavbarLink>
                         </Link>
                         <Link
-                            to={'/employer'}
+                            to={'/employee'}
                             style={{textDecoration: 'none'}}
                         >
                             <NavbarLink>For Employee    </NavbarLink>

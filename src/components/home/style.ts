@@ -71,11 +71,15 @@ export const WelcomeBox = styled.div`
     height: 300px;
     border-radius: 8px;
     border: 1px solid var(--shadow-gray, rgba(20, 20, 20, 0.05));
-    background: #AFBCFF;
-    box-shadow: var(--sds-size-depth-0) var(--sds-size-depth-400) var(--sds-size-depth-400) var(--sds-size-depth-negative-200) var(--sds-color-black-200), var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-100) var(--sds-color-black-100);
+    background: #E3D3FB;
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.18);
 
     margin-top: 40px;
     padding: 35px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 `
 
 export const WelcomeBoxLeft = styled.div`
@@ -99,9 +103,11 @@ export const WelcomeBoxButton = styled.button`
     font-size: 18px;
     border: none;
     cursor: pointer;
+    transition: 0.2s ease;
 
     &:hover {
-        background: gainsboro;
+        transform: scale(1.05);
+        transition: 0.5s ease;
     }
 `
 
@@ -117,11 +123,21 @@ export const WelcomeLeftText = styled.div`
     }
 `
 
-export const WelcomeRight = styled.div`
+export const WelcomeRight = styled.img`
+    animation: ManImg 2s ease-in-out infinite;
 
+    @keyframes ManImg {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0); }
+    }
 `
 
 // view all postings
+
+interface CardProps {
+    borderColor: string;
+}
 
 export const PostingsWrapper = styled.div`
     display: flex;
@@ -142,22 +158,74 @@ export const PostingsWrapper = styled.div`
     }
 `
 
+export const PostingsDiv = styled.div`
+    display: flex;
+    align-items: center;
+    h2 {
+        transition: 0.5s;
+    }
+    h2:hover {
+        margin-right: 30px;
+        transition: 0.7s;
+        color: #9322C8;
+    }
+`
+
 export const Postings = styled.div`
     display: flex;
     gap: 20px;
 `
 
-export const PostBox = styled.div`
-    display: flex;
+export const PostBox = styled.div<CardProps>`
+    position: relative;
     width: 360px;
-    padding: 39px 21px 22px 21px;
-    justify-content: center;
-    flex-direction: column;
+    height: 328px;
     border-radius: 14px;
-    background: #FFF;
+    border: 1px solid rgba(20, 20, 20, 0.05);
+    background: #fff;
+    padding: 39px 21px 22px 21px;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
+    cursor: default;
+    transition: all 0.2s;
+    border: 2.5px solid transparent;
 
-    /* Drop Shadow/300 */
-    box-shadow: var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-025) var(--sds-color-black-200), var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-025) var(--sds-color-black-100);
+    &:hover {
+        transform: scale(1.05);
+        animation: borderAnimation 0.5s linear forwards;
+    }
+
+    @keyframes borderAnimation {
+        0% {
+            border-top-color: transparent;
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        25% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        50% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        75% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: transparent;
+        }
+        100% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: ${props => props.borderColor};
+        }
+    }
 `
 
 export const PostLineOne = styled.div`
@@ -260,9 +328,16 @@ export const AllAplicationsButton = styled.button`
     margin-top: 42px;
 
     position: relative;
-    &:hover {
-        background: lightblue;
+
+    
+    &:hover{
+        transform: translateY(0);
+        background: linear-gradient(to left, #ceb6f369 5%, #8f56e5 90%);  
+        box-shadow: 5px 0px 10px 0px #00000021;
+        transition: 0.3s;
+        gap: 60px;
     }
+
 `
 
 // Recruitment status
@@ -389,6 +464,16 @@ export const AdBox = styled.div`
     }
 `
 
+export const AdImg = styled.img`
+    animation: Womens 2s ease-in-out infinite;
+
+    @keyframes Womens {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0); }
+    }
+`
+
 export const JobStatistics = styled.div`
     display: flex;
     /* width: 1110px;
@@ -500,12 +585,55 @@ export const TabsText = styled.p<{isActive: boolean}>`
 export const ChartWrapper = styled.div`
     display: flex;
     align-items: center;
-    gap: 40px;
+    justify-content: space-between;
     margin-top: 45px;
 `
 
 export const Chart = styled.div`
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+`
 
+export const ChartDate = styled.div`
+    display: flex;
+    width: 313px;
+    justify-content: space-between;
+    margin-top: -50px;
+    p {
+        color: var(--Neutrals-60, #7C8493);
+
+        font-family: 'Epilogue';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+    }
+`
+
+export const ChartColorData = styled.div`
+    display: flex;
+    gap: 29px;
+    margin-top: 8px;
+    div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    span {
+        width: 16px;
+        height: 16px;
+        border-radius: 3px;
+    }
+    p {
+        color: var(--Neutrals-60, #7C8493);
+        text-align: center;
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 25.6px */
+    }
 `
 
 
@@ -666,6 +794,41 @@ export const JobLine = styled.div`
     margin: 8px 0 24px 0;
 `
 
+export const ColorLine = styled.div`
+    display: flex;
+    align-items: center;
+    /* width: 270px; */
+    /* justify-content: space-between; */
+    div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        p {
+            color: var(--Neutrals-60, #7C8493);
+            font-family: 'Pretendard-Regular';
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 160%; /* 25.6px */
+        }
+        span {
+            color: var(--Neutrals-100, #25324B);
+            font-family: 'Pretendard-Regular';
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 160%;
+        }
+    }
+`
+
+export const ColorMiniDiv = styled.div`
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+`
+
+
 export const JobMidLine = styled.div`
     height: 100%;
 `
@@ -686,13 +849,65 @@ export const SavedContainer = styled.div`
     margin-bottom: 189px;
     font-family: 'Pretendard-Regular';
 `
-export const SavedItem = styled.div`
+export const SavedItem = styled.div<CardProps>`
     padding: 18px 0px 30px 16px;
     background: white;
     box-shadow: 0px 16px 16px -8px rgba(12, 12, 13, 0.1);
     border-radius: 14px;
     width: 508px;
     cursor: pointer;
+    transition: all 0.2s;
+    border: 2.5px solid transparent; 
+
+    /* position: relative;
+    width: 318px;
+    height: 328px;
+    border-radius: 14px;
+    border: 1px solid rgba(20, 20, 20, 0.05);
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 2.5px solid transparent; */
+
+    &:hover {
+        transform: scale(1.05);
+        animation: borderAnimation 0.5s linear forwards;
+    }
+
+    @keyframes borderAnimation {
+        0% {
+            border-top-color: transparent;
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        25% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        50% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        75% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: transparent;
+        }
+        100% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: ${props => props.borderColor};
+        }
+    }
 `
 export const SavedWorkTitle = styled.div`
     display: flex;
@@ -705,6 +920,13 @@ export const SavedWorkTitle = styled.div`
         font-size: 24px;
         font-weight: 500;
         font-style: normal;
+        transition: 0.2s;
+    }
+    p:hover {
+        margin-right: 20px;
+        transition: 0.5s;
+        color: #be9cf3;
+        cursor: pointer;
     }
 `
 

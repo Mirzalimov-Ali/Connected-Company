@@ -5,8 +5,8 @@ export default function JobStatisticsChart() {
   return (
     <BarChart
       series={[
-        { data: [4, 2, 5, 4, 1], stack: 'A', label: 'Job View' },
-        { data: [2, 8, 1, 3, 1], stack: 'A', label: 'Job Applied' },
+        { data: [8, 10, 3, 15, 4, 3, 7], stack: 'A', label: 'Job View' },
+        { data: [8, 2, 9, 3, 10, 4, 1], stack: 'A', label: 'Job Applied' },
       ]}
       barLabel={(item, context) => {
         if ((item.value ?? 0) > 10) {
