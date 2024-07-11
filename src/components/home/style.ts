@@ -1,0 +1,867 @@
+import { stepLabelClasses } from "@mui/material";
+import styled from "styled-components";
+
+export const NavbarContainer = styled.div`
+    position: fixed;
+    width: 100%;
+    /* height: 139px; */
+    /* padding: 21px 0px 0px 0px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.25);
+    background-color: #fff;
+    z-index: 99999;
+`
+
+export const NavbarCenterContainer = styled.div`
+    display: flex;
+    justify-content: center;
+    width: 1110px;
+    padding: 21px 0px 16px 0px;
+`
+
+export const SectionContainer = styled.div`
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    Link{
+        color: #000;
+    }
+    
+`
+
+export const NavbarLink = styled.div`
+    color: #000;
+    font-family: 'Pretendard-Regular';
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+`
+
+export const Language = styled.div`
+    display: flex;
+    color: #6E86FF;
+    font-family: 'Pretendard-Regular';
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+`
+
+export const NavbarLine = styled.div`
+    width: 1110px;
+    height: 1px;
+    background-color: #BFBFBFE5;
+`
+
+// Home
+export const HomeWrapper = styled.div`
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+`
+
+
+export const WelcomeBox = styled.div`
+    width: 1120px;
+    height: 300px;
+    border-radius: 8px;
+    border: 1px solid var(--shadow-gray, rgba(20, 20, 20, 0.05));
+    background: #AFBCFF;
+    box-shadow: var(--sds-size-depth-0) var(--sds-size-depth-400) var(--sds-size-depth-400) var(--sds-size-depth-negative-200) var(--sds-color-black-200), var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-100) var(--sds-color-black-100);
+
+    margin-top: 40px;
+    padding: 35px;
+`
+
+export const WelcomeBoxLeft = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+    margin-top: 80px;
+`
+
+export const WelcomeBoxButton = styled.button`
+    display: flex;
+    width: 269px;
+    height: 52px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 8px;
+    background: var(--button-white, linear-gradient(90deg, #FDFBFB 0%, #EBEDEE 100%));
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.10);
+    color: #6E86FF;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        background: gainsboro;
+    }
+`
+
+export const WelcomeLeftText = styled.div`
+    color: var(--black-main, #161C1C);
+    font-family: 'Pretendard-Regular';
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    span {
+        font-weight: 600;
+    }
+`
+
+export const WelcomeRight = styled.div`
+
+`
+
+// view all postings
+
+export const PostingsWrapper = styled.div`
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    /* width: 1110px; */
+    padding-top: 100px;
+    /* margin: auto; */
+    gap: 25px;
+    h2 {
+        color: #000;
+        font-family: "Pretendard-Regular";
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500; 
+        line-height: normal;
+        text-align: start;
+    }
+`
+
+export const Postings = styled.div`
+    display: flex;
+    gap: 20px;
+`
+
+export const PostBox = styled.div`
+    display: flex;
+    width: 360px;
+    padding: 39px 21px 22px 21px;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 14px;
+    background: #FFF;
+
+    /* Drop Shadow/300 */
+    box-shadow: var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-025) var(--sds-color-black-200), var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-025) var(--sds-color-black-100);
+`
+
+export const PostLineOne = styled.div`
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+`
+
+export const Procent = styled.p`
+    color: #9322C8;
+    font-family: 'Pretendard-Regular';
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 100%; /* 10px */
+    letter-spacing: 0.2px;
+`
+
+export const PostName = styled.p`
+    color: #161C1C;
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px; /* 150% */
+    letter-spacing: 0.32px;
+`
+
+export const Company = styled.p`
+    color: var(--gray-light, #7D7D7D);
+    font-family: 'Pretendard-Regular';
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px; /* 166.667% */
+    letter-spacing: 0.24px;
+`
+
+export const UserNumber = styled.p`
+    display: flex;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    background: #E3D3FB;
+`
+
+export const PostDescription = styled.p`
+    color: var(--gray-basic, #6C6C6C);
+    font-family: 'Pretendard-Regular';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 22px; /* 157.143% */
+    letter-spacing: 0.28px;
+    margin: 24px 0;
+`
+
+export const PostLineThree = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 18px;
+`
+
+export const PostLineDiv = styled.div`
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    p {
+        color: #7D7D7D;
+        font-family: 'Pretendard-Regular';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 20px; /* 111.111% */
+        letter-spacing: 0.36px;
+    }
+`
+
+export const AllAplicationsButton = styled.button`
+    display: flex;
+    width: 318px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    color: #161C1C;
+    font-family: 'Pretendard-Regular';
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%; /* 18px */
+    text-transform: capitalize;
+    border-radius: 8px;
+    background: #E3D3FB;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.10);
+    border: none;
+    cursor: pointer;
+    margin-top: 42px;
+
+    position: relative;
+    &:hover {
+        background: lightblue;
+    }
+`
+
+// Recruitment status
+export const StatusContainer = styled.div`
+    display: flex;
+    width: 1120px;
+    padding: 37px 35px;
+    justify-content: space-between;
+    border-radius: 14px;
+    background: #CFE4FF;
+    margin-top: 100px;
+`
+
+export const StatusContainerLeft = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+`
+
+export const StatusH1 = styled.h1`
+    color: #161C1C;
+    font-family: 'Pretendard-Regular';
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+`
+
+export const StatusP = styled.p`
+    color: #000;
+    font-family: 'Pretendard-Regular';
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 224px;
+`
+
+export const StatusContainerRight = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+`
+
+export const StatusBox = styled.div`
+    display: flex;
+    height: 52px;
+    padding: 10px 15px;
+    align-items: center;
+    /* justify-content: center; */
+    border-radius: 8px;
+    background: #FFF;
+    color: #000;
+    text-align: right;
+    font-family: 'Pretendard-Regular';
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 28.8px */
+`
+
+export const StatusImgWrapper = styled.div`
+    width: 30px;
+    height: 30px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+`
+
+// Ad
+export const AdContainer = styled.div`
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+
+    h1 {
+        color: #000;
+        font-family: 'Pretendard-Regular';
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        width: 819px;
+    }
+`
+
+export const AdWrapper = styled.div`
+    display: flex;
+    gap: 22px;
+`
+
+export const AdBox = styled.div`
+    display: flex;
+    /* width: 268px;
+    height: 249px; */
+    padding: 26px 22px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border-radius: 14px;
+    background: #FFF;
+    box-shadow: 0px 4px 4px 0px #CFE4FF;
+
+    b {
+        color: #000;
+        text-align: center;
+        font-family: 'Pretendard-Regular';
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    p {
+        color: var(--gray-basic, #6C6C6C);
+        font-family: 'Pretendard';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        width: 234px;
+    }
+`
+
+export const JobStatistics = styled.div`
+    display: flex;
+    /* width: 1110px;
+    margin: auto; */
+    gap: 32px;
+    position: relative;
+    margin-top: 100px;
+`
+
+export const JobStatisticsLeft = styled.div`
+    display: flex;
+    flex-direction: column;
+    border-radius: 14px;
+    border: 1px solid var(--Lights-Border, #D6DDEB);
+    background: var(--Neutrals-0, #FFF);
+    padding: 24px;
+    width: 736px;
+    height: 508px;
+
+    h2 {
+        color: var(--Neutrals-100, #25324B);
+        font-feature-settings: 'cv11' on;
+        font-family: 'Pretendard-Regular';
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 120%; /* 24px */
+    }
+`
+
+export const JobStatisticsHeader = styled.div`
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+`
+
+export const JobStatisticsHeaderLeft = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    p {
+        color: var(--Neutrals-60, #7C8493);
+        font-family: 'Pretendard-Regular';
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 22.4px */
+    }
+`
+
+export const JobStatisticsRight = styled.div`
+    display: flex;
+    padding: 4px;
+    border-radius: 8px;
+    background: #AFBCFF;
+    width: 204px;
+    height: 48px;
+`
+
+interface JobStatisticProps {
+    isActive: boolean;
+}
+
+export const JobStatistic = styled.button<JobStatisticProps>`
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background: ${({ isActive }) => (isActive ? 'white' : 'none')};
+    color: var(--black-main, #161C1C);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 25.6px */
+    border: none;
+    cursor: pointer;
+    width: 66px;
+`
+
+export const Tablist = styled.div`
+    display: flex;
+    margin-top: 16px;
+    gap: 40px;
+`
+
+export const Line = styled.div`
+    width: 700px;
+    border: 1px solid #D6DDEB;
+    margin-top: 7px;
+    position: absolute;
+    top: 120px;
+`
+
+export const TabsText = styled.p<{isActive: boolean}>`
+    color: ${({isActive}) => (isActive ? "var(--Neutrals-100, #25324B)" : "var(--Neutrals-60, #7C8493)")};
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 25.6px */
+    cursor: pointer;
+
+    padding-bottom: 7px;
+    border-bottom: ${({isActive}) => (isActive ? "4px solid #4640DE" : "none")};
+`
+
+export const ChartWrapper = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 45px;
+`
+
+export const Chart = styled.div`
+
+`
+
+
+export const ChartData = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+`
+
+export const ChartDataBox = styled.div`
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 14px;
+    border-radius: 14px;
+    border: 1px solid var(--Lights-Border, #D6DDEB);
+    background: var(--Neutrals-0, #FFF);
+    width: 228px;
+    height: 145px;
+`
+
+export const ChartDataLineOne = styled.div`
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+
+    b {
+        color: var(--Neutrals-100, #25324B);
+        font-family: 'Pretendard-Regular';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 160%; /* 28.8px */
+    }
+    div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 100%;
+        background: var(--pastel-green, #C4DFDD);
+        width: 32px;
+        height: 32px;
+    }
+`
+
+export const ChartDataLineTwo = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    h1 {
+        color: var(--Neutrals-100, #25324B);
+        font-feature-settings: 'cv11' on;
+        font-family: 'Pretendard-Regular';
+        font-size: 36px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 100%; /* 36px */
+    }
+    p {
+        color: var(--Neutrals-60, #7C8493);
+        text-align: center;
+        font-family: 'Pretendard-Regular';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 28.8px */
+    }
+    span {
+        color: var(--pastel-blue, #6E86FF);
+        text-align: center;
+        font-family: 'Pretendard-Regular';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 28.8px */
+    }
+
+`
+
+export const ChartDataDiv = styled.div`
+    display: flex;
+    gap: 8px;
+    align-items: center;
+`
+
+export const ChartDataMiniDiv = styled.div`
+    display: flex;
+    align-items: center;
+`
+
+export const JobStatisticRight = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+`
+
+export const JobTitle = styled.h5`
+    color: var(--Neutrals-100, #25324B);
+    font-feature-settings: 'cv11' on;
+    font-family: 'Pretendard-Regular';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%; /* 24px */
+    margin-bottom: 24px;
+`
+
+export const JobOpen = styled.div`
+    width: 352px;
+    height: 175px;
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid var(--Lights-Border, #D6DDEB);
+    background: var(--Neutrals-0, #FFF);
+`
+
+export const JobDiv = styled.div`
+    display: flex;
+    gap: 6px;
+    align-items: end;
+`
+
+export const JobDesc = styled.p`
+    color: var(--Neutrals-60, #7C8493);
+    font-family: 'Pretendard-Regular';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; /* 32px */
+`
+
+export const JobH1 = styled.h1`
+    color: var(--Neutrals-100, #25324B);
+    font-feature-settings: 'cv11' on;
+    font-family: 'Pretendard-Regular';
+    font-size: 72px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 100%; /* 72px */
+`
+
+export const Summary = styled.div`
+    width: 352px;
+    height: 309px;
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid var(--Lights-Border, #D6DDEB);
+    background: var(--Neutrals-0, #FFF);
+`
+
+export const JobLine = styled.div`
+    width: 285px;
+    height: 16px;
+    background: gray;
+    display: flex;
+    margin: 8px 0 24px 0;
+`
+
+export const JobMidLine = styled.div`
+    height: 100%;
+`
+
+export const ColorDiv = styled.div`
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    
+`
+
+// ============= saved Container ==============
+export const SavedContainer = styled.div`
+    display: flex;
+    gap: 104px;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 189px;
+    font-family: 'Pretendard-Regular';
+`
+export const SavedItem = styled.div`
+    padding: 18px 0px 30px 16px;
+    background: white;
+    box-shadow: 0px 16px 16px -8px rgba(12, 12, 13, 0.1);
+    border-radius: 14px;
+    width: 508px;
+    cursor: pointer;
+`
+export const SavedWorkTitle = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+    p{
+        color: #000;
+        font-family: 'Pretendard-Regular';
+        font-size: 24px;
+        font-weight: 500;
+        font-style: normal;
+    }
+`
+
+export const SavedItemTop = styled.div`
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+`
+export const Applied = styled.div`
+    padding: 4px 11px 4px 6px;
+    display: flex;
+    gap: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    color: #fff;
+    background: #6E86FF;
+    border-radius: 4px 0px 0px 4px;
+    &.green{
+        background: #CDE8BF;
+        color: #161C1C;
+    }
+    &.pink{
+        background: #FECFCF;
+        color: #161C1C;
+    }
+`
+
+export const SavedItemBottom = styled.div`
+    margin-top: 22px;
+    display: flex;
+    gap: 8px;
+    font-size: 12px;
+    color: #181A1F;
+
+    div{
+        padding: 4px 8px;
+        border-radius: 25px;
+
+        &.pink{
+            background: #E3D3FB;
+        }
+        &.purple{
+            background: #CFE4FF;
+        }
+        &.green{
+            background: #CDE8BF;
+        }
+    }
+`
+
+
+// ====================== job-posting =======================
+export const JobPostingContainer = styled.div`
+    margin-top: 100px;
+    margin-bottom: 547px;
+    h1{
+        color: #161C1C;
+        font-family: 'Pretendard-Regular';
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+    }
+`
+
+export const JobContainerTop = styled.div`
+    display: flex;
+    gap: 94px;
+    margin-top: 60px;
+`
+export const JobPostingTopItem = styled.div`
+    padding: 11px 20px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1);
+    width: 300px;
+    font-family: 'Pretendard-Regular';
+
+    b{
+        color: var(--Gray-900, #18191C);
+        font-size: 24px;
+    }
+    p{
+        color: var(--gray-light, #7D7D7D);
+        font-size: 16px;
+    }
+`
+
+export const JobPostsContainer = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    margin-top: 100px;
+`
+export const JobPostingItem = styled.div`
+    padding: 35px 32px;
+    box-shadow: 0px 16px 16px 0px rgba(12, 12, 13, 0.1);
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+`
+export const JobPostingItemTop = styled.div`
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Pretendard-Regular';
+    b{
+        color: var(--Gray-Scale-900, #191F33);
+        font-size: 20px;
+        font-weight: 500;
+    }
+    h5{
+        color: var(--Gray-Scale-600, #636A80);
+        font-family: Inter;
+        font-size: 14px;
+        font-weight: 400;
+    }
+`
+export const JobTypeContainer = styled.div`
+    padding: 4px 12px;
+    background: #E8F1FF;
+    border-radius: 25px;
+    color: #0A65CC;
+    font-family: 'Pretendard-Regular';
+    font-size: 14px;
+    font-weight: 400;
+`
+export const JobPostingItemTopRight = styled.div`
+    display: flex;
+    gap: 70px;
+
+    div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 36px;
+
+        color: #000;
+        font-family: 'Pretendard-Regular';
+        font-size: 20px;
+        font-weight: 500;
+        text-transform: capitalize;
+    }
+    `
+export const JobPostingItembottom =styled.div`
+    display: flex;
+    gap: 15px;
+    justify-content: end;
+    `
+export const PurpleButton =styled.button`
+    font-family: 'Pretendard-Regular';
+    padding: 12px 24px;
+    border-radius: 14px;
+    background: #6E86FF;
+    border: none;
+    font-size: 16px;
+    color: #F8F8FF;
+    cursor: pointer;
+`
