@@ -13,6 +13,7 @@ export const NavbarContainer = styled.div`
     box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.25);
     background-color: #fff;
     z-index: 99999;
+    height: 139px;
 `
 
 export const NavbarCenterContainer = styled.div`
@@ -105,9 +106,18 @@ export const WelcomeBoxButton = styled.button`
     cursor: pointer;
     transition: 0.2s ease;
 
-    &:hover {
+    /* &:hover {
         transform: scale(1.05);
         transition: 0.5s ease;
+    } */
+        &:hover{
+        transform: translateY(0);
+        /* background: linear-gradient(to left, #ceb6f369 5%, #8f56e5 90%);   */
+        background: linear-gradient(to left, rgb(110, 205, 179) 5%, #8f56e5 90%);  
+        box-shadow: 5px 0px 10px 0px #00000021;
+        transition: 0.3s;
+        gap: 10px;
+        color: black;
     }
 `
 
@@ -164,10 +174,13 @@ export const PostingsDiv = styled.div`
     h2 {
         transition: 0.5s;
     }
-    h2:hover {
-        margin-right: 30px;
-        transition: 0.7s;
-        color: #9322C8;
+    &:hover {
+        h2 {
+            margin-right: 30px;
+            transition: 0.7s;
+            color: #9322C8;
+        }
+        
     }
 `
 
@@ -267,8 +280,8 @@ export const Company = styled.p`
 
 export const UserNumber = styled.p`
     display: flex;
-    width: 40px;
-    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
     justify-content: center;
     align-items: center;
     border-radius: 100%;
@@ -349,6 +362,7 @@ export const StatusContainer = styled.div`
     border-radius: 14px;
     background: #CFE4FF;
     margin-top: 100px;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
 `
 
 export const StatusContainerLeft = styled.div`
@@ -481,6 +495,7 @@ export const JobStatistics = styled.div`
     gap: 32px;
     position: relative;
     margin-top: 100px;
+    
 `
 
 export const JobStatisticsLeft = styled.div`
@@ -492,6 +507,7 @@ export const JobStatisticsLeft = styled.div`
     padding: 24px;
     width: 736px;
     height: 508px;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
 
     h2 {
         color: var(--Neutrals-100, #25324B);
@@ -553,6 +569,7 @@ export const JobStatistic = styled.button<JobStatisticProps>`
     border: none;
     cursor: pointer;
     width: 66px;
+    
 `
 
 export const Tablist = styled.div`
@@ -587,12 +604,12 @@ export const ChartWrapper = styled.div`
     align-items: center;
     justify-content: space-between;
     margin-top: 45px;
+    
 `
 
 export const Chart = styled.div`
     display: flex;
     flex-direction: column;
-    /* align-items: center; */
 `
 
 export const ChartDate = styled.div`
@@ -750,6 +767,7 @@ export const JobOpen = styled.div`
     border-radius: 14px;
     border: 1px solid var(--Lights-Border, #D6DDEB);
     background: var(--Neutrals-0, #FFF);
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
 `
 
 export const JobDiv = styled.div`
@@ -784,6 +802,7 @@ export const Summary = styled.div`
     border-radius: 14px;
     border: 1px solid var(--Lights-Border, #D6DDEB);
     background: var(--Neutrals-0, #FFF);
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
 `
 
 export const JobLine = styled.div`
@@ -922,11 +941,14 @@ export const SavedWorkTitle = styled.div`
         font-style: normal;
         transition: 0.2s;
     }
-    p:hover {
-        margin-right: 20px;
-        transition: 0.5s;
-        color: #be9cf3;
+    &:hover {
         cursor: pointer;
+        p {
+            margin-right: 20px;
+            transition: 0.5s;
+            color: #be9cf3;
+            cursor: pointer;
+        }
     }
 `
 
@@ -979,6 +1001,14 @@ export const SavedItemBottom = styled.div`
 
 
 // ====================== job-posting =======================
+export const JobsContainer = styled.div`
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background: #F8F8FF;
+`
+
 export const JobPostingContainer = styled.div`
     margin-top: 100px;
     margin-bottom: 547px;
@@ -1001,7 +1031,9 @@ export const JobPostingTopItem = styled.div`
     padding: 11px 20px;
     display: flex;
     gap: 20px;
-    box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1);
+    /* box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1); */
+    background: var(--Gray-White, #FFF);
+    
     width: 300px;
     font-family: 'Pretendard-Regular';
 
@@ -1013,6 +1045,12 @@ export const JobPostingTopItem = styled.div`
         color: var(--gray-light, #7D7D7D);
         font-size: 16px;
     }
+    &:hover {
+        box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1);
+        cursor: pointer;
+        border-radius: 10px;
+        transition: 0.5s;
+    }
 `
 
 export const JobPostsContainer = styled.div`
@@ -1021,6 +1059,7 @@ export const JobPostsContainer = styled.div`
     gap: 35px;
     margin-top: 100px;
 `
+
 export const JobPostingItem = styled.div`
     padding: 35px 32px;
     box-shadow: 0px 16px 16px 0px rgba(12, 12, 13, 0.1);
@@ -1029,6 +1068,7 @@ export const JobPostingItem = styled.div`
     flex-direction: column;
     border-radius: 12px;
 `
+
 export const JobPostingItemTop = styled.div`
     display: flex;
     justify-content: space-between;
@@ -1045,6 +1085,7 @@ export const JobPostingItemTop = styled.div`
         font-weight: 400;
     }
 `
+
 export const JobTypeContainer = styled.div`
     padding: 4px 12px;
     background: #E8F1FF;
@@ -1054,6 +1095,7 @@ export const JobTypeContainer = styled.div`
     font-size: 14px;
     font-weight: 400;
 `
+
 export const JobPostingItemTopRight = styled.div`
     display: flex;
     gap: 70px;
@@ -1071,13 +1113,15 @@ export const JobPostingItemTopRight = styled.div`
         font-weight: 500;
         text-transform: capitalize;
     }
-    `
-export const JobPostingItembottom =styled.div`
+`
+
+export const JobPostingItembottom = styled.div`
     display: flex;
     gap: 15px;
     justify-content: end;
-    `
-export const PurpleButton =styled.button`
+`
+
+export const PurpleButton = styled.button`
     font-family: 'Pretendard-Regular';
     padding: 12px 24px;
     border-radius: 14px;
@@ -1086,4 +1130,49 @@ export const PurpleButton =styled.button`
     font-size: 16px;
     color: #F8F8FF;
     cursor: pointer;
+`
+
+export const ActivatedNavbar = styled.div`
+    display: flex;
+    gap: 16px;
+    align-items: center;
+`
+
+export const ActivatedNavbarRight = styled.div`
+    display: flex;
+    flex-direction: column;
+    div {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        cursor: pointer;
+        p {
+            color: var(--Neutrals-100, #25324B);
+            font-family: 'Epilogue';
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 120%; /* 24px */
+        }
+    }
+`
+
+export const CompanyName = styled.div`
+    color: var(--Neutrals-80, #515B6F);
+    font-family: 'Epilogue';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; 
+`
+
+export const EnglishDownArrow = styled.img``
+
+export const PeopleDiv = styled.div`
+    display: flex;
+    align-items: center;
+    img {
+        width: 45px;
+    }
+
 `

@@ -1,13 +1,13 @@
 import React from 'react'
 import Navbar from './home/navbar'
-import { JobContainerTop, JobPostingContainer, JobPostingItem, JobPostingItembottom, JobPostingItemTop, JobPostingItemTopRight, JobPostingTopItem, JobPostsContainer, JobTypeContainer, PurpleButton } from './home/style'
+import { JobContainerTop, JobPostingContainer, JobPostingItem, JobPostingItembottom, JobPostingItemTop, JobPostingItemTopRight, JobPostingTopItem, JobPostsContainer, JobsContainer, JobTypeContainer, PurpleButton } from './home/style'
 
 const JobPosting = () => {
   return (
     <div>
         <Navbar />
 
-        <div style={{display:"flex", flexDirection:"column", alignItems:"center"}}>
+        <JobsContainer>
             <JobPostingContainer>
                 <h1>Job Posting Management</h1>
 
@@ -417,7 +417,7 @@ const JobPosting = () => {
                     </JobPostingItem>
                 </JobPostsContainer>
             </JobPostingContainer>
-        </div>
+        </JobsContainer>
     </div>
   )
 }

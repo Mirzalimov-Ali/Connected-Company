@@ -1,8 +1,10 @@
 import React from 'react'
-import { Language, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
+import { EnglishDownArrow, Language, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
 import { MenuButton } from '@mui/joy'
+
+import downArrow from '../../assets/down-arrow.svg'
 
 function Navbar() {
     return (
@@ -18,7 +20,7 @@ function Navbar() {
                             <MenuButton sx={{ border: "none" }}>
                             <Language>
                                 <div>ENGLISH</div>
-                                <img src={require('../../assets/down-arrow.svg')} alt='' />
+                                <EnglishDownArrow src={downArrow} alt='' />
                             </Language>
                             </MenuButton>
                             <Menu
