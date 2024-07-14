@@ -1060,13 +1060,54 @@ export const JobPostsContainer = styled.div`
     margin-top: 100px;
 `
 
-export const JobPostingItem = styled.div`
+export const JobPostingItem = styled.div<CardProps>`
     padding: 35px 32px;
     box-shadow: 0px 16px 16px 0px rgba(12, 12, 13, 0.1);
     gap: 10px;
     display: flex;
     flex-direction: column;
     border-radius: 12px;
+    transition: all 0.2s;
+    border: 3px solid transparent; 
+    background: #FFF;
+
+    &:hover {
+        transform: scale(1.02);
+        animation: borderAnimation 0.5s linear forwards;
+    }
+
+    @keyframes borderAnimation {
+        0% {
+            border-top-color: transparent;
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        25% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        50% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        75% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: transparent;
+        }
+        100% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: ${props => props.borderColor};
+        }
+    }
 `
 
 export const JobPostingItemTop = styled.div`
@@ -1094,6 +1135,11 @@ export const JobTypeContainer = styled.div`
     font-family: 'Pretendard-Regular';
     font-size: 14px;
     font-weight: 400;
+
+    &.redButton {
+        background: #FECFCF;
+        color: #161C1C;
+    }
 `
 
 export const JobPostingItemTopRight = styled.div`
@@ -1130,6 +1176,19 @@ export const PurpleButton = styled.button`
     font-size: 16px;
     color: #F8F8FF;
     cursor: pointer;
+    transition: 0.2s;
+
+    &:hover{
+        transform: translateY(0);
+        background: linear-gradient(to left, #E3D3FB 5%, #CDE8BF 90%);  
+        box-shadow: 5px 0px 10px 0px #00000021;
+        transition: 0.3s;
+        color: black;
+    }
+
+    &.red-button {
+        background: red;
+    }
 `
 
 export const ActivatedNavbar = styled.div`

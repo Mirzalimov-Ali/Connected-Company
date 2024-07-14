@@ -13,6 +13,7 @@
   font-style: normal;
 }
 
+/* Chart */
 .css-1k2u9zb-MuiChartsAxis-root {
   display: none !important;
 }
@@ -35,4 +36,93 @@
 
 .css-1u0lry5-MuiChartsLegend-root {
   display: none !important;
+}
+
+
+/* CheckBox */
+.css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.Mui-checked, .css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+  color: green !important;
+}
+
+.css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root {
+  color: #D6DDEB !important;
+}
+
+.css-j204z7-MuiFormControlLabel-root .MuiFormControlLabel-label {
+  color: var(--Neutrals-80, #515B6F) !important;
+  font-family: 'Pretendard-Regular' !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 160% !important;
+}
+
+.css-i4bv87-MuiSvgIcon-root {
+  transform: scale(1.2) !important;
+}
+
+/* Slider */
+.css-188mx6n-MuiSlider-root {
+  color: #6E86FF !important;
+}
+
+.css-7o8aqz-MuiSlider-rail {
+  background-color: #D6DDEB !important;
+}
+
+/* Select */
+.css-23ykcx-JoySelect-root {
+  --Select-radius: none !important;
+  width: 314px !important;
+  height: 50px !important;
+}
+
+
+/* Input */
+.editor-container {
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 48px;
+  margin-bottom: -20px;
+}
+
+.ql-toolbar {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.ql-container {
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.ql-editor .ql-blank {
+  width: 1000px !important;
+}
+
+.ql-toolbar.ql-snow {
+  height: 48px !important;
+  background: white;
+}
+
+.big-input p {
+  color: var(--Neutrals-40, black) !important;
+  font-family: 'Pretendard-Regular' !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 160% !important; 
+}
+
+.ql-toolbar.ql-snow .ql-formats:last-child {
+  display: none !important;
+}
+
+.ql-editor {
+  background: white;
 }

@@ -2,7 +2,13 @@ import React from 'react'
 import Navbar from './home/navbar'
 import { JobContainerTop, JobPostingContainer, JobPostingItem, JobPostingItembottom, JobPostingItemTop, JobPostingItemTopRight, JobPostingTopItem, JobPostsContainer, JobsContainer, JobTypeContainer, PurpleButton } from './home/style'
 
-const JobPosting = () => {
+const getRandomColor = () => {
+    const colors = ['#AFBCFF', '#FECFF9', '#CDE8BF', '#FFECA7', '#D2C7DE', '#BDE3F6'];
+    return colors[Math.floor(Math.random() * colors.length)];
+};
+
+
+function JobPostings() {
   return (
     <div>
         <Navbar />
@@ -48,7 +54,7 @@ const JobPosting = () => {
                 </JobContainerTop>
 
                 <JobPostsContainer>
-                    <JobPostingItem>
+                    <JobPostingItem borderColor={getRandomColor()}>
                         <JobPostingItemTop>
                             <div>
                                 <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
@@ -107,10 +113,73 @@ const JobPosting = () => {
                         <JobPostingItembottom>
                             <PurpleButton>Edit</PurpleButton>
                             <PurpleButton>Open</PurpleButton>
-                            <PurpleButton>Delete posting</PurpleButton>
+                            <PurpleButton className='red-button'>Delete posting</PurpleButton>
                         </JobPostingItembottom>
                     </JobPostingItem>
-                    <JobPostingItem>
+
+                    <JobPostingItem borderColor={getRandomColor()}>
+                        <JobPostingItemTop>
+                            <div>
+                                <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
+                                    <b>Senior UX Designer</b>
+                                    <JobTypeContainer className='redButton'>Hiring Closed</JobTypeContainer>
+                                </div>
+
+                                <div style={{marginTop:"28px", display:"flex", gap:"16px"}}>
+                                    <div style={{display:"flex", alignItems:"center", gap:"6px"}}>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                            <path d="M19.25 9.1665C19.25 15.5832 11 21.0832 11 21.0832C11 21.0832 2.75 15.5832 2.75 9.1665C2.75 6.97847 3.61919 4.88005 5.16637 3.33287C6.71354 1.7857 8.81196 0.916504 11 0.916504C13.188 0.916504 15.2865 1.7857 16.8336 3.33287C18.3808 4.88005 19.25 6.97847 19.25 9.1665Z" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11 11.9165C12.5188 11.9165 13.75 10.6853 13.75 9.1665C13.75 7.64772 12.5188 6.4165 11 6.4165C9.48122 6.4165 8.25 7.64772 8.25 9.1665C8.25 10.6853 9.48122 11.9165 11 11.9165Z" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                        <h5>South Korea</h5>
+                                    </div>
+                                    <div style={{display:"flex", alignItems:"center", gap:"6px"}}>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                            <g clip-path="url(#clip0_104_9076)">
+                                                <path d="M17.875 3.4375H4.125C3.7453 3.4375 3.4375 3.7453 3.4375 4.125V17.875C3.4375 18.2547 3.7453 18.5625 4.125 18.5625H17.875C18.2547 18.5625 18.5625 18.2547 18.5625 17.875V4.125C18.5625 3.7453 18.2547 3.4375 17.875 3.4375Z" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                <path d="M15.125 2.0625V4.8125" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                <path d="M6.875 2.0625V4.8125" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                <path d="M3.4375 7.5625H18.5625" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_104_9076">
+                                                    <rect width="22" height="22" fill="white"/>
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                        <h5>2024.09.09</h5>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <JobPostingItemTopRight>
+                                <div>
+                                    <p>All Applicants</p>
+                                    <p>3000</p>
+                                </div>
+                                <div>
+                                    <p>Interview</p>
+                                    <p>2000</p>
+                                </div>
+                                <div>
+                                    <p>Finalist</p>
+                                    <p>1000</p>
+                                </div>
+                            </JobPostingItemTopRight>
+                        </JobPostingItemTop>
+                        <div style={{color:"#6E86FF", fontWeight:"700", fontFamily:"Lato, sans-serif"}}>75%  to complete</div>
+                        <div style={{position:"relative", width:"296px", height:"12px", background:"#E0E0E0", borderRadius:"25px"}}>
+                            <div style={{background:"#6E86FF", position:"absolute", borderRadius:"25px", height:"100%", width:"96px"}}></div>
+                        </div>
+
+                        <JobPostingItembottom>
+                            <PurpleButton>Edit</PurpleButton>
+                            <PurpleButton>Open</PurpleButton>
+                            <PurpleButton className='red-button'>Delete posting</PurpleButton>
+                        </JobPostingItembottom>
+                    </JobPostingItem>
+
+                    <JobPostingItem borderColor={getRandomColor()}>
                         <JobPostingItemTop>
                             <div>
                                 <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
@@ -168,10 +237,11 @@ const JobPosting = () => {
                         <JobPostingItembottom>
                             <PurpleButton>Edit</PurpleButton>
                             <PurpleButton>Open</PurpleButton>
-                            <PurpleButton>Delete posting</PurpleButton>
+                            <PurpleButton className='red-button'>Delete posting</PurpleButton>
                         </JobPostingItembottom>
                     </JobPostingItem>
-                    <JobPostingItem>
+
+                    <JobPostingItem borderColor={getRandomColor()}>
                         <JobPostingItemTop>
                             <div>
                                 <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
@@ -229,10 +299,11 @@ const JobPosting = () => {
                         <JobPostingItembottom>
                             <PurpleButton>Edit</PurpleButton>
                             <PurpleButton>Open</PurpleButton>
-                            <PurpleButton>Delete posting</PurpleButton>
+                            <PurpleButton className='red-button'>Delete posting</PurpleButton>
                         </JobPostingItembottom>
                     </JobPostingItem>
-                    <JobPostingItem>
+
+                    <JobPostingItem borderColor={getRandomColor()}>
                         <JobPostingItemTop>
                             <div>
                                 <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
@@ -290,10 +361,11 @@ const JobPosting = () => {
                         <JobPostingItembottom>
                             <PurpleButton>Edit</PurpleButton>
                             <PurpleButton>Open</PurpleButton>
-                            <PurpleButton>Delete posting</PurpleButton>
+                            <PurpleButton className='red-button'>Delete posting</PurpleButton>
                         </JobPostingItembottom>
                     </JobPostingItem>
-                    <JobPostingItem>
+
+                    <JobPostingItem borderColor={getRandomColor()}>
                         <JobPostingItemTop>
                             <div>
                                 <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
@@ -351,68 +423,7 @@ const JobPosting = () => {
                         <JobPostingItembottom>
                             <PurpleButton>Edit</PurpleButton>
                             <PurpleButton>Open</PurpleButton>
-                            <PurpleButton>Delete posting</PurpleButton>
-                        </JobPostingItembottom>
-                    </JobPostingItem>
-                    <JobPostingItem>
-                        <JobPostingItemTop>
-                            <div>
-                                <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
-                                    <b>Senior UX Designer</b>
-                                    <JobTypeContainer>In progress</JobTypeContainer>
-                                </div>
-
-                                <div style={{marginTop:"28px", display:"flex", gap:"16px"}}>
-                                    <div style={{display:"flex", alignItems:"center", gap:"6px"}}>
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
-                                            <path d="M19.25 9.1665C19.25 15.5832 11 21.0832 11 21.0832C11 21.0832 2.75 15.5832 2.75 9.1665C2.75 6.97847 3.61919 4.88005 5.16637 3.33287C6.71354 1.7857 8.81196 0.916504 11 0.916504C13.188 0.916504 15.2865 1.7857 16.8336 3.33287C18.3808 4.88005 19.25 6.97847 19.25 9.1665Z" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                            <path d="M11 11.9165C12.5188 11.9165 13.75 10.6853 13.75 9.1665C13.75 7.64772 12.5188 6.4165 11 6.4165C9.48122 6.4165 8.25 7.64772 8.25 9.1665C8.25 10.6853 9.48122 11.9165 11 11.9165Z" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                        </svg>
-                                        <h5>South Korea</h5>
-                                    </div>
-                                    <div style={{display:"flex", alignItems:"center", gap:"6px"}}>
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
-                                            <g clip-path="url(#clip0_104_9076)">
-                                                <path d="M17.875 3.4375H4.125C3.7453 3.4375 3.4375 3.7453 3.4375 4.125V17.875C3.4375 18.2547 3.7453 18.5625 4.125 18.5625H17.875C18.2547 18.5625 18.5625 18.2547 18.5625 17.875V4.125C18.5625 3.7453 18.2547 3.4375 17.875 3.4375Z" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                                <path d="M15.125 2.0625V4.8125" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                                <path d="M6.875 2.0625V4.8125" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                                <path d="M3.4375 7.5625H18.5625" stroke="#C5C9D6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                            </g>
-                                            <defs>
-                                                <clipPath id="clip0_104_9076">
-                                                    <rect width="22" height="22" fill="white"/>
-                                                </clipPath>
-                                            </defs>
-                                        </svg>
-                                        <h5>2024.09.09</h5>
-                                    </div>
-                                </div>
-
-                            </div>
-                            <JobPostingItemTopRight>
-                                <div>
-                                    <p>All Applicants</p>
-                                    <p>3000</p>
-                                </div>
-                                <div>
-                                    <p>Interview</p>
-                                    <p>2000</p>
-                                </div>
-                                <div>
-                                    <p>Finalist</p>
-                                    <p>1000</p>
-                                </div>
-                            </JobPostingItemTopRight>
-                        </JobPostingItemTop>
-                        <div style={{color:"#6E86FF", fontWeight:"700", fontFamily:"Lato, sans-serif"}}>75%  to complete</div>
-                        <div style={{position:"relative", width:"296px", height:"12px", background:"#E0E0E0", borderRadius:"25px"}}>
-                            <div style={{background:"#6E86FF", position:"absolute", borderRadius:"25px", height:"100%", width:"96px"}}></div>
-                        </div>
-
-                        <JobPostingItembottom>
-                            <PurpleButton>Edit</PurpleButton>
-                            <PurpleButton>Open</PurpleButton>
-                            <PurpleButton>Delete posting</PurpleButton>
+                            <PurpleButton className='red-button'>Delete posting</PurpleButton>
                         </JobPostingItembottom>
                     </JobPostingItem>
                 </JobPostsContainer>
@@ -422,4 +433,4 @@ const JobPosting = () => {
   )
 }
 
-export default JobPosting
+export default JobPostings
