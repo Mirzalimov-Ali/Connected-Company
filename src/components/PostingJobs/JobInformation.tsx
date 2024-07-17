@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
+import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobLocationSearchInput, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 
 import InformationImg from '../../assets/jobInformation-icon.svg'
@@ -21,13 +21,17 @@ import plusIcon from '../../assets/plus-icon-blue.svg'
 import closeIcon from '../../assets/close-icon.svg'
 import { Link } from 'react-router-dom'
 
+import Krw from '../../assets/KRW-icon.png'
+import searchIcon from '../../assets/search-icon.svg'
 
-function valuetext(value: number) {
-  return `${value}`;
+
+function formatNumber(value: any) {
+  return value.toLocaleString();
 }
 
+
 function JobInformation() {
-  const [value, setValue] = React.useState<number[]>([50, 70]);
+  const [value, setValue] = React.useState<number[]>([3000000, 7000000]);
 
   const handleChange = (event: Event, newValue: number | number[]) => {
     setValue(newValue as number[]);
@@ -38,6 +42,9 @@ function JobInformation() {
       <ActivatedUserNavbar/>
 
       <PostJobWrapper>
+        <PostJobMiniWrapper>
+
+        
         <Title>Post a Job</Title>
         <StepWrapper>
           <InformationBox>
@@ -70,11 +77,12 @@ function JobInformation() {
             </InformationCircle>
             <InformationTextWrapper>
               <p style={{color: "#7D7D7D"}}>Step 3/3</p>
-              <b style={{color: "#6C6C6C"}}>Benefits</b>
+              <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
             </InformationTextWrapper>
           </InformationBox>
         </StepWrapper>
 
+        <Line style={{marginTop: "70px"}}/>
         <InformationDiv>
           <div>
             <InformationTitle>Basic Information</InformationTitle>
@@ -94,54 +102,6 @@ function JobInformation() {
           </InformationWrapper>
           <Line/>
 
-          <InformationWrapper>
-            <InformationWrapperLeft>
-              <InformationTitle>Type of Employment</InformationTitle>
-              <InformationDesc>You can select multiple type of <br /> employment</InformationDesc>
-            </InformationWrapperLeft>
-            <EmploymentRight>
-              <FormGroup>
-                <FormControlLabel control={<Checkbox />} label="Full-Time" />
-                <FormControlLabel control={<Checkbox />} label="Part-Time" />
-                <FormControlLabel control={<Checkbox />} label="Internship" />
-                <FormControlLabel control={<Checkbox />} label="Contract" />
-              </FormGroup>
-            </EmploymentRight>
-          </InformationWrapper>
-          <Line/>
-
-          <InformationWrapper>
-            <InformationWrapperLeft>
-              <InformationTitle>Salary</InformationTitle>
-              <InformationDesc>Please specify the estimated <br /> salary range for the role. *You <br /> can leave this blank</InformationDesc>
-            </InformationWrapperLeft>
-            <SalaryRight>
-              <div style={{display: "flex", gap:"80px", alignItems: "center", padding: "0 24px"}}>
-                <PriceBox>
-                  <span>$</span>
-                  <VerticalLine style={{height: "24px"}}/>
-                  <p>{value[0]}</p>
-                </PriceBox>
-                <p style={{color: "#7C8493", fontFamily: "Pretendard-Regular"}}>to</p>
-                <PriceBox>
-                  <span>$</span>
-                  <VerticalLine style={{height: "24px"}}/>
-                  <p>{value[1]}</p>
-                </PriceBox>
-              </div>
-              <Slider
-                getAriaLabel={() => 'Salary range'}
-                value={value}
-                onChange={handleChange}
-                valueLabelDisplay="auto"
-                getAriaValueText={valuetext}
-                min={0}
-                max={35000}
-              />
-            </SalaryRight>
-          </InformationWrapper>
-          <Line/>
-          
           <InformationWrapper>
             <InformationWrapperLeft>
               <InformationTitle>Categories</InformationTitle>
@@ -170,7 +130,23 @@ function JobInformation() {
             </div>
           </InformationWrapper>
           <Line/>
-          
+
+          <InformationWrapper>
+            <InformationWrapperLeft>
+              <InformationTitle>Type of Employment</InformationTitle>
+              <InformationDesc>You can select multiple type of <br /> employment</InformationDesc>
+            </InformationWrapperLeft>
+            <EmploymentRight>
+              <FormGroup>
+                <FormControlLabel control={<Checkbox />} label="Full-Time" />
+                <FormControlLabel control={<Checkbox />} label="Part-Time" />
+                <FormControlLabel control={<Checkbox />} label="Internship" />
+                <FormControlLabel control={<Checkbox />} label="Contract" />
+              </FormGroup>
+            </EmploymentRight>
+          </InformationWrapper>
+          <Line/>
+
           <InformationWrapper>
             <InformationWrapperLeft>
               <InformationTitle>Required Skills</InformationTitle>
@@ -186,12 +162,170 @@ function JobInformation() {
             </SkillWrapper>
           </InformationWrapper>
           <Line/>
+
+          <InformationWrapper>
+            <InformationWrapperLeft>
+              <InformationTitle>Salary</InformationTitle>
+              <InformationDesc>Please specify the estimated <br /> salary range for the role. *You <br /> can leave this blank</InformationDesc>
+            </InformationWrapperLeft>
+
+            <SalaryRight>
+              <div style={{display: "flex", gap:"80px", alignItems: "center", padding: "0 24px"}}>
+                <PriceBox>
+                  <span><img src={Krw} alt="" /></span>
+                  <VerticalLine style={{height: "24px"}}/>
+                  <p>{formatNumber(value[0])}</p>
+                </PriceBox>
+                <p style={{color: "#7C8493", fontFamily: "Pretendard-Regular"}}>to</p>
+                <PriceBox>
+                  <span><img src={Krw} alt="" /></span>
+                  <VerticalLine style={{height: "24px"}}/>
+                  <p>{formatNumber(value[1])}</p>
+                </PriceBox>
+              </div>
+              <Slider
+                getAriaLabel={() => 'Salary range'}
+                value={value}
+                onChange={handleChange}
+                valueLabelDisplay="auto"
+                valueLabelFormat={formatNumber}
+                getAriaValueText={formatNumber}
+                min={0}
+                max={10000000}
+              />
+            </SalaryRight>
+          </InformationWrapper>
+          <Line/>
+
+          <InformationWrapper>
+            <InformationWrapperLeft>
+              <InformationTitle>Korean Language Skill</InformationTitle>
+              <InformationDesc>You can select the level of language <br /> skill</InformationDesc>
+            </InformationWrapperLeft>
+            <EmploymentRight>
+              <FormGroup>
+                <FormControlLabel control={<Checkbox />} label="Basic Korean" />
+                <FormControlLabel control={<Checkbox />} label="Advanced" />
+                <FormControlLabel control={<Checkbox />} label="Business" />
+                <FormControlLabel control={<Checkbox />} label="Korean not important" />
+              </FormGroup>
+            </EmploymentRight>
+          </InformationWrapper>
+          <Line/>
+
+          <InformationWrapper>
+            <InformationWrapperLeft>
+              <InformationTitle>Location</InformationTitle>
+              <InformationDesc>You can search the location of <br /> company</InformationDesc>
+            </InformationWrapperLeft>
+            <div style={{position: "relative"}}>
+              <JobLocationSearchInput type='text' placeholder='Search'/>
+              <img src={searchIcon} alt="" style={{position: "absolute", top: '15px', right: "10px"}}/>
+            </div>
+          </InformationWrapper>
+
+          <InformationWrapper>
+            <InformationWrapperLeft>
+              <InformationTitle>Location</InformationTitle>
+              <InformationDesc>You can search the location of <br /> company</InformationDesc>
+            </InformationWrapperLeft>
+            <div>
+              <JobCategoriesText>Working hours</JobCategoriesText>
+              <div style={{display: "flex", gap: "13px", alignItems: "center"}}>
+                <Select
+                  placeholder="To"
+                  indicator={<KeyboardArrowDown />}
+                  sx={{
+                    width: 120,
+                    height: 44,
+                    [`& .${selectClasses.indicator}`]: {
+                      transition: '0.2s',
+                      [`&.${selectClasses.expanded}`]: {
+                        transform: 'rotate(-180deg)',
+                      },
+                    },
+                  }}
+                >
+                  <Option value="7">7:00 AM</Option>
+                  <Option value="8">8:00 AM</Option>
+                  <Option value="9">9:00 AM</Option>
+                  <Option value="10">10:00 AM</Option>
+                  <Option value="11">11:00 AM</Option>
+                  <Option value="12">12:00 AM</Option>
+                  <Option value="13">1:00 PM</Option>
+                  <Option value="14">2:00 PM</Option>
+                  <Option value="15">3:00 PM</Option>
+                  <Option value="16">4:00 PM</Option>
+                  <Option value="17">5:00 PM</Option>
+                  <Option value="18">6:00 PM</Option>
+                  <Option value="19">7:00 PM</Option>
+                  <Option value="20">8:00 PM</Option>
+                  <Option value="21">9:00 PM</Option>
+                  <Option value="22">10:00 PM</Option>
+                  <Option value="23">11:00 PM</Option>
+                  <Option value="24">12:00 PM</Option>
+                  <Option value="25">1:00 AM</Option>
+                  <Option value="26">2:00 AM</Option>
+                  <Option value="27">3:00 AM</Option>
+                  <Option value="28">4:00 AM</Option>
+                  <Option value="29">5:00 AM</Option>
+                  <Option value="30">6:00 AM</Option>
+                </Select>
+
+                <p>-</p>
+
+                <Select
+                  placeholder="From"
+                  indicator={<KeyboardArrowDown />}
+                  sx={{
+                    width: 120,
+                    height: 44,
+                    [`& .${selectClasses.indicator}`]: {
+                      transition: '0.2s',
+                      [`&.${selectClasses.expanded}`]: {
+                        transform: 'rotate(-180deg)',
+                      },
+                    },
+                  }}
+                >
+                  <Option value="7">7:00 AM</Option>
+                  <Option value="8">8:00 AM</Option>
+                  <Option value="9">9:00 AM</Option>
+                  <Option value="10">10:00 AM</Option>
+                  <Option value="11">11:00 AM</Option>
+                  <Option value="12">12:00 AM</Option>
+                  <Option value="13">1:00 PM</Option>
+                  <Option value="14">2:00 PM</Option>
+                  <Option value="15">3:00 PM</Option>
+                  <Option value="16">4:00 PM</Option>
+                  <Option value="17">5:00 PM</Option>
+                  <Option value="18">6:00 PM</Option>
+                  <Option value="19">7:00 PM</Option>
+                  <Option value="20">8:00 PM</Option>
+                  <Option value="21">9:00 PM</Option>
+                  <Option value="22">10:00 PM</Option>
+                  <Option value="23">11:00 PM</Option>
+                  <Option value="24">12:00 PM</Option>
+                  <Option value="25">1:00 AM</Option>
+                  <Option value="26">2:00 AM</Option>
+                  <Option value="27">3:00 AM</Option>
+                  <Option value="28">4:00 AM</Option>
+                  <Option value="29">5:00 AM</Option>
+                  <Option value="30">6:00 AM</Option>
+                </Select>
+              </div>
+              
+            </div>
+          </InformationWrapper>
+          
+          
         </InformationDiv>
         <div style={{display: "flex", justifyContent: "end", marginBottom: "100px"}}>
           <Link to={"/job-postings/step2"}>
             <NextStep>Next Step</NextStep>
           </Link>
         </div>
+        </PostJobMiniWrapper>
       </PostJobWrapper>
     </PostJobContainer>
   )

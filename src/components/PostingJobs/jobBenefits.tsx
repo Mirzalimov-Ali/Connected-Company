@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import { AddBenefitButton, AddSkillButton, CloseIcon, EmploymentRight, Grid, GridBox, GridBoxBottom, GridBoxTop, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
+import { AddBenefitButton, AddSkillButton, CloseIcon, EmploymentRight, Grid, GridBox, GridBoxBottom, GridBoxTop, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 
 import InformationImg from '../../assets/jobInformation-icon.svg'
@@ -23,6 +23,8 @@ function JobBenefit() {
       <ActivatedUserNavbar/>
 
       <PostJobWrapper>
+        <PostJobMiniWrapper>
+
         <Title>Post a Job</Title>
         <StepWrapper>
           <InformationBox>
@@ -112,11 +114,12 @@ function JobBenefit() {
           </InformationWrapper>
           <Line/>
         </InformationDiv>
-        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px"}}>
+        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px"}}>
           <Link to={"/"}>
             <NextStep>Posting</NextStep>
           </Link>
         </div>
+        </PostJobMiniWrapper>
       </PostJobWrapper>
     </PostJobContainer>
   )

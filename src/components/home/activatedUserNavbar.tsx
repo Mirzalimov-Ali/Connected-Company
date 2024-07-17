@@ -1,5 +1,5 @@
 import React from 'react'
-import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, Language, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
+import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
 import { MenuButton } from '@mui/joy'
@@ -10,9 +10,9 @@ import downArrow2 from '../../assets/down-arrow2.svg'
 
 function ActivatedUserNavbar() {
     return (
-        <div style={{ height: '145.6px' }}>        
+        <NavbarBigContainer>        
             <NavbarContainer>
-                <NavbarCenterContainer style={{width: "1110px", justifyContent: "space-between"}}>
+                <NavbarCenterContainer>
                     <SectionContainer>
                         <NavLink to={'/'}><img src={require('../../assets/logo.png')} alt="" /></NavLink>
                     </SectionContainer>
@@ -81,7 +81,7 @@ function ActivatedUserNavbar() {
                         </SectionContainer>
                 </NavbarCenterContainer>
             </NavbarContainer>
-        </div>
+        </NavbarBigContainer>
     )
 }
 

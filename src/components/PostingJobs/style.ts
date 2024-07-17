@@ -5,13 +5,23 @@ export const PostJobContainer = styled.div`
     flex-direction: column;
     min-height: 100vh;
     background: #F8F8FF;
-    max-width: 100vw;
+    /* max-width: 100vw; */
 `
 
 export const PostJobWrapper = styled.div`
-    padding-top: 100px;
+    /* padding-top: 100px; */
     width: 1120px;
     margin: 0 auto;
+    border-radius: 8px;
+    border: 1px solid #D6DDEB;
+    background: #FFF;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    /* height: 1692px; */
+`
+
+export const PostJobMiniWrapper = styled.div`
+    padding: 16px 32px;
 `
 
 export const Title = styled.div`
@@ -38,7 +48,7 @@ export const StepWrapper = styled.div`
 `
 
 export const InformationDiv = styled.div`
-    padding: 32px;
+    /* padding: 32px; */
     display: flex;
     flex-direction: column;
     gap: 24px;
@@ -107,7 +117,7 @@ export const InformationDesc = styled.p`
 `
 
 export const Line = styled.div`
-    min-width: 1088.022px;
+    width: 1056px;
     height: 1px;
     background: #D6DDEB;
 `
@@ -123,6 +133,34 @@ export const InformationWrapperLeft = styled.div`
 export const JobTitleWrapperBox = styled.div`
     display: flex;
     flex-direction: column;
+`
+
+export const JobLocationSearchInput = styled.input`
+    display: flex;
+    width: 314px;
+    padding: 12px 16px;
+    padding-right: 40px;
+    align-items: center;
+    color: var(--Neutrals-40, black);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; /* 25.6px */
+    border-radius: 8px;
+    border: 1px solid var(--Neutrals-20, #D6DDEB);
+    background: var(--Neutrals-0, #FFF);
+    height: 50px;
+
+    /* position: relative; */
+
+    &:focus {
+        outline-style: groove;
+    }
+
+    &::placeholder {
+        color: var(--Neutrals-40, #A8ADB7);
+    }
 `
 
 export const JobTitleWrapperInput = styled.input`
@@ -157,7 +195,8 @@ export const SalaryRight = styled.div`
 `
 
 export const PriceBox = styled.div`
-    width: 109px;
+    min-width: 143px;
+    max-width: 143px;
     height: 50px;
     border: 1px solid var(--Neutrals-20, #D6DDEB);
     background: var(--Neutrals-0, #FFF);
@@ -167,13 +206,8 @@ export const PriceBox = styled.div`
     align-items: center;
     justify-content: space-between;
 
-    span {
-        color: var(--black-main, #A8ADB7);
-        font-family: 'Epilogue';
-        font-size: 16px;
-        font-style: normal;
-        font-weight: 600;
-        line-height: 160%; 
+    img {
+        margin-top: 5px;
     }
     p {
         color: var(--Neutrals-100, #25324B);
@@ -256,24 +290,6 @@ export const Skill = styled.div`
 `
 
 export const NextStep = styled.button`
-    /* display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    width: 137px;
-    height: 57px;
-    border-radius: 8px;
-    background: var(--pastel-blue, #6E86FF);
-    border: none;
-    cursor: pointer;
-    color: var(--Neutrals-0, #FFF);
-    text-align: center;
-    font-family: 'Pretendard-Regular';
-    font-size: 18px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: 160%; */
-
     font-size: 20px;
     text-align: center;
     cursor: pointer;

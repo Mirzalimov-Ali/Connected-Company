@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
+import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 
 import InformationImg from '../../assets/jobInformation-icon.svg'
@@ -13,20 +13,12 @@ import ReactQuill from 'react-quill';
 import 'react-quill/dist/quill.snow.css'; // import Quill styles
 
 
-
-function valuetext(value: number) {
-  return `${value}`;
-}
-
 function JobDescription() {
-  const [value, setValue] = React.useState<number[]>([50, 70]);
-
-  const handleChange = (event: Event, newValue: number | number[]) => {
-    setValue(newValue as number[]);
-  };
-
 //   Input
-const [text, setText] = useState<string>('');
+const [text, setText] = useState<string>(''); 
+const [text2, setText2] = useState<string>(''); 
+const [text3, setText3] = useState<string>(''); 
+const [text4, setText4] = useState<string>(''); 
 const [charCount, setCharCount] = useState<number>(0);
 
 const handleChange1 = (value: string) => {
@@ -37,11 +29,35 @@ const handleChange1 = (value: string) => {
   }
 };
 
+const handleChange2 = (value: string) => {
+  const plainText = value.replace(/<[^>]*>?/gm, ''); // Remove HTML tags
+  if (plainText.length <= 500) {
+    setText2(value);
+    setCharCount(plainText.length);
+  }
+};
+const handleChange3 = (value: string) => {
+  const plainText = value.replace(/<[^>]*>?/gm, ''); // Remove HTML tags
+  if (plainText.length <= 500) {
+    setText3(value);
+    setCharCount(plainText.length);
+  }
+};
+
+const handleChange4 = (value: string) => {
+  const plainText = value.replace(/<[^>]*>?/gm, ''); // Remove HTML tags
+  if (plainText.length <= 500) {
+    setText4(value);
+    setCharCount(plainText.length);
+  }
+};
+
   return (
     <PostJobContainer>
       <ActivatedUserNavbar/>
 
       <PostJobWrapper>
+        <PostJobMiniWrapper>
         <Title>Post a Job</Title>
         <StepWrapper>
           <InformationBox>
@@ -74,7 +90,7 @@ const handleChange1 = (value: string) => {
             </InformationCircle>
             <InformationTextWrapper>
               <p style={{color: "#7D7D7D"}}>Step 3/3</p>
-              <b style={{color: "#6C6C6C"}}>Benefits</b>
+              <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
             </InformationTextWrapper>
           </InformationBox>
         </StepWrapper>
@@ -117,8 +133,8 @@ const handleChange1 = (value: string) => {
             <JobTitleWrapperBox>
                 <ReactQuill 
                     className='big-input'
-                    value={text}
-                    onChange={handleChange1}
+                    value={text2}
+                    onChange={handleChange2}
                     modules={modules}
                     formats={formats}
                     placeholder="Enter job responsibilities"
@@ -140,8 +156,8 @@ const handleChange1 = (value: string) => {
             <JobTitleWrapperBox>
                 <ReactQuill 
                     className='big-input'
-                    value={text}
-                    onChange={handleChange1}
+                    value={text3}
+                    onChange={handleChange3}
                     modules={modules}
                     formats={formats}
                     placeholder="Enter qualifications"
@@ -163,8 +179,8 @@ const handleChange1 = (value: string) => {
             <JobTitleWrapperBox>
                 <ReactQuill 
                     className='big-input'
-                    value={text}
-                    onChange={handleChange1}
+                    value={text4}
+                    onChange={handleChange4}
                     modules={modules}
                     formats={formats}
                     placeholder="Enter nice-to-haves"
@@ -178,11 +194,12 @@ const handleChange1 = (value: string) => {
           </InformationWrapper>
           <Line/>
         </InformationDiv>
-        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px"}}>
+        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px"}}>
           <Link to={"/job-postings/step3"}>
             <NextStep>Next Step</NextStep>
           </Link>
         </div>
+        </PostJobMiniWrapper>
       </PostJobWrapper>
     </PostJobContainer>
   )

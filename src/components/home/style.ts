@@ -1,11 +1,13 @@
 import { stepLabelClasses } from "@mui/material";
 import styled from "styled-components";
 
+export const NavbarBigContainer = styled.div`
+    height: 139px;
+`
+
 export const NavbarContainer = styled.div`
     position: fixed;
     width: 100%;
-    /* height: 139px; */
-    /* padding: 21px 0px 0px 0px; */
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -14,13 +16,20 @@ export const NavbarContainer = styled.div`
     background-color: #fff;
     z-index: 99999;
     height: 139px;
+    @media only screen and (max-width: 1130px) {
+        padding: 0 54px;
+    }
 `
 
 export const NavbarCenterContainer = styled.div`
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     width: 1110px;
     padding: 21px 0px 16px 0px;
+
+    @media only screen and (max-width: 1130px) {
+        width: 100%;
+    }
 `
 
 export const SectionContainer = styled.div`
@@ -51,6 +60,10 @@ export const Language = styled.div`
     font-style: normal;
     font-weight: 500;
     line-height: normal;
+
+    @media only screen and (max-width: 350px) {
+        display: none;
+    }
 `
 
 export const NavbarLine = styled.div`
@@ -81,6 +94,11 @@ export const WelcomeBox = styled.div`
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    @media only screen and (max-width: 1130px) {
+        padding: 0 48px;
+        max-width: 100vw;
+    }
 `
 
 export const WelcomeBoxLeft = styled.div`
@@ -105,12 +123,7 @@ export const WelcomeBoxButton = styled.button`
     border: none;
     cursor: pointer;
     transition: 0.2s ease;
-
-    /* &:hover {
-        transform: scale(1.05);
-        transition: 0.5s ease;
-    } */
-        &:hover{
+    &:hover{
         transform: translateY(0);
         /* background: linear-gradient(to left, #ceb6f369 5%, #8f56e5 90%);   */
         background: linear-gradient(to left, rgb(110, 205, 179) 5%, #8f56e5 90%);  
@@ -187,6 +200,24 @@ export const PostingsDiv = styled.div`
 export const Postings = styled.div`
     display: flex;
     gap: 20px;
+
+    @media only screen and (max-width: 1130px) {
+        min-height: 300px;
+        margin-top: 20px;
+        width: 100%;
+        overflow-x: scroll;
+        justify-content: start;
+    }
+`
+
+export const Proces = styled.div`
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media only screen and (max-width: 1130px) {
+        display: none;
+    }
 `
 
 export const PostBox = styled.div<CardProps>`
@@ -202,9 +233,17 @@ export const PostBox = styled.div<CardProps>`
     transition: all 0.2s;
     border: 2.5px solid transparent;
 
+    
+
     &:hover {
         transform: scale(1.05);
         animation: borderAnimation 0.5s linear forwards;
+    }
+
+    @media only screen and (max-width: 1130px) {
+        width: 300px;
+        height: 273px;
+        padding: 15px;
     }
 
     @keyframes borderAnimation {
@@ -318,6 +357,12 @@ export const PostLineDiv = styled.div`
         line-height: 20px; /* 111.111% */
         letter-spacing: 0.36px;
     }
+
+    @media only screen and (max-width: 1130px) {
+        p {
+            font-size: 16px;
+        }
+    }
 `
 
 export const AllAplicationsButton = styled.button`
@@ -351,6 +396,11 @@ export const AllAplicationsButton = styled.button`
         gap: 60px;
     }
 
+    @media only screen and (max-width: 1130px) {
+        width: 260px;
+        margin-top: 5px;
+    }
+
 `
 
 // Recruitment status
@@ -363,6 +413,11 @@ export const StatusContainer = styled.div`
     background: #CFE4FF;
     margin-top: 100px;
     box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
+
+    @media only screen and (max-width: 1130px) {
+        width: 100vw;
+        margin: 100px 20px;
+    }
 `
 
 export const StatusContainerLeft = styled.div`
@@ -396,7 +451,7 @@ export const StatusContainerRight = styled.div`
     gap: 25px;
 `
 
-export const StatusBox = styled.div`
+export const StatusBox = styled.div<CardProps>`
     display: flex;
     height: 52px;
     padding: 10px 15px;
@@ -411,6 +466,62 @@ export const StatusBox = styled.div`
     font-style: normal;
     font-weight: 600;
     line-height: 160%; /* 28.8px */
+    width: 174px;
+
+    border: 2.5px solid transparent;
+    transition: 0.5s;
+
+    &:hover {
+        /* transform: scale(1.05); */
+        animation: borderAnimation 0.5s linear forwards;
+        transition: 0.5s;
+        cursor: pointer;
+    }
+
+    &.status-box-long {
+        width: 212px;
+    }
+
+    @keyframes borderAnimation {
+        0% {
+            border-top-color: transparent;
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        25% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        50% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+        75% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: transparent;
+        }
+        100% {
+            border-top-color: ${props => props.borderColor};
+            border-right-color: ${props => props.borderColor};
+            border-bottom-color: ${props => props.borderColor};
+            border-left-color: ${props => props.borderColor};
+        }
+    }
+
+    @media only screen and (max-width: 1130px) {
+        width: 130px;
+        gap: 18px !important;
+        &.status-box-long2 {
+            width: 174px;
+        }
+    }
 `
 
 export const StatusImgWrapper = styled.div`
@@ -436,6 +547,12 @@ export const AdContainer = styled.div`
         font-weight: 500;
         line-height: normal;
         width: 819px;
+    }
+
+    @media only screen and (max-width: 1130px) {
+        h1 {
+            width: 623px;
+        }
     }
 `
 
@@ -486,6 +603,10 @@ export const AdImg = styled.img`
         50% { transform: translateY(-10px); }
         100% { transform: translateY(0); }
     }
+
+    @media only screen and (max-width: 1130px) {
+        display: none;
+    }
 `
 
 export const JobStatistics = styled.div`
@@ -496,6 +617,9 @@ export const JobStatistics = styled.div`
     position: relative;
     margin-top: 100px;
     
+    @media only screen and (max-width: 1130px) {
+        flex-direction: column;
+    }
 `
 
 export const JobStatisticsLeft = styled.div`
@@ -747,6 +871,12 @@ export const JobStatisticRight = styled.div`
     display: flex;
     flex-direction: column;
     gap: 24px;
+
+    @media only screen and (max-width: 1130px) {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+    }
 `
 
 export const JobTitle = styled.h5`
@@ -867,6 +997,13 @@ export const SavedContainer = styled.div`
     margin-top: 100px;
     margin-bottom: 189px;
     font-family: 'Pretendard-Regular';
+
+    @media only screen and (max-width: 1130px) {
+        
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+    }
 `
 export const SavedItem = styled.div<CardProps>`
     padding: 18px 0px 30px 16px;
@@ -1026,6 +1163,20 @@ export const JobContainerTop = styled.div`
     display: flex;
     gap: 94px;
     margin-top: 60px;
+    border-radius: 4px;
+    border: 1px solid var(--Neutrals-20, #D6DDEB);
+    margin-bottom: 10px;
+
+    :hover {
+        b {
+            color: var(--pastel-blue, #6E86FF);
+        }
+        p {
+            color: var(--Neutrals-100, #25324B);
+            font-size: 18px;
+            font-weight: 600;
+        }
+    }
 `
 export const JobPostingTopItem = styled.div`
     padding: 11px 20px;
@@ -1038,12 +1189,16 @@ export const JobPostingTopItem = styled.div`
     font-family: 'Pretendard-Regular';
 
     b{
-        color: var(--Gray-900, #18191C);
+        color: var(--gray-light, #7D7D7D);
+        font-family: 'Pretendard-Regular';
         font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%;
     }
     p{
         color: var(--gray-light, #7D7D7D);
-        font-size: 16px;
+        font-size: 18px;
     }
     &:hover {
         box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1);

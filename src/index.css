@@ -72,7 +72,6 @@
 
 /* Select */
 .css-23ykcx-JoySelect-root {
-  --Select-radius: none !important;
   width: 314px !important;
   height: 50px !important;
 }
@@ -124,5 +123,14 @@
 }
 
 .ql-editor {
-  background: white;
+  background: #F8F8FD;
+}
+
+
+
+
+@media only screen and (max-width: 1130px) {
+  .chart {
+    width: 200px !important;
+  }
 }

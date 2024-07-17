@@ -14,6 +14,7 @@ export default function JobStatisticsChart() {
         }
         return context.bar.height < 60 ? null : item.value?.toString();
       }}
+      className='chart'
       width={428}
       height={264}
     />

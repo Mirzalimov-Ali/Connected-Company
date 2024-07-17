@@ -1,5 +1,5 @@
 import React from 'react'
-import { EnglishDownArrow, Language, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
+import { EnglishDownArrow, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
 import { MenuButton } from '@mui/joy'
@@ -8,7 +8,7 @@ import downArrow from '../../assets/down-arrow.svg'
 
 function Navbar() {
     return (
-        <div style={{ height: '145.6px' }}>        
+        <NavbarBigContainer>        
             <NavbarContainer>
                 <NavbarCenterContainer style={{width: "1110px", justifyContent: "space-between"}}>
                     <SectionContainer>
@@ -48,10 +48,10 @@ function Navbar() {
                             <NavbarLink>Profile</NavbarLink>
                         </Link>
                         <Link
-                            to={'/employee'}
+                            to={'https://connected-1st.netlify.app'}
                             style={{textDecoration: 'none'}}
                         >
-                            <NavbarLink>For Employee    </NavbarLink>
+                            <NavbarLink>For Employee</NavbarLink>
                         </Link>
                     </SectionContainer>
                 </NavbarCenterContainer>
@@ -81,7 +81,7 @@ function Navbar() {
                         </SectionContainer>
                 </NavbarCenterContainer>
             </NavbarContainer>
-        </div>
+        </NavbarBigContainer>
     )
 }
 
