@@ -96,8 +96,11 @@ export const WelcomeBox = styled.div`
     align-items: center;
 
     @media only screen and (max-width: 1130px) {
-        padding: 0 48px;
-        max-width: 100vw;
+        width: 928px;
+    }
+
+    @media only screen and (max-width: 932px) {
+        width: 100%;
     }
 `
 
@@ -143,6 +146,11 @@ export const WelcomeLeftText = styled.div`
     line-height: normal;
     span {
         font-weight: 600;
+    }
+
+    @media only screen and (max-width: 780px) {
+        font-size: 24px;
+        width: 246px;
     }
 `
 
@@ -195,6 +203,10 @@ export const PostingsDiv = styled.div`
         }
         
     }
+
+    @media only screen and (max-width: 1130px) {
+        display: none;
+    }
 `
 
 export const Postings = styled.div`
@@ -202,11 +214,15 @@ export const Postings = styled.div`
     gap: 20px;
 
     @media only screen and (max-width: 1130px) {
-        min-height: 300px;
+        /* min-height: 300px; */
         margin-top: 20px;
-        width: 100%;
-        overflow-x: scroll;
-        justify-content: start;
+        width: 100vw;
+        justify-content: center;
+        padding: 0 10px;
+    }
+    @media only screen and (max-width: 936px) {
+        flex-direction: column;
+        align-items: center;
     }
 `
 
@@ -241,10 +257,12 @@ export const PostBox = styled.div<CardProps>`
     }
 
     @media only screen and (max-width: 1130px) {
-        width: 300px;
+        width: 393px;
         height: 273px;
         padding: 15px;
     }
+
+    /* @media only screen and (max-width: ) */
 
     @keyframes borderAnimation {
         0% {
@@ -276,6 +294,7 @@ export const PostBox = styled.div<CardProps>`
             border-right-color: ${props => props.borderColor};
             border-bottom-color: ${props => props.borderColor};
             border-left-color: ${props => props.borderColor};
+            box-shadow: 0px 6px 10px 0px ${(props) => props.borderColor};
         }
     }
 `
@@ -342,6 +361,11 @@ export const PostLineThree = styled.div`
     display: flex;
     align-items: center;
     gap: 18px;
+
+    @media only screen and (max-width: 1130px) {
+        justify-content: space-between;
+        width: 100%;
+    }
 `
 
 export const PostLineDiv = styled.div`
@@ -361,6 +385,12 @@ export const PostLineDiv = styled.div`
     @media only screen and (max-width: 1130px) {
         p {
             font-size: 16px;
+        }
+    }       
+
+    @media only screen and (max-width: 950px) {
+        p {
+            font-size: 14px;
         }
     }
 `
@@ -415,8 +445,7 @@ export const StatusContainer = styled.div`
     box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
 
     @media only screen and (max-width: 1130px) {
-        width: 100vw;
-        margin: 100px 20px;
+        width: 96vw;
     }
 `
 
@@ -552,13 +581,22 @@ export const AdContainer = styled.div`
     @media only screen and (max-width: 1130px) {
         h1 {
             width: 623px;
+            margin-left: -200px;
+            text-align: start;
         }
+        gap: 60px;
+        align-items: center;
     }
 `
 
 export const AdWrapper = styled.div`
     display: flex;
     gap: 22px;
+
+    @media only screen and (max-width: 1130px) {
+        width: 100vw;
+        justify-content: center;
+    }
 `
 
 export const AdBox = styled.div`
@@ -592,6 +630,11 @@ export const AdBox = styled.div`
         font-weight: 400;
         line-height: normal;
         width: 234px;
+    }
+
+    @media only screen and (max-width: 1130px) {
+        /* width: 100%; */
+        width: 268px;
     }
 `
 
@@ -641,6 +684,11 @@ export const JobStatisticsLeft = styled.div`
         font-style: normal;
         font-weight: 600;
         line-height: 120%; /* 24px */
+    }
+
+    @media only screen and (max-width: 800px) {
+        width: 394px;
+        margin: auto;
     }
 `
 
@@ -708,6 +756,11 @@ export const Line = styled.div`
     margin-top: 7px;
     position: absolute;
     top: 120px;
+
+    @media only screen and (max-width: 800px) {
+        width: 364px;
+        margin-top: 25px;
+    }
 `
 
 export const TabsText = styled.p<{isActive: boolean}>`
@@ -729,6 +782,9 @@ export const ChartWrapper = styled.div`
     justify-content: space-between;
     margin-top: 45px;
     
+    @media only screen and (max-width: 850px) {
+        flex-direction: column;
+    }
 `
 
 export const Chart = styled.div`
@@ -782,6 +838,14 @@ export const ChartData = styled.div`
     display: flex;
     flex-direction: column;
     gap: 16px;
+
+    @media only screen and (max-width: 850px) {
+        display: flex;
+        width: 100vw;
+        background: red;
+        
+           
+    }
 `
 
 export const ChartDataBox = styled.div`
@@ -877,6 +941,7 @@ export const JobStatisticRight = styled.div`
         flex-direction: row;
         gap: 30px;
     }
+    
 `
 
 export const JobTitle = styled.h5`

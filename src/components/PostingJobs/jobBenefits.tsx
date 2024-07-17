@@ -7,7 +7,7 @@ import InformationImg from '../../assets/jobInformation-icon.svg'
 import jobDescription from '../../assets/active-job-description-icon.svg'
 import benefits from '../../assets/active-job-description-icon.svg'
 
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 import plusIcon from '../../assets/plus-icon-blue.svg'
 
@@ -17,7 +17,13 @@ import developmentIcon from '../../assets/development-icon.svg'
 import closeIcon from '../../assets/close-icon-black.svg'
 
 
+
 function JobBenefit() {
+  const navigate = useNavigate();
+
+  const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+    navigate(-1);
+  };
   return (
     <PostJobContainer>
       <ActivatedUserNavbar/>
@@ -114,7 +120,8 @@ function JobBenefit() {
           </InformationWrapper>
           <Line/>
         </InformationDiv>
-        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px"}}>
+        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px", gap: "20px"}}>
+          <NextStep onClick={handleClick}>Previous</NextStep>
           <Link to={"/"}>
             <NextStep>Posting</NextStep>
           </Link>

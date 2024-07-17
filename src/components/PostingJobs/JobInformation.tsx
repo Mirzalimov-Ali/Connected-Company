@@ -320,7 +320,7 @@ function JobInformation() {
           
           
         </InformationDiv>
-        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px"}}>
+        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", gap: "20px"}}>  
           <Link to={"/job-postings/step2"}>
             <NextStep>Next Step</NextStep>
           </Link>

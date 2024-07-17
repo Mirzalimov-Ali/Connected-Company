@@ -7,7 +7,7 @@ import InformationImg from '../../assets/jobInformation-icon.svg'
 import jobDescription from '../../assets/active-job-description-icon.svg'
 import benefits from '../../assets/benefits-icon.svg'
 
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 import ReactQuill from 'react-quill';
 import 'react-quill/dist/quill.snow.css'; // import Quill styles
@@ -50,6 +50,12 @@ const handleChange4 = (value: string) => {
     setText4(value);
     setCharCount(plainText.length);
   }
+};
+
+const navigate = useNavigate();
+
+const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+  navigate(-1);
 };
 
   return (
@@ -194,7 +200,8 @@ const handleChange4 = (value: string) => {
           </InformationWrapper>
           <Line/>
         </InformationDiv>
-        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px"}}>
+        <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px", gap: "20px"}}>
+          <NextStep onClick={handleClick}>Previous</NextStep>
           <Link to={"/job-postings/step3"}>
             <NextStep>Next Step</NextStep>
           </Link>
