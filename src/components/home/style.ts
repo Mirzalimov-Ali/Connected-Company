@@ -16,8 +16,14 @@ export const NavbarContainer = styled.div`
     background-color: #fff;
     z-index: 99999;
     height: 139px;
+
     @media only screen and (max-width: 1130px) {
         padding: 0 54px;
+    }
+
+    @media only screen and (max-width: 800px) {
+        padding: 0 17px;
+        /* max-width: 100vw; */
     }
 `
 
@@ -61,7 +67,7 @@ export const Language = styled.div`
     font-weight: 500;
     line-height: normal;
 
-    @media only screen and (max-width: 350px) {
+    @media only screen and (max-width: 800px) {
         display: none;
     }
 `
@@ -101,6 +107,8 @@ export const WelcomeBox = styled.div`
 
     @media only screen and (max-width: 932px) {
         width: 100%;
+        height: 250px;
+        padding: 15px;
     }
 `
 
@@ -161,6 +169,10 @@ export const WelcomeRight = styled.img`
         0% { transform: translateY(0); }
         50% { transform: translateY(-10px); }
         100% { transform: translateY(0); }
+    }
+    
+    @media only screen and (max-width: 700px) {
+        width: 147px;
     }
 `
 
@@ -447,6 +459,12 @@ export const StatusContainer = styled.div`
     @media only screen and (max-width: 1130px) {
         width: 96vw;
     }
+
+    @media only screen and (max-width: 800px) {
+        flex-direction: column;
+        gap: 15px;
+        width: 96vw;
+    }
 `
 
 export const StatusContainerLeft = styled.div`
@@ -587,6 +605,15 @@ export const AdContainer = styled.div`
         gap: 60px;
         align-items: center;
     }
+
+    @media only screen and (max-width: 800px) {
+        h1 {
+            font-size: 24px;
+            text-align: center;
+            margin-left: 0;
+            width: 396px;
+        }
+    }
 `
 
 export const AdWrapper = styled.div`
@@ -596,6 +623,10 @@ export const AdWrapper = styled.div`
     @media only screen and (max-width: 1130px) {
         width: 100vw;
         justify-content: center;
+    }
+    @media only screen and (max-width: 800px) {
+        flex-direction: column;
+        align-items: center;
     }
 `
 
@@ -782,7 +813,7 @@ export const ChartWrapper = styled.div`
     justify-content: space-between;
     margin-top: 45px;
     
-    @media only screen and (max-width: 850px) {
+    @media only screen and (max-width: 800px) {
         flex-direction: column;
     }
 `
@@ -839,12 +870,10 @@ export const ChartData = styled.div`
     flex-direction: column;
     gap: 16px;
 
-    @media only screen and (max-width: 850px) {
+    @media only screen and (max-width: 800px) {
         display: flex;
         width: 100vw;
-        background: red;
-        
-           
+        margin-top: 100px;
     }
 `
 
@@ -859,6 +888,11 @@ export const ChartDataBox = styled.div`
     background: var(--Neutrals-0, #FFF);
     width: 228px;
     height: 145px;
+
+    @media only screen and (max-width: 800px) {
+        width: 394px;
+        margin: auto;
+    }
 `
 
 export const ChartDataLineOne = styled.div`
@@ -937,9 +971,14 @@ export const JobStatisticRight = styled.div`
     gap: 24px;
 
     @media only screen and (max-width: 1130px) {
-        display: flex;
+        /* margin-top: 370px; */
         flex-direction: row;
         gap: 30px;
+    }
+
+    @media only screen and (max-width: 800px) {
+        margin-top: 370px;
+        flex-direction: column;
     }
     
 `
@@ -963,6 +1002,10 @@ export const JobOpen = styled.div`
     border: 1px solid var(--Lights-Border, #D6DDEB);
     background: var(--Neutrals-0, #FFF);
     box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
+
+    @media only screen and (max-width: 800px) {
+        width: 396px;
+    }
 `
 
 export const JobDiv = styled.div`
@@ -998,6 +1041,10 @@ export const Summary = styled.div`
     border: 1px solid var(--Lights-Border, #D6DDEB);
     background: var(--Neutrals-0, #FFF);
     box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
+
+    @media only screen and (max-width: 800px) {
+        width: 396px;
+    }
 `
 
 export const JobLine = styled.div`
@@ -1080,18 +1127,6 @@ export const SavedItem = styled.div<CardProps>`
     transition: all 0.2s;
     border: 2.5px solid transparent; 
 
-    /* position: relative;
-    width: 318px;
-    height: 328px;
-    border-radius: 14px;
-    border: 1px solid rgba(20, 20, 20, 0.05);
-    background: #fff;
-    padding: 20px;
-    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.20);
-    cursor: pointer;
-    transition: all 0.2s;
-    border: 2.5px solid transparent; */
-
     &:hover {
         transform: scale(1.05);
         animation: borderAnimation 0.5s linear forwards;
@@ -1128,6 +1163,10 @@ export const SavedItem = styled.div<CardProps>`
             border-bottom-color: ${props => props.borderColor};
             border-left-color: ${props => props.borderColor};
         }
+    }
+
+    @media only screen and (max-width: 800px) {
+        width: 90vw;
     }
 `
 export const SavedWorkTitle = styled.div`

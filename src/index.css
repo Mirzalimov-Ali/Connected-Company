@@ -134,3 +134,9 @@
     width: 200px !important;
   }
 }
+
+@media only screen and (max-width: 800px) {
+  .css-1ncpo9k-JoyMenuButton-root {
+    display: none !important;
+  }
+}
