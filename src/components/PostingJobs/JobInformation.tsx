@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobLocationSearchInput, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
+import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobLocationSearchInput, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, PriceWrapper, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 
 import InformationImg from '../../assets/jobInformation-icon.svg'
@@ -47,6 +47,7 @@ function JobInformation() {
         
         <Title>Post a Job</Title>
         <StepWrapper>
+          {/* Step 1 */}
           <InformationBox>
             <InformationCircle>
               <img src={InformationImg} alt="" />
@@ -59,11 +60,12 @@ function JobInformation() {
 
           <VerticalLine/>
 
+          {/* Step 2  */}
           <InformationBox>
             <InformationCircle style={{background: "#E9EBFD"}}>
               <img src={jobDescription} alt="" />
             </InformationCircle>
-            <InformationTextWrapper>
+            <InformationTextWrapper className='mobile-none-text'>
               <p style={{color: "#7D7D7D"}}>Step 2/3</p>
               <b style={{color: "#6C6C6C"}}>Job Description</b>
             </InformationTextWrapper>
@@ -71,11 +73,12 @@ function JobInformation() {
 
           <VerticalLine/>
 
+          {/* Step 3 */}
           <InformationBox>
             <InformationCircle style={{background: "#E9EBFD"}}>
               <img src={benefits} alt="" />
             </InformationCircle>
-            <InformationTextWrapper>
+            <InformationTextWrapper className='mobile-none-text'>
               <p style={{color: "#7D7D7D"}}>Step 3/3</p>
               <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
             </InformationTextWrapper>
@@ -112,6 +115,7 @@ function JobInformation() {
               <Select
                 placeholder="Select Job Categories"
                 indicator={<KeyboardArrowDown />}
+                className='select'
                 sx={{
                   width: 240,
                   [`& .${selectClasses.indicator}`]: {
@@ -137,7 +141,7 @@ function JobInformation() {
               <InformationDesc>You can select multiple type of <br /> employment</InformationDesc>
             </InformationWrapperLeft>
             <EmploymentRight>
-              <FormGroup>
+              <FormGroup className='grid'>
                 <FormControlLabel control={<Checkbox />} label="Full-Time" />
                 <FormControlLabel control={<Checkbox />} label="Part-Time" />
                 <FormControlLabel control={<Checkbox />} label="Internship" />
@@ -170,19 +174,19 @@ function JobInformation() {
             </InformationWrapperLeft>
 
             <SalaryRight>
-              <div style={{display: "flex", gap:"80px", alignItems: "center", padding: "0 24px"}}>
+              <PriceWrapper>
                 <PriceBox>
                   <span><img src={Krw} alt="" /></span>
-                  <VerticalLine style={{height: "24px"}}/>
+                  <VerticalLine style={{height: "24px"}} className='tiny-line'/>
                   <p>{formatNumber(value[0])}</p>
                 </PriceBox>
                 <p style={{color: "#7C8493", fontFamily: "Pretendard-Regular"}}>to</p>
                 <PriceBox>
                   <span><img src={Krw} alt="" /></span>
-                  <VerticalLine style={{height: "24px"}}/>
+                  <VerticalLine style={{height: "24px"}}  className='tiny-line'/>
                   <p>{formatNumber(value[1])}</p>
                 </PriceBox>
-              </div>
+              </PriceWrapper>
               <Slider
                 getAriaLabel={() => 'Salary range'}
                 value={value}
@@ -203,11 +207,11 @@ function JobInformation() {
               <InformationDesc>You can select the level of language <br /> skill</InformationDesc>
             </InformationWrapperLeft>
             <EmploymentRight>
-              <FormGroup>
+              <FormGroup className='grid'>
                 <FormControlLabel control={<Checkbox />} label="Basic Korean" />
                 <FormControlLabel control={<Checkbox />} label="Advanced" />
                 <FormControlLabel control={<Checkbox />} label="Business" />
-                <FormControlLabel control={<Checkbox />} label="Korean not important" />
+                <FormControlLabel control={<Checkbox />} label="Korean not important" sx={{width: "200px"}}/>
               </FormGroup>
             </EmploymentRight>
           </InformationWrapper>
@@ -223,14 +227,15 @@ function JobInformation() {
               <img src={searchIcon} alt="" style={{position: "absolute", top: '15px', right: "10px"}}/>
             </div>
           </InformationWrapper>
+          <Line/>
 
           <InformationWrapper>
             <InformationWrapperLeft>
-              <InformationTitle>Location</InformationTitle>
-              <InformationDesc>You can search the location of <br /> company</InformationDesc>
+              <InformationTitle>Time</InformationTitle>
+              <InformationDesc>You can select the working time</InformationDesc>
             </InformationWrapperLeft>
             <div>
-              <JobCategoriesText>Working hours</JobCategoriesText>
+              <JobCategoriesText className='mobile-none-text'>Working hours</JobCategoriesText>
               <div style={{display: "flex", gap: "13px", alignItems: "center"}}>
                 <Select
                   placeholder="To"
@@ -317,11 +322,10 @@ function JobInformation() {
               
             </div>
           </InformationWrapper>
-          
-          
         </InformationDiv>
+        
         <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", gap: "20px"}}>  
-          <Link to={"/job-postings/step2"}>
+          <Link to={"/job-postings/step2"} style={{textDecoration: "none"}}>
             <NextStep>Next Step</NextStep>
           </Link>
         </div>

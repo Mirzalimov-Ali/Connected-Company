@@ -1,21 +1,27 @@
 import React from 'react'
 import Navbar from './home/navbar'
-import { JobContainerTop, JobPostingContainer, JobPostingItem, JobPostingItembottom, JobPostingItemTop, JobPostingItemTopRight, JobPostingTopItem, JobPostsContainer, JobsContainer, JobTypeContainer, PurpleButton } from './home/style'
+import { JobContainerTop, JobPostingContainer, JobPostingItem, JobPostingItembottom, JobPostingItemLineOne, JobPostingItemTop, JobPostingItemTopRight, JobPostingTopItem, JobPostingWrapper, JobPostsContainer, JobsContainer, JobTypeContainer, MobileJobPostingWrapper, PurpleButton } from './home/style'
+import ActivatedUserNavbar from './home/activatedUserNavbar';
+
+
+import Select, { selectClasses } from '@mui/joy/Select';
+import Option from '@mui/joy/Option';
+import KeyboardArrowDown from '@mui/icons-material/KeyboardArrowDown';
 
 const getRandomColor = () => {
     const colors = ['#AFBCFF', '#FECFF9', '#CDE8BF', '#FFECA7', '#D2C7DE', '#BDE3F6'];
     return colors[Math.floor(Math.random() * colors.length)];
 };
 
-
 function JobPostings() {
   return (
     <div>
-        <Navbar />
+        {/* <Navbar /> */}
+        <ActivatedUserNavbar/>
 
         <JobsContainer>
             <JobPostingContainer>
-                <div style={{width: "1120px", display: "flex", flexDirection: "column", borderRadius: "8px", border: "1px solid #D6DDEB", background: "#FFF", padding:"10px 32px"}}>
+                <JobPostingWrapper>
                     <h1>Job Posting Management</h1>
 
                     <JobContainerTop>
@@ -53,16 +59,38 @@ function JobPostings() {
                             </div>
                         </JobPostingTopItem>
                     </JobContainerTop>
-                </div>
+                </JobPostingWrapper>
+
+                <MobileJobPostingWrapper>
+                    <p>Job Posting Management</p>
+
+                    <Select
+                        placeholder="Select..."
+                        indicator={<KeyboardArrowDown />}
+                        sx={{
+                            width: 240,
+                            [`& .${selectClasses.indicator}`]: {
+                            transition: '0.2s',
+                            [`&.${selectClasses.expanded}`]: {
+                                transform: 'rotate(-180deg)',
+                            },
+                            },
+                        }}
+                        >
+                            <Option value="all">All</Option>
+                            <Option value="progress">In Progress</Option>
+                            <Option value="closed"> Hiring Closed</Option>
+                    </Select>
+                </MobileJobPostingWrapper>
 
                 <JobPostsContainer>
                     <JobPostingItem borderColor={getRandomColor()}>
                         <JobPostingItemTop>
                             <div>
-                                <div style={{display:"flex", alignItems:"center", gap:"8px"}}>
+                                <JobPostingItemLineOne>
                                     <b>Senior UX Designer</b>
                                     <JobTypeContainer>In progress</JobTypeContainer>
-                                </div>
+                                </JobPostingItemLineOne>
 
                                 <div style={{marginTop:"28px", display:"flex", gap:"16px"}}>
                                     <div style={{display:"flex", alignItems:"center", gap:"6px"}}>

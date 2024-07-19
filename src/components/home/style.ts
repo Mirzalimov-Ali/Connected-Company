@@ -1263,6 +1263,43 @@ export const JobPostingContainer = styled.div`
     }
 `
 
+export const JobPostingWrapper = styled.div`
+    width: 1120px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    border: 1px solid #D6DDEB;
+    background: #FFF;
+    padding: 10px 32px;
+
+    @media only screen and (max-width: 1130px) {
+        width: 928px;
+    }
+
+    @media only screen and (max-width: 960px) {
+        display: none;
+    }
+`
+
+export const MobileJobPostingWrapper = styled.div`
+    display: none;
+    flex-direction: column;
+    gap: 40px;
+
+    p {
+        color: #161C1C;
+        font-family: 'Pretendard-Regular';
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+    }
+
+    @media only screen and (max-width: 980px) {
+        display: flex;
+    }
+`
+
 export const JobContainerTop = styled.div`
     display: flex;
     gap: 94px;
@@ -1367,6 +1404,10 @@ export const JobPostingItem = styled.div<CardProps>`
             border-left-color: ${props => props.borderColor};
         }
     }
+
+    @media only screen and (max-width: 960px) {
+        width: 90vw;
+    }
 `
 
 export const JobPostingItemTop = styled.div`
@@ -1383,6 +1424,22 @@ export const JobPostingItemTop = styled.div`
         font-family: Inter;
         font-size: 14px;
         font-weight: 400;
+    }
+    @media only screen and (max-width: 860px) {
+        h5 {
+            font-size: 18px;
+        }
+        flex-direction: column;
+    }
+`
+
+export const JobPostingItemLineOne = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @media only screen and (max-width: 860px) {
+        justify-content: space-between;
     }
 `
 
@@ -1417,6 +1474,19 @@ export const JobPostingItemTopRight = styled.div`
         font-size: 20px;
         font-weight: 500;
         text-transform: capitalize;
+    }
+
+    @media only screen and (max-width: 860px) {
+        gap: 0;
+        justify-content: space-between;
+        div {
+            gap: 0;
+            margin-top: 30px;
+            justify-content: space-between;
+        }
+        p {
+            font-size: 18px;
+        }
     }
 `
 
