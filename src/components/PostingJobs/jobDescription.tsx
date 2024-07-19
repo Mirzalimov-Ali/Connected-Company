@@ -70,7 +70,7 @@ const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
             <InformationCircle>
               <img src={InformationImg} alt="" />
             </InformationCircle>
-            <InformationTextWrapper>
+            <InformationTextWrapper className='mobile-none-text'>
               <p>Step 1/3</p>
               <b>Job Information</b>
             </InformationTextWrapper>
@@ -94,7 +94,7 @@ const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
             <InformationCircle style={{background: "#E9EBFD"}}>
               <img src={benefits} alt="" />
             </InformationCircle>
-            <InformationTextWrapper>
+            <InformationTextWrapper className='mobile-none-text'>
               <p style={{color: "#7D7D7D"}}>Step 3/3</p>
               <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
             </InformationTextWrapper>
@@ -202,7 +202,7 @@ const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
         </InformationDiv>
         <div style={{display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px", gap: "20px"}}>
           <NextStep onClick={handleClick}>Previous</NextStep>
-          <Link to={"/job-postings/step3"}>
+          <Link to={"/job-postings/step3"} style={{textDecoration: "none"}}>
             <NextStep>Next Step</NextStep>
           </Link>
         </div>
