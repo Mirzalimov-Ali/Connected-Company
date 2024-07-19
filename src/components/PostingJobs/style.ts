@@ -452,6 +452,10 @@ export const Grid = styled.div`
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
     margin-top: 16px;
+
+    @media only screen and (max-width: 950px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
 `
 
 export const GridBox = styled.div`
