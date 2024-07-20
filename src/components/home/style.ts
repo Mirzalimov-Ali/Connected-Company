@@ -621,7 +621,7 @@ export const AdContainer = styled.div`
         width: 819px;
     }
 
-    @media only screen and (max-width: 1130px) {
+    @media only screen and (max-width: 1170px) {
         h1 {
             width: 623px;
             margin-left: -200px;
@@ -649,7 +649,8 @@ export const AdWrapper = styled.div`
         width: 100vw;
         justify-content: center;
     }
-    @media only screen and (max-width: 800px) {
+    
+    @media only screen and (max-width: 860px) {
         flex-direction: column;
         align-items: center;
     }
@@ -689,7 +690,6 @@ export const AdBox = styled.div`
     }
 
     @media only screen and (max-width: 1130px) {
-        /* width: 100%; */
         width: 268px;
     }
 `
@@ -703,7 +703,7 @@ export const AdImg = styled.img`
         100% { transform: translateY(0); }
     }
 
-    @media only screen and (max-width: 1130px) {
+    @media only screen and (max-width: 1170px) {
         display: none;
     }
 `

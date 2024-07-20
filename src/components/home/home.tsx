@@ -355,7 +355,7 @@ function Home() {
                 <p>Follow simple steps, you will post a job so easy and fast</p>
               </AdBox>
             </AdWrapper>
-            <AdImg src={womens} alt="" />``
+            <AdImg src={womens} alt="" />
           </div>
         </AdContainer>
 
