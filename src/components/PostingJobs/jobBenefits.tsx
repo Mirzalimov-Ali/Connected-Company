@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { AddBenefitButton, CloseIcon, Grid, GridBox, GridBoxBottom, GridBoxTop, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, SalaryRight, StepWrapper, Title, VerticalLine } from './style';
+import { AddBenefitButton, CloseIcon, Grid, GridBox, GridBoxBottom, GridBoxTop, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, SalaryRight, StepTextWrapper, StepWrapper, StepWrapperMini, Title, VerticalLine } from './style';
 import ActivatedUserNavbar from '../home/activatedUserNavbar';
 import InformationImg from '../../assets/jobInformation-icon.svg';
 import jobDescription from '../../assets/active-job-description-icon.svg';
@@ -53,6 +53,7 @@ function JobBenefit() {
 
           <Title>Post a Job</Title>
           <StepWrapper>
+            <StepWrapperMini>
             <InformationBox>
               <InformationCircle>
                 <img src={InformationImg} alt="" />
@@ -86,6 +87,12 @@ function JobBenefit() {
                 <b>Perks & Benefit</b>
               </InformationTextWrapper>
             </InformationBox>
+            </StepWrapperMini>
+            <StepTextWrapper>
+            <p>Step 3/3</p>
+            <div />
+            <b>Job Benefits</b>
+          </StepTextWrapper>
           </StepWrapper>
 
           <InformationDiv>

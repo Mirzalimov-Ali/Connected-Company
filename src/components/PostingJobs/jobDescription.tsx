@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
+import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, SalaryRight, Skill, Skills, SkillWrapper, StepTextWrapper, StepWrapper, StepWrapperMini, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 
 import InformationImg from '../../assets/jobInformation-icon.svg'
@@ -66,6 +66,7 @@ const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
         <PostJobMiniWrapper>
         <Title>Post a Job</Title>
         <StepWrapper>
+          <StepWrapperMini>
           <InformationBox>
             <InformationCircle>
               <img src={InformationImg} alt="" />
@@ -99,6 +100,12 @@ const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
               <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
             </InformationTextWrapper>
           </InformationBox>
+          </StepWrapperMini>
+          <StepTextWrapper>
+            <p>Step 2/3</p>
+            <div />
+            <b>Job Description</b>
+          </StepTextWrapper>
         </StepWrapper>
 
         <InformationDiv>

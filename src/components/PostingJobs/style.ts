@@ -162,7 +162,7 @@ export const InformationTextWrapper = styled.div`
         &.mobile-none-text {
             display: none;
         }
-
+        display: none;
         flex-direction: row;
         align-items: center;
         gap: 12px;
