@@ -50,7 +50,8 @@ export const StepWrapper = styled.div`
     display: flex;
     padding: 14px 24px;
     justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    /* align-items: center; */
     border-radius: 4px;
     border: 1px solid var(--Neutrals-20, #D6DDEB);
 
@@ -60,6 +61,52 @@ export const StepWrapper = styled.div`
 
     @media only screen and (max-width: 950px) {
         height: 126px;
+    }
+`
+
+export const StepWrapperMini = styled.div`
+    width: 1048px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media only screen and (max-width: 1130px) {
+        width: 100%;
+        justify-content: space-between;
+    }
+`
+
+export const StepTextWrapper = styled.div`
+    display: none;
+    gap: 6px;
+    align-items: center;
+    
+    p {
+        color: var(--Brands-Primary, #4640DE);
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+    }
+    b {
+        color: var(--Neutrals-100, #25324B);
+        font-feature-settings: 'cv11' on;
+        font-family: 'Pretendard-Regular';
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 120%; /* 24px */
+    }
+    div {
+        width: 1px;
+        height: 26px;
+        background: var(--Neutrals-20, #D6DDEB);
+    }
+
+    @media only screen and (max-width: 950px) {
+        display: flex;
     }
 `
 
@@ -132,6 +179,7 @@ export const PriceWrapper = styled.div`
         width: 100%;
         justify-content: space-between;
         gap: 0;
+        padding: 0;
     }
 `
 

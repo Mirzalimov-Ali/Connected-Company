@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobLocationSearchInput, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, PriceWrapper, SalaryRight, Skill, Skills, SkillWrapper, StepWrapper, Title, VerticalLine } from './style'
+import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobLocationSearchInput, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, PriceWrapper, SalaryRight, Skill, Skills, SkillWrapper, StepTextWrapper, StepWrapper, StepWrapperMini, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 
 import InformationImg from '../../assets/jobInformation-icon.svg'
@@ -47,12 +47,13 @@ function JobInformation() {
         
         <Title>Post a Job</Title>
         <StepWrapper>
+          <StepWrapperMini>
           {/* Step 1 */}
           <InformationBox>
             <InformationCircle>
               <img src={InformationImg} alt="" />
             </InformationCircle>
-            <InformationTextWrapper>
+            <InformationTextWrapper className='mobile-none-text'>
               <p>Step 1/3</p>
               <b>Job Information</b>
             </InformationTextWrapper>
@@ -83,6 +84,12 @@ function JobInformation() {
               <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
             </InformationTextWrapper>
           </InformationBox>
+          </StepWrapperMini>
+          <StepTextWrapper>
+            <p>Step 1/3</p>
+            <div />
+            <b>Job Information</b>
+          </StepTextWrapper>
         </StepWrapper>
 
         <Line style={{marginTop: "70px"}}/>
