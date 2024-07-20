@@ -43,8 +43,15 @@ export const SectionContainer = styled.div`
     display: flex;
     align-items: center;
     gap: 40px;
-    Link{
+    Link {
         color: #000;
+    }
+    img {
+        transition: 0.3s;
+    }
+    img:hover {
+        transform: scale(1.08);
+        transition: 0.7s;
     }
     
 `
@@ -199,6 +206,10 @@ export const PostingsWrapper = styled.div`
         line-height: normal;
         text-align: start;
     }
+
+    @media only screen and (max-width: 936px) {
+        align-items: center;
+    } 
 `
 
 export const PostingsDiv = styled.div`
@@ -216,8 +227,9 @@ export const PostingsDiv = styled.div`
         
     }
 
-    @media only screen and (max-width: 1130px) {
-        display: none;
+    @media only screen and (max-width: 936px) {
+        /* margin-left: 100px; */
+        /* width: ; */
     }
 `
 
@@ -496,6 +508,19 @@ export const StatusContainerRight = styled.div`
     gap: 25px;
 `
 
+export const StatusContainerRightLineOne = styled.div`
+    display: flex;
+    /* display: grid; */
+    /* grid-template-columns: repeat(3, 1fr); */
+    gap: 25px;
+
+    @media only screen and (max-width: 575px) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+`
+
 export const StatusBox = styled.div<CardProps>`
     display: flex;
     height: 52px;
@@ -567,6 +592,7 @@ export const StatusBox = styled.div<CardProps>`
         &.status-box-long2 {
             width: 174px;
         }
+        font-size: 16px;
     }
 `
 

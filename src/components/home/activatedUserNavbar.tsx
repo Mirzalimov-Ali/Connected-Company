@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
@@ -7,8 +7,16 @@ import { MenuButton } from '@mui/joy'
 import downArrow from '../../assets/down-arrow.svg'
 import CompanyLogo from '../../assets/navbar-logo.svg'
 import downArrow2 from '../../assets/down-arrow2.svg'
+import { Languages } from './languages'
+
 
 function ActivatedUserNavbar() {
+  const [selectedLanguage, setSelectedLanguage] = useState<string>('ENGLISH');
+
+  const handleMenuItemClick = (language: string) => {
+    setSelectedLanguage(language);
+  };
+
     return (
         <NavbarBigContainer>        
             <NavbarContainer>
@@ -21,7 +29,7 @@ function ActivatedUserNavbar() {
                         <Dropdown className="dropdown">
                             <MenuButton sx={{ border: "none" }}>
                             <Language>
-                                <div>ENGLISH</div>
+                                <div>{selectedLanguage}</div>
                                 <img src={downArrow} alt='' />
                             </Language>
                             </MenuButton>
@@ -34,13 +42,19 @@ function ActivatedUserNavbar() {
                                     zIndex: '99999999'
                                 }}
                             >
-                                <MenuItem>한국어</MenuItem>
-                                <MenuItem>Русский</MenuItem>
-                                <MenuItem>O’zbekcha</MenuItem>
-                                <MenuItem>Nepali</MenuItem>
-                                <MenuItem>Filipino</MenuItem>
-                                <MenuItem>Монгол хэл</MenuItem>
-                                <MenuItem>Bahasa indonesia</MenuItem>
+                                {/* <MenuItem onClick={() => handleMenuItemClick('ENGLISH')}>ENGLISH</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('한국어')}>한국어</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('Русский')}>Русский</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('O’zbekcha')}>O’zbekcha</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('Nepali')}>Nepali</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('Filipino')}>Filipino</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('Монгол хэл')}>Монгол хэл</MenuItem>
+                                <MenuItem onClick={() => handleMenuItemClick('Bahasa indonesia')}>Bahasa indonesia</MenuItem> */}
+                                {Languages.map((language) => (
+                                    <MenuItem key={language} onClick={() => handleMenuItemClick(language)}>
+                                        {language}
+                                    </MenuItem>
+                                ))}
                             </Menu>
                         </Dropdown>
                         <ActivatedNavbar>
