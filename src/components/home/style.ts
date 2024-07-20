@@ -159,10 +159,11 @@ export const WelcomeLeftText = styled.div`
     font-style: normal;
     font-weight: 500;
     line-height: normal;
+
     span {
         font-weight: 600;
     }
-
+    
     @media only screen and (max-width: 780px) {
         font-size: 24px;
         width: 246px;
@@ -284,6 +285,10 @@ export const PostBox = styled.div<CardProps>`
         width: 393px;
         height: 273px;
         padding: 15px;
+    }
+
+    @media only screen and (max-width: 450px) {
+        width: 100%;
     }
 
     @keyframes borderAnimation {
@@ -719,6 +724,10 @@ export const JobStatistics = styled.div`
     @media only screen and (max-width: 1130px) {
         flex-direction: column;
     }
+
+    @media only screen and (max-width: 450px) {
+        width: 100%;
+    }
 `
 
 export const JobStatisticsLeft = styled.div`
@@ -918,6 +927,10 @@ export const ChartDataBox = styled.div`
         width: 394px;
         margin: auto;
     }
+
+    @media only screen and (max-width: 450px) {
+        width: 95%;
+    }
 `
 
 export const ChartDataLineOne = styled.div`
@@ -1031,6 +1044,11 @@ export const JobOpen = styled.div`
     @media only screen and (max-width: 800px) {
         width: 396px;
     }
+
+    @media only screen and (max-width: 450px) {
+        width: 95%;
+        margin: auto;
+    }
 `
 
 export const JobDiv = styled.div`
@@ -1069,6 +1087,10 @@ export const Summary = styled.div`
 
     @media only screen and (max-width: 800px) {
         width: 396px;
+    }
+    @media only screen and (max-width: 450px) {
+        width: 95%;
+        margin: auto;
     }
 `
 
@@ -1335,7 +1357,8 @@ export const JobsContainer = styled.div`
 
 export const JobPostingContainer = styled.div`
     margin-top: 100px;
-    margin-bottom: 547px;
+    margin-bottom: 100px;
+
     h1{
         color: #161C1C;
         font-family: 'Pretendard-Regular';

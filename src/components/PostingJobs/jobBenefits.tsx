@@ -88,11 +88,12 @@ function JobBenefit() {
               </InformationTextWrapper>
             </InformationBox>
             </StepWrapperMini>
+            
             <StepTextWrapper>
-            <p>Step 3/3</p>
-            <div />
-            <b>Job Benefits</b>
-          </StepTextWrapper>
+              <p>Step 3/3</p>
+              <div />
+              <b>Job Benefits</b>
+            </StepTextWrapper>
           </StepWrapper>
 
           <InformationDiv>
