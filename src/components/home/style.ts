@@ -274,8 +274,6 @@ export const PostBox = styled.div<CardProps>`
         padding: 15px;
     }
 
-    /* @media only screen and (max-width: ) */
-
     @keyframes borderAnimation {
         0% {
             border-top-color: transparent;
@@ -284,29 +282,29 @@ export const PostBox = styled.div<CardProps>`
             border-left-color: transparent;
         }
         25% {
-            border-top-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
             border-right-color: transparent;
             border-bottom-color: transparent;
             border-left-color: transparent;
         }
         50% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
+            border-right-color: ${(props) => props.borderColor};
             border-bottom-color: transparent;
             border-left-color: transparent;
         }
         75% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
+            border-right-color: ${(props) => props.borderColor};
+            border-bottom-color: ${(props) => props.borderColor};
             border-left-color: transparent;
         }
         100% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: ${props => props.borderColor};
-            border-left-color: ${props => props.borderColor};
-            box-shadow: 0px 6px 10px 0px ${(props) => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
+            border-right-color: ${(props) => props.borderColor};
+            border-bottom-color: ${(props) => props.borderColor};
+            border-left-color: ${(props) => props.borderColor};
+            box-shadow: 0px 6px 10px 10px ${(props) => props.borderColor};
         }
     }
 `
@@ -537,28 +535,29 @@ export const StatusBox = styled.div<CardProps>`
             border-left-color: transparent;
         }
         25% {
-            border-top-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
             border-right-color: transparent;
             border-bottom-color: transparent;
             border-left-color: transparent;
         }
         50% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
+            border-right-color: ${(props) => props.borderColor};
             border-bottom-color: transparent;
             border-left-color: transparent;
         }
         75% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
+            border-right-color: ${(props) => props.borderColor};
+            border-bottom-color: ${(props) => props.borderColor};
             border-left-color: transparent;
         }
         100% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: ${props => props.borderColor};
-            border-left-color: ${props => props.borderColor};
+            border-top-color: ${(props) => props.borderColor};
+            border-right-color: ${(props) => props.borderColor};
+            border-bottom-color: ${(props) => props.borderColor};
+            border-left-color: ${(props) => props.borderColor};
+            box-shadow: 0px 6px 10px 1px ${(props) => props.borderColor};
         }
     }
 
@@ -1103,6 +1102,42 @@ export const ColorDiv = styled.div`
 
 // ============= saved Container ==============
 export const SavedContainer = styled.div`
+    /* display: flex;
+    gap: 104px;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 189px;
+    font-family: 'Pretendard-Regular';
+
+    @media only screen and (max-width: 1130px) {
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+    } */
+
+    display: flex;
+    .mobile-flex-img {
+        display: none;
+    }
+    @media only screen and (max-width: 1130px) {
+        .mobile-flex-img {
+            display: flex;
+            margin-top: 100px;
+        }
+        align-items: start;
+        justify-content: space-between;
+        width: 90%;
+    }
+
+    @media only screen and (max-width: 850px) {
+        .mobile-flex-img {
+            display: none;
+        }
+        justify-content: center;
+    }
+`
+
+export const SavedWrapper = styled.div`
     display: flex;
     gap: 104px;
     align-items: center;
@@ -1111,12 +1146,20 @@ export const SavedContainer = styled.div`
     font-family: 'Pretendard-Regular';
 
     @media only screen and (max-width: 1130px) {
-        
         flex-direction: column;
         align-items: start;
         justify-content: start;
+
+        height: 500px;
+        overflow-y: scroll;
+    }
+
+    @media only screen and (max-width: 850px) {
+        height: auto;
+        overflow-y: none;
     }
 `
+  
 export const SavedItem = styled.div<CardProps>`
     padding: 18px 0px 30px 16px;
     background: white;
@@ -1127,7 +1170,7 @@ export const SavedItem = styled.div<CardProps>`
     transition: all 0.2s;
     border: 2.5px solid transparent; 
 
-    &:hover {
+    /* &:hover {
         transform: scale(1.05);
         animation: borderAnimation 0.5s linear forwards;
     }
@@ -1162,6 +1205,20 @@ export const SavedItem = styled.div<CardProps>`
             border-right-color: ${props => props.borderColor};
             border-bottom-color: ${props => props.borderColor};
             border-left-color: ${props => props.borderColor};
+        }
+    } */
+
+        &:hover {
+        transform: scale(1.03);
+        animation: boxShadowAnimation 0.5s forwards;
+    }
+
+    @keyframes boxShadowAnimation {
+        0% {
+            box-shadow: -16px 0 16px -8px rgb(99 99 255 / 0%), 0px 4px 4px -4px rgba(12, 12, 13, 0.05);
+        }
+        100% {
+            box-shadow: 0px 16px 16px -8px rgb(99 99 255 / 28%), 0px 4px 4px -4px rgba(12, 12, 13, 0.05);
         }
     }
 

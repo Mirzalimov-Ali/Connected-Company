@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { AdBox, AdContainer, AdImg, AdWrapper, AllAplicationsButton, Applied, Chart, ChartColorData, ChartData, ChartDataBox, ChartDataDiv, ChartDataLineOne, ChartDataLineTwo, ChartDataMiniDiv, ChartDate, ChartWrapper, ColorLine, ColorMiniDiv, Company, HomeWrapper, JobDesc, JobDiv, JobH1, JobLine, JobMidLine, JobOpen, JobStatistic, JobStatisticRight, JobStatistics, JobStatisticsHeader, JobStatisticsHeaderLeft, JobStatisticsLeft, JobStatisticsRight, JobTitle, Line, PeopleDiv, PostBox, PostDescription, Postings, PostingsDiv, PostingsWrapper, PostLineDiv, PostLineOne, PostLineThree, PostName, Procent, Proces, SavedContainer, SavedItem, SavedItemBottom, SavedItemTop, SavedWorkTitle, StatusBox, StatusContainer, StatusContainerLeft, StatusContainerRight, StatusH1, StatusImgWrapper, StatusP, Summary, Tablist, TabsText, UserNumber, WelcomeBox, WelcomeBoxButton, WelcomeBoxLeft, WelcomeLeftText, WelcomeRight } from './style'
+import { AdBox, AdContainer, AdImg, AdWrapper, AllAplicationsButton, Applied, Chart, ChartColorData, ChartData, ChartDataBox, ChartDataDiv, ChartDataLineOne, ChartDataLineTwo, ChartDataMiniDiv, ChartDate, ChartWrapper, ColorLine, ColorMiniDiv, Company, HomeWrapper, JobDesc, JobDiv, JobH1, JobLine, JobMidLine, JobOpen, JobStatistic, JobStatisticRight, JobStatistics, JobStatisticsHeader, JobStatisticsHeaderLeft, JobStatisticsLeft, JobStatisticsRight, JobTitle, Line, PeopleDiv, PostBox, PostDescription, Postings, PostingsDiv, PostingsWrapper, PostLineDiv, PostLineOne, PostLineThree, PostName, Procent, Proces, SavedContainer, SavedItem, SavedItemBottom, SavedItemTop, SavedWorkTitle, SavedWrapper, StatusBox, StatusContainer, StatusContainerLeft, StatusContainerRight, StatusH1, StatusImgWrapper, StatusP, Summary, Tablist, TabsText, UserNumber, WelcomeBox, WelcomeBoxButton, WelcomeBoxLeft, WelcomeLeftText, WelcomeRight } from './style'
 import { Link } from 'react-router-dom'
 import JobStatisticsChart from './jobStatisticsChart';
 
@@ -355,12 +355,13 @@ function Home() {
                 <p>Follow simple steps, you will post a job so easy and fast</p>
               </AdBox>
             </AdWrapper>
-            <AdImg src={womens} alt="" />
+            <AdImg src={womens} alt="" />``
           </div>
         </AdContainer>
 
       {/* ================ saved-works / job-offer ================ */}
         <SavedContainer>
+          <SavedWrapper>
           <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
               <SavedWorkTitle>
                 <p>Saved Workers</p>
@@ -671,7 +672,9 @@ function Home() {
               </SavedItemBottom>
             </SavedItem>
           </div>
+          </SavedWrapper>
 
+          <AdImg src={womens} className='mobile-flex-img'/>
         </SavedContainer>
         </div>
     </div>
