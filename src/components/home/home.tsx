@@ -20,11 +20,14 @@ import personIcon from '../../assets/person-icon.svg'
 import people1 from '../../assets/people1.svg'
 import people2 from '../../assets/person2.svg'
 
+import ApexCharts from 'apexcharts'
+import ApexChart from './chart';
 
 const getRandomColor = () => {
   const colors = ['#AFBCFF', '#FECFF9', '#CDE8BF', '#FFECA7', '#D2C7DE', '#BDE3F6'];
   return colors[Math.floor(Math.random() * colors.length)];
 }; 
+
 
 function Home() {
   const [ statistics, setStatistics ] = useState<string>("week");
@@ -37,6 +40,8 @@ function Home() {
         <div style={{background: "#F8F8FF", minHeight: "100vh", display:"flex", flexDirection:"column", alignItems:"center"}}>
 
         <HomeWrapper>
+          <ApexChart/>
+
           <WelcomeBox>
             <WelcomeBoxLeft>
               <WelcomeLeftText>“ Hello, <span>URconnection</span>, Welcome!</WelcomeLeftText>
