@@ -1181,19 +1181,6 @@ export const ColorDiv = styled.div`
 
 // ============= saved Container ==============
 export const SavedContainer = styled.div`
-    /* display: flex;
-    gap: 104px;
-    align-items: center;
-    margin-top: 100px;
-    margin-bottom: 189px;
-    font-family: 'Pretendard-Regular';
-
-    @media only screen and (max-width: 1130px) {
-        flex-direction: column;
-        align-items: start;
-        justify-content: start;
-    } */
-
     display: flex;
     .mobile-flex-img {
         display: none;
@@ -1249,45 +1236,7 @@ export const SavedItem = styled.div<CardProps>`
     transition: all 0.2s;
     border: 2.5px solid transparent; 
 
-    /* &:hover {
-        transform: scale(1.05);
-        animation: borderAnimation 0.5s linear forwards;
-    }
-
-    @keyframes borderAnimation {
-        0% {
-            border-top-color: transparent;
-            border-right-color: transparent;
-            border-bottom-color: transparent;
-            border-left-color: transparent;
-        }
-        25% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: transparent;
-            border-bottom-color: transparent;
-            border-left-color: transparent;
-        }
-        50% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: transparent;
-            border-left-color: transparent;
-        }
-        75% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: ${props => props.borderColor};
-            border-left-color: transparent;
-        }
-        100% {
-            border-top-color: ${props => props.borderColor};
-            border-right-color: ${props => props.borderColor};
-            border-bottom-color: ${props => props.borderColor};
-            border-left-color: ${props => props.borderColor};
-        }
-    } */
-
-        &:hover {
+    &:hover {
         transform: scale(1.03);
         animation: boxShadowAnimation 0.5s forwards;
     }
@@ -1305,11 +1254,13 @@ export const SavedItem = styled.div<CardProps>`
         width: 90vw;
     }
 `
+
 export const SavedWorkTitle = styled.div`
     display: flex;
     align-items: center;
     gap: 12px;
     margin-bottom: 5px;
+    width: 230px;
     p{
         color: #000;
         font-family: 'Pretendard-Regular';
@@ -1326,6 +1277,7 @@ export const SavedWorkTitle = styled.div`
             color: #be9cf3;
             cursor: pointer;
         }
+        width: 230px;
     }
 `
 
@@ -1539,6 +1491,7 @@ export const JobPostingItem = styled.div<CardProps>`
             border-right-color: ${props => props.borderColor};
             border-bottom-color: ${props => props.borderColor};
             border-left-color: ${props => props.borderColor};
+            box-shadow: 0px 6px 10px 1px ${(props) => props.borderColor};
         }
     }
 
@@ -1646,7 +1599,7 @@ export const PurpleButton = styled.button`
 
     &:hover{
         transform: translateY(0);
-        background: linear-gradient(to left, #E3D3FB 5%, #CDE8BF 90%);  
+        /* background: linear-gradient(to left, #E3D3FB 5%, #CDE8BF 90%);   */
         box-shadow: 5px 0px 10px 0px #00000021;
         transition: 0.3s;
         color: black;

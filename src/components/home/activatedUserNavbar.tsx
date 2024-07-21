@@ -11,7 +11,7 @@ import { Languages } from './languages'
 
 
 function ActivatedUserNavbar() {
-  const [selectedLanguage, setSelectedLanguage] = useState<string>('ENGLISH');
+  const [selectedLanguage, setSelectedLanguage] = useState<string>('English');
 
   const handleMenuItemClick = (language: string) => {
     setSelectedLanguage(language);

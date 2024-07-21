@@ -24,7 +24,7 @@ import people2 from '../../assets/person2.svg'
 const getRandomColor = () => {
   const colors = ['#AFBCFF', '#FECFF9', '#CDE8BF', '#FFECA7', '#D2C7DE', '#BDE3F6'];
   return colors[Math.floor(Math.random() * colors.length)];
-};
+}; 
 
 function Home() {
   const [ statistics, setStatistics ] = useState<string>("week");
