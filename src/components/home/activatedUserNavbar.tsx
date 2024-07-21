@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
+import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, EnglishDownArrow, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
 import { MenuButton } from '@mui/joy'
@@ -30,7 +30,7 @@ function ActivatedUserNavbar() {
                             <MenuButton sx={{ border: "none" }}>
                             <Language>
                                 <div>{selectedLanguage}</div>
-                                <img src={downArrow} alt='' />
+                                <EnglishDownArrow src={downArrow} alt='' />
                             </Language>
                             </MenuButton>
                             <Menu

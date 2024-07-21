@@ -117,6 +117,10 @@ export const WelcomeBox = styled.div`
         height: 250px;
         padding: 15px;
     }
+
+    @media only screen and (max-width: 450px) {
+        width: 97%;
+    }
 `
 
 export const WelcomeBoxLeft = styled.div`
@@ -150,6 +154,10 @@ export const WelcomeBoxButton = styled.button`
         gap: 10px;
         color: black;
     }
+
+    @media only screen and (max-width: 450px) {
+        width: 100%;
+    }
 `
 
 export const WelcomeLeftText = styled.div`
@@ -181,6 +189,10 @@ export const WelcomeRight = styled.img`
     
     @media only screen and (max-width: 700px) {
         width: 147px;
+    }
+
+    @media only screen and (max-width: 450px) {
+        width: 30%;
     }
 `
 
@@ -726,7 +738,7 @@ export const JobStatistics = styled.div`
     }
 
     @media only screen and (max-width: 450px) {
-        width: 100%;
+        max-width: 97vw;
     }
 `
 
@@ -785,6 +797,10 @@ export const JobStatisticsRight = styled.div`
     background: #AFBCFF;
     width: 204px;
     height: 48px;
+
+    @media only screen and (max-width: 450px) {
+        display: none !important;
+    }
 `
 
 interface JobStatisticProps {
@@ -806,7 +822,6 @@ export const JobStatistic = styled.button<JobStatisticProps>`
     border: none;
     cursor: pointer;
     width: 66px;
-    
 `
 
 export const Tablist = styled.div`
@@ -924,12 +939,13 @@ export const ChartDataBox = styled.div`
     height: 145px;
 
     @media only screen and (max-width: 800px) {
-        width: 394px;
+        /* width: 394px; */
+        width: 100vw;
         margin: auto;
     }
 
     @media only screen and (max-width: 450px) {
-        width: 95%;
+        width: 100vw !important;
     }
 `
 
@@ -1018,7 +1034,6 @@ export const JobStatisticRight = styled.div`
         margin-top: 370px;
         flex-direction: column;
     }
-    
 `
 
 export const JobTitle = styled.h5`
@@ -1660,7 +1675,9 @@ export const CompanyName = styled.div`
     line-height: 160%; 
 `
 
-export const EnglishDownArrow = styled.img``
+export const EnglishDownArrow = styled.img`
+    
+`
 
 export const PeopleDiv = styled.div`
     display: flex;
