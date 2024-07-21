@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 
 import { AddSkillButton, EmploymentRight, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, JobCategoriesText, JobLocationSearchInput, JobTitleWrapperBox, JobTitleWrapperInput, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, PriceBox, PriceWrapper, SalaryRight, Skill, Skills, SkillWrapper, StepTextWrapper, StepWrapper, StepWrapperMini, Title, VerticalLine } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
@@ -29,12 +29,32 @@ function formatNumber(value: any) {
   return value.toLocaleString();
 }
 
+const skillsData = [
+  {
+    id: 1,
+    skill: "Graphic Design",
+  },
+  {
+    id: 2,
+    skill: "Communication",
+  },
+  {
+    id: 3,
+    skill: "Illustrator",
+  }
+]
+
 
 function JobInformation() {
   const [value, setValue] = React.useState<number[]>([3000000, 7000000]);
 
   const handleChange = (event: Event, newValue: number | number[]) => {
     setValue(newValue as number[]);
+  };
+
+  const [skillsList, setSkillsList] = useState(skillsData);
+  const handleRemoveSkill = (id: number) => {
+    setSkillsList(prev => prev.filter(skill => skill.id !== id));
   };
 
   return (
@@ -81,9 +101,10 @@ function JobInformation() {
             </InformationCircle>
             <InformationTextWrapper className='mobile-none-text'>
               <p style={{color: "#7D7D7D"}}>Step 3/3</p>
-              <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
+              <b style={{color: "#6C6C6C"}}>Benefit</b>
             </InformationTextWrapper>
           </InformationBox>
+
           </StepWrapperMini>
           <StepTextWrapper>
             <p>Step 1/3</p>
@@ -165,10 +186,16 @@ function JobInformation() {
             </InformationWrapperLeft>
             <SkillWrapper>
                 <AddSkillButton><img src={plusIcon} alt="" />Add Skills</AddSkillButton>
-                <Skills>
+                {/* <Skills>
                   <Skill><p>Graphic Design</p><img src={closeIcon} alt="" /></Skill>
                   <Skill><p>Communication</p><img src={closeIcon} alt="" /></Skill>
                   <Skill><p>Illustrator</p><img src={closeIcon} alt="" /></Skill>
+                </Skills> */}
+
+                <Skills>
+                  {skillsList.map((data) => (
+                    <Skill key={data.id}><p>{data.skill}</p><img src={closeIcon} alt="" onClick={() => handleRemoveSkill(data.id)}/></Skill>
+                  ))}
                 </Skills>
             </SkillWrapper>
           </InformationWrapper>

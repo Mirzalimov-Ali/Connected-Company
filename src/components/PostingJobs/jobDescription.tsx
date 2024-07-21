@@ -97,7 +97,7 @@ const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
             </InformationCircle>
             <InformationTextWrapper className='mobile-none-text'>
               <p style={{color: "#7D7D7D"}}>Step 3/3</p>
-              <b style={{color: "#6C6C6C"}}>Perks & Benefit</b>
+              <b style={{color: "#6C6C6C"}}>Benefit</b>
             </InformationTextWrapper>
           </InformationBox>
           </StepWrapperMini>

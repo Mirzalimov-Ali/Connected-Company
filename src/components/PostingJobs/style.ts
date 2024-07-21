@@ -65,15 +65,17 @@ export const StepWrapper = styled.div`
 `
 
 export const StepWrapperMini = styled.div`
-    width: 1048px;
+    width: 1014px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-right: 25px;
 
     @media only screen and (max-width: 1130px) {
         width: 100%;
         justify-content: space-between;
+        padding-right: 0;
     }
 `
 

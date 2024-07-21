@@ -84,7 +84,7 @@ function JobBenefit() {
               </InformationCircle>
               <InformationTextWrapper>
                 <p>Step 3/3</p>
-                <b>Perks & Benefit</b>
+                <b>Benefit</b>
               </InformationTextWrapper>
             </InformationBox>
             </StepWrapperMini>

@@ -121,6 +121,10 @@ export const WelcomeBox = styled.div`
     @media only screen and (max-width: 450px) {
         width: 97%;
     }
+
+    @media only screen and (max-width: 400px) {
+        min-width: 100vw;
+    }
 `
 
 export const WelcomeBoxLeft = styled.div`
@@ -158,6 +162,10 @@ export const WelcomeBoxButton = styled.button`
     @media only screen and (max-width: 450px) {
         width: 100%;
     }
+
+    @media only screen and (max-width: 400px) {
+        width: 90vw;
+    }
 `
 
 export const WelcomeLeftText = styled.div`
@@ -193,6 +201,10 @@ export const WelcomeRight = styled.img`
 
     @media only screen and (max-width: 450px) {
         width: 30%;
+    }
+
+    @media only screen and (max-width: 400px) {
+        display: none;
     }
 `
 
@@ -739,6 +751,10 @@ export const JobStatistics = styled.div`
 
     @media only screen and (max-width: 450px) {
         max-width: 97vw;
+    }
+
+    @media only screen and (max-width: 400px) {
+        display: none;
     }
 `
 
@@ -1639,6 +1655,10 @@ export const PurpleButton = styled.button`
     &.red-button {
         background: red;
     }
+
+    @media only screen and (max-width: 460px) {
+        width: 20%;
+    }
 `
 
 export const ActivatedNavbar = styled.div`
@@ -1675,9 +1695,7 @@ export const CompanyName = styled.div`
     line-height: 160%; 
 `
 
-export const EnglishDownArrow = styled.img`
-    
-`
+export const EnglishDownArrow = styled.img``
 
 export const PeopleDiv = styled.div`
     display: flex;
@@ -1687,3 +1705,4 @@ export const PeopleDiv = styled.div`
     }
 
 `
+

@@ -264,7 +264,7 @@ function Home() {
               </ChartData>
             </ChartWrapper>
           </JobStatisticsLeft>
-
+          
           <JobStatisticRight>
             <JobOpen>
               <JobTitle>Job Open</JobTitle>
@@ -362,316 +362,316 @@ function Home() {
       {/* ================ saved-works / job-offer ================ */}
         <SavedContainer>
           <SavedWrapper>
-          <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
-              <SavedWorkTitle>
-                <p>Saved Workers</p>
+            <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
+                <SavedWorkTitle>
+                  <p>Saved Workers</p>
+                    <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="ic:round-navigate-next">
+                    <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
+                    </g>
+                  </svg>
+                </SavedWorkTitle>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg1} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
+                  </div>
+                  <Applied>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Applied</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
+                  </div>
+                  <div className='purple'>
+                    1997.09.09
+                  </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg2} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
+                  </div>
+                  <Applied>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Applied</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
+                  </div>
+                  <div className='purple'>
+                    1997.09.09
+                  </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg3} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
+                  </div>
+                  <Applied>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Applied</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
+                  </div>
+                  <div className='purple'>
+                    1997.09.09
+                  </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg1} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
+                  </div>
+                  <Applied>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Applied</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
+                  </div>
+                  <div className='purple'>
+                    1997.09.09
+                  </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+            </div>
+
+            {/* ============= job-offer ================ */}
+            <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
+                <SavedWorkTitle>
+                  <p>Job Offer</p>
                   <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <g id="ic:round-navigate-next">
                   <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
                   </g>
-                </svg>
-              </SavedWorkTitle>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg1} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
-                  </div>
-                </div>
-                <Applied>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
                   </svg>
-                  <p>Applied</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg2} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                </SavedWorkTitle>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg1} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
                   </div>
-                </div>
-                <Applied>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Applied</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg3} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                  <Applied className='green'>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="black"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Checked</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
                   </div>
-                </div>
-                <Applied>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Applied</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg1} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                  <div className='purple'>
+                    1997.09.09
                   </div>
-                </div>
-                <Applied>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Applied</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-          </div>
-
-          {/* ============= job-offer ================ */}
-          <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
-              <SavedWorkTitle>
-                <p>Job Offer</p>
-                <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g id="ic:round-navigate-next">
-                <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
-                </g>
-                </svg>
-              </SavedWorkTitle>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg1} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                  <div className='green'>
+                    Russian 
                   </div>
-                </div>
-                <Applied className='green'>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="black"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Checked</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg2} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                </SavedItemBottom>
+              </SavedItem>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg2} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
                   </div>
-                </div>
-                <Applied>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Not Checked</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg3} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                  <Applied>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Not Checked</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
                   </div>
-                </div>
-                <Applied>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Offer Accepted</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-            <SavedItem borderColor={getRandomColor()}>
-              <SavedItemTop>
-                <div style={{display:"flex", gap:"22px", }}>
-                  <img src={userImg1} alt="" />
-                  <div>
-                    <b>Design Lead</b>
-                    <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                  <div className='purple'>
+                    1997.09.09
                   </div>
-                </div>
-                <Applied className='pink'>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <g clip-path="url(#clip0_104_8270)">
-                      <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="black"/>
-                    </g>
-                    <defs>
-                      <clipPath id="clip0_104_8270">
-                        <rect width="12" height="12" fill="white"/>
-                      </clipPath>
-                    </defs>
-                  </svg>
-                  <p>Offer Declined</p>
-                </Applied>
-              </SavedItemTop>
-              <SavedItemBottom>
-                <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
-                  <img src={personIcon} alt="" />
-                  Marria Joyce
-                </div>
-                <div className='purple'>
-                  1997.09.09
-                </div>
-                <div className='green'>
-                  Russian 
-                </div>
-              </SavedItemBottom>
-            </SavedItem>
-          </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg3} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
+                  </div>
+                  <Applied>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="white"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Offer Accepted</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
+                  </div>
+                  <div className='purple'>
+                    1997.09.09
+                  </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+              <SavedItem borderColor={getRandomColor()}>
+                <SavedItemTop>
+                  <div style={{display:"flex", gap:"22px", }}>
+                    <img src={userImg1} alt="" />
+                    <div>
+                      <b>Design Lead</b>
+                      <p style={{fontSize:"12px", marginTop:"3px"}}>URconnection</p>
+                    </div>
+                  </div>
+                  <Applied className='pink'>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_104_8270)">
+                        <path d="M6 1C3.24 1 1 3.24 1 6C1 8.76 3.24 11 6 11C8.76 11 11 8.76 11 6C11 3.24 8.76 1 6 1ZM4.645 8.145L2.85 6.35C2.655 6.155 2.655 5.84 2.85 5.645C3.045 5.45 3.36 5.45 3.555 5.645L5 7.085L8.44 3.645C8.635 3.45 8.95 3.45 9.145 3.645C9.34 3.84 9.34 4.155 9.145 4.35L5.35 8.145C5.16 8.34 4.84 8.34 4.645 8.145Z" fill="black"/>
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_104_8270">
+                          <rect width="12" height="12" fill="white"/>
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <p>Offer Declined</p>
+                  </Applied>
+                </SavedItemTop>
+                <SavedItemBottom>
+                  <div className='pink' style={{display: "flex", alignItems: "center", gap: "8px"}}>
+                    <img src={personIcon} alt="" />
+                    Marria Joyce
+                  </div>
+                  <div className='purple'>
+                    1997.09.09
+                  </div>
+                  <div className='green'>
+                    Russian 
+                  </div>
+                </SavedItemBottom>
+              </SavedItem>
+            </div>
           </SavedWrapper>
 
           <AdImg src={womens} className='mobile-flex-img'/>
