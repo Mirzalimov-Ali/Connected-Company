@@ -69,8 +69,8 @@ function JobPostings() {
                         indicator={<KeyboardArrowDown />}
                         sx={{
                             width: 240,
-                            [`& .${selectClasses.indicator}`]: {
-                            transition: '0.2s',
+                            [`&.${selectClasses.indicator}`]: {
+                                transition: '0.2s',
                             [`&.${selectClasses.expanded}`]: {
                                 transform: 'rotate(-180deg)',
                             },

@@ -27,6 +27,28 @@ export const NavbarContainer = styled.div`
     }
 `
 
+export const ProfileWrapper = styled.div`
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28.5px;
+    background: #fff;
+`
+
+export const ProfileWrapperMini = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--black-main, #161C1C);
+    font-family: 'Pretendard-Regular';
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 14px; /* 77.778% */
+    letter-spacing: -0.25px;
+`
+
 export const NavbarCenterContainer = styled.div`
     display: flex;
     justify-content: space-between;
@@ -1682,6 +1704,9 @@ export const ActivatedNavbar = styled.div`
     display: flex;
     gap: 16px;
     align-items: center;
+    .hello {
+        
+    }
 `
 
 export const ActivatedNavbarRight = styled.div`
@@ -1712,7 +1737,9 @@ export const CompanyName = styled.div`
     line-height: 160%; 
 `
 
+
 export const EnglishDownArrow = styled.img``
+
 
 export const PeopleDiv = styled.div`
     display: flex;
@@ -1722,4 +1749,3 @@ export const PeopleDiv = styled.div`
     }
 
 `
-

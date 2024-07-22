@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, EnglishDownArrow, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, SectionContainer } from './style'
+import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, EnglishDownArrow, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, ProfileWrapper, ProfileWrapperMini, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
 import { MenuButton } from '@mui/joy'
@@ -19,6 +19,24 @@ function ActivatedUserNavbar() {
     setSelectedLanguage(language);
   };
 
+  // Profile  
+  const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  
+  const toggleDropdown = () => {
+    setIsDropdownOpen(!isDropdownOpen);
+  };
+
+  const handleProfileLinkClick = () => {
+    setIsProfileDropdownOpen(false); 
+  };
+
+  const toggleProfileDropdown = () => {
+    setIsProfileDropdownOpen(!isProfileDropdownOpen);
+  };
+
+
+
     return (
         <NavbarBigContainer>        
             <NavbarContainer>
@@ -29,6 +47,7 @@ function ActivatedUserNavbar() {
     
                     <SectionContainer>
                         <img src={chatIcon} alt="" />
+                        {/* English */}
                         <Dropdown className="dropdown">
                             <MenuButton sx={{ border: "none" }}>
                             <Language>
@@ -45,14 +64,6 @@ function ActivatedUserNavbar() {
                                     zIndex: '99999999'
                                 }}
                             >
-                                {/* <MenuItem onClick={() => handleMenuItemClick('ENGLISH')}>ENGLISH</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('한국어')}>한국어</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('Русский')}>Русский</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('O’zbekcha')}>O’zbekcha</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('Nepali')}>Nepali</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('Filipino')}>Filipino</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('Монгол хэл')}>Монгол хэл</MenuItem>
-                                <MenuItem onClick={() => handleMenuItemClick('Bahasa indonesia')}>Bahasa indonesia</MenuItem> */}
                                 {Languages.map((language) => (
                                     <MenuItem key={language} onClick={() => handleMenuItemClick(language)}>
                                         {language}
@@ -60,20 +71,179 @@ function ActivatedUserNavbar() {
                                 ))}
                             </Menu>
                         </Dropdown>
+                        
+                        {/* Profile */}
                         <ActivatedNavbar>
-                            <img src={CompanyLogo} alt="" />
-                            <ActivatedNavbarRight>
+                            <img src={CompanyLogo} alt=""  className='hello'/>
+                            {/* <ActivatedNavbarRight>
                                 <div>
                                     <p>UrConnection</p>
                                     <img src={downArrow2} alt="" />
                                 </div>
                                 <CompanyName>Company</CompanyName>
-                            </ActivatedNavbarRight>
+                            </ActivatedNavbarRight> */}
+
+                            <Dropdown
+                                className="dropdown"
+                                onOpen={() => setIsProfileDropdownOpen(true)}
+                                onClose={() => setIsProfileDropdownOpen(false)}
+                            >
+                            <MenuButton
+                                sx={{ 
+                                    border: "none", 
+                                    '&:hover': {
+                                        background: 'transparent', 
+                                    },
+                                }}
+                                onClick={toggleProfileDropdown}
+                            >
+                                <ActivatedNavbarRight style={{display: "flex"}}>
+                                    <div>
+                                        <p>UrConnection</p>
+                                        <img src={downArrow2} alt="" />
+                                    </div>
+                                    <CompanyName>Company</CompanyName>
+                                </ActivatedNavbarRight>
+                            </MenuButton>
+                            <Menu
+                                sx={{
+                                    border: "none",
+                                    fontFamily: "Montserrat",
+                                    fontSize: "14px",
+                                    fontWeight: "600",
+                                    zIndex: "99999999",
+                                    borderRadius: '14px',
+                                    padding: '-10px'
+                                }}
+                            >
+                                <MenuItem sx={{ padding: '0', borderRadius: '14px', background: '#fff'}}>
+                                    <ProfileWrapper>
+                                        <Link
+                                            to={"/application"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Company Profile</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/profile"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Post a Job</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/jop-posting-step1"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>All Applicants</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/application"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Job Statistics</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/application"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Recruitment Status</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/saved-applicants"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Saved Applicants</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/job-offer"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Job Offer</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <Link
+                                            to={"/settings"}
+                                            style={{ textDecoration: 'none' }}
+                                            onClick={handleProfileLinkClick}
+                                        >
+                                            <ProfileWrapperMini>
+                                                <img
+                                                    src=""
+                                                    alt=""
+                                                />
+                                                <p>Settings</p>
+                                            </ProfileWrapperMini>
+                                        </Link>
+                                        <ProfileWrapperMini>
+                                            <img
+                                                src=""
+                                                alt=""
+                                            />
+                                            <p>Log Out</p>
+                                        </ProfileWrapperMini>
+                                    </ProfileWrapper>
+                                </MenuItem>
+                            </Menu>
+                        </Dropdown>
                         </ActivatedNavbar>
                     </SectionContainer>
                 </NavbarCenterContainer>
 
+
+
+
                 <SectionContainer><NavbarLine style={{marginBottom: "-5px"}}/></SectionContainer>
+
+
+
 
                 <NavbarCenterContainer style={{justifyContent: 'flex-start'}}>
                         <SectionContainer>
