@@ -9,6 +9,8 @@ import CompanyLogo from '../../assets/navbar-logo.svg'
 import downArrow2 from '../../assets/down-arrow2.svg'
 import { Languages } from './languages'
 
+import chatIcon from '../../assets/chat-icon.svg'
+
 
 function ActivatedUserNavbar() {
   const [selectedLanguage, setSelectedLanguage] = useState<string>('English');
@@ -24,8 +26,9 @@ function ActivatedUserNavbar() {
                     <SectionContainer>
                         <NavLink to={'/'}><img src={require('../../assets/logo.png')} alt="" /></NavLink>
                     </SectionContainer>
-
+    
                     <SectionContainer>
+                        <img src={chatIcon} alt="" />
                         <Dropdown className="dropdown">
                             <MenuButton sx={{ border: "none" }}>
                             <Language>

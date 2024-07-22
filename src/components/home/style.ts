@@ -1494,7 +1494,8 @@ export const JobPostingTopItem = styled.div`
         font-size: 18px;
     }
     &:hover {
-        box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1);
+        /* box-shadow: 0px 12px 48px 0px rgba(0, 44, 109, 0.1); */
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
         cursor: pointer;
         border-radius: 10px;
         transition: 0.5s;
