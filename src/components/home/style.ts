@@ -84,6 +84,12 @@ export const SectionContainer = styled.div`
     
 `
 
+export const ChatImg = styled.img`
+    @media only screen and (max-width: 450px) {
+        display: none;
+    }
+`
+
 export const NavbarLink = styled.div`
     color: #000;
     font-family: 'Pretendard-Regular';
@@ -1002,6 +1008,7 @@ export const ChartColorData = styled.div`
         align-items: center;
         gap: 8px;
     }
+    
     span {
         width: 16px;
         height: 16px;

@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { ActivatedNavbar, ActivatedNavbarRight, CompanyName, EnglishDownArrow, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, ProfileWrapper, ProfileWrapperMini, SectionContainer } from './style'
+import { ActivatedNavbar, ActivatedNavbarRight, ChatImg, CompanyName, EnglishDownArrow, Language, NavbarBigContainer, NavbarCenterContainer, NavbarContainer, NavbarLine, NavbarLink, ProfileWrapper, ProfileWrapperMini, SectionContainer } from './style'
 import { Link, NavLink } from 'react-router-dom'
 import { Dropdown, Menu, MenuItem } from '@mui/joy'
 import { MenuButton } from '@mui/joy'
@@ -55,7 +55,7 @@ function ActivatedUserNavbar() {
                     </SectionContainer>
     
                     <SectionContainer>
-                        <img src={chatIcon} alt="" />
+                        <ChatImg src={chatIcon} alt="" />
                         {/* English */}
                         <Dropdown className="dropdown">
                             <MenuButton sx={{ border: "none" }}>
@@ -141,7 +141,7 @@ function ActivatedUserNavbar() {
                                             </ProfileWrapperMini>
                                         </Link>
                                         <Link
-                                            to={"/profile"}
+                                            to={"/job-postings/step1"}
                                             style={{ textDecoration: 'none' }}
                                             onClick={handleProfileLinkClick}
                                         >
@@ -212,7 +212,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src={chatIcon}
+                                                    src={chattingIcon}
                                                     alt=""
                                                 />
                                                 <p>Job Offer</p>

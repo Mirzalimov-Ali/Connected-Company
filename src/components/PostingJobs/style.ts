@@ -239,6 +239,29 @@ export const InformationWrapper = styled.div`
     }
 `
 
+export const WorkingConditionsWrapper = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+`
+
+export const WorkingConditionWrapperBottom = styled.div`
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    align-items: end;
+
+    @media only screen and (max-width: 1130px) {
+        width: 100%;
+    }
+
+    @media only screen and (max-width: 950px) {
+        flex-direction: column;
+        align-items: start;
+        gap: 10px;
+    }
+`
+
 export const InformationWrapperLeft = styled.div`
     width: 450px;
 
@@ -562,5 +585,63 @@ export const GridBoxBottom = styled.div`
         font-weight: 400;
         line-height: 160%; /* 25.6px */
         width: 242px;
+    }
+`
+
+
+export const SelectLabel = styled.label`
+    color: #515B6F;
+    font-family: 'Pretendard-Regular';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 142.857% */
+`
+
+export const SelectWrapper = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+`
+
+export const RadioWrapper = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+
+    label {
+        color: var(--black-main, #161C1C);
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 25.6px */
+        cursor: pointer;
+    }
+`
+
+export const ConditionsWrapper = styled.div`
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+
+    @media only screen and (max-width: 1130px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+`
+
+export const ConditionBox = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    label {
+        color: var(--Neutrals-80, #515B6F);
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 160%; /* 25.6px */
     }
 `
