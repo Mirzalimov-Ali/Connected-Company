@@ -101,7 +101,7 @@ export const WelcomeBox = styled.div`
     background: #E3D3FB;
     box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.18);
 
-    margin-top: 40px;
+    margin-top: 100px;
     padding: 35px;
 
     display: flex;
@@ -240,9 +240,6 @@ export const PostingsWrapper = styled.div`
 export const PostingsDiv = styled.div`
     display: flex;
     align-items: center;
-    h2 {
-        transition: 0.5s;
-    }
     &:hover {
         h2 {
             margin-right: 30px;
@@ -255,6 +252,70 @@ export const PostingsDiv = styled.div`
     @media only screen and (max-width: 936px) {
         /* margin-left: 100px; */
         /* width: ; */
+    }
+`
+
+export const ViewAllPostingsText = styled.h2`
+    transition: 0.5s;
+    &:hover {
+        margin-right: 30px;
+        transition: 0.7s;
+        color: #9322C8;
+    }
+
+
+
+
+
+
+    position: relative;
+    color: #161c1c;
+    font-family: 'Pretendard-Regular';
+    font-size: 35px !important;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    z-index: 99;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &::before {
+        content: '';  
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 100%;
+        height: 9px;
+        background: #e3d3fb;
+        box-shadow: 0px 4px 5px 0px #dbd8d8, 0px -5px 9px 5px #dfcbfd;
+        z-index: -99;
+        transition: width 0.5s ease;
+    }
+
+    &.new::before{
+        background: #c4dfdd;
+        box-shadow: 0px 4px 5px 0px #dbd8d8, -0px -5px 9px 5px #c4dfdd;
+    }
+
+    &.parttime::before{
+        background: #b5c2f3a3;
+        box-shadow: 0px 4px 5px 0px #dbd8d8, -0px -5px 9px 5px #c2c4fdf2;
+    }
+    
+    &.together::before{
+        background: #b5c2f3a3;
+        box-shadow: 0px 4px 5px 0px #e3d3fb, -0px -5px 9px 5px #c2c4fdf2;
+        height: 1px;
+    }
+    
+    &:hover::before {
+        width: 100%;
+    }    
+    
+    &:hover{
+        transform: scale(1.06);
+        transition: 0.3s;
     }
 `
 
@@ -955,13 +1016,12 @@ export const ChartDataBox = styled.div`
     height: 145px;
 
     @media only screen and (max-width: 800px) {
-        /* width: 394px; */
-        width: 100vw;
+        width: 394px;
         margin: auto;
     }
 
     @media only screen and (max-width: 450px) {
-        width: 100vw !important;
+        width: 90vw !important;
     }
 `
 
@@ -1252,6 +1312,9 @@ export const SavedItem = styled.div<CardProps>`
 
     @media only screen and (max-width: 800px) {
         width: 90vw;
+        &:hover {
+            transform: none;
+        }
     }
 `
 
