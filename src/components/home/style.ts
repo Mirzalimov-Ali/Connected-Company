@@ -31,7 +31,7 @@ export const ProfileWrapper = styled.div`
     padding: 24px;
     display: flex;
     flex-direction: column;
-    gap: 28.5px;
+    /* gap: 28.5px; */
     background: #fff;
 `
 
@@ -47,6 +47,12 @@ export const ProfileWrapperMini = styled.div`
     font-weight: 400;
     line-height: 14px; /* 77.778% */
     letter-spacing: -0.25px;
+    padding: 12px 20px;
+
+    &:hover {
+        background: gainsboro;
+        border-radius: 10px;
+    }
 `
 
 export const NavbarCenterContainer = styled.div`

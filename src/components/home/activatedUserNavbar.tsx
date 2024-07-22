@@ -12,6 +12,15 @@ import { Languages } from './languages'
 import chatIcon from '../../assets/chat-icon.svg'
 
 
+import companyProfileImg from '../../assets/company-profile-icon.svg'
+import personIcon from '../../assets/blue-person-icon.svg'
+import dataIcon from '../../assets/data-icon.svg'
+import blueMark from '../../assets/mark-icon.svg'
+import chattingIcon from '../../assets/chat-icon.svg'
+import settingIcon from '../../assets/blue-setting-icon.svg'
+import logoutIcon from '../../assets/logout-icon.svg'
+
+
 function ActivatedUserNavbar() {
   const [selectedLanguage, setSelectedLanguage] = useState<string>('English');
 
@@ -125,7 +134,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={companyProfileImg}
                                                     alt=""
                                                 />
                                                 <p>Company Profile</p>
@@ -138,7 +147,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={personIcon}
                                                     alt=""
                                                 />
                                                 <p>Post a Job</p>
@@ -151,7 +160,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={personIcon}
                                                     alt=""
                                                 />
                                                 <p>All Applicants</p>
@@ -164,7 +173,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={dataIcon}
                                                     alt=""
                                                 />
                                                 <p>Job Statistics</p>
@@ -177,7 +186,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={dataIcon}
                                                     alt=""
                                                 />
                                                 <p>Recruitment Status</p>
@@ -190,7 +199,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={blueMark}
                                                     alt=""
                                                 />
                                                 <p>Saved Applicants</p>
@@ -203,7 +212,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={chatIcon}
                                                     alt=""
                                                 />
                                                 <p>Job Offer</p>
@@ -216,7 +225,7 @@ function ActivatedUserNavbar() {
                                         >
                                             <ProfileWrapperMini>
                                                 <img
-                                                    src=""
+                                                    src={settingIcon}
                                                     alt=""
                                                 />
                                                 <p>Settings</p>
@@ -224,7 +233,7 @@ function ActivatedUserNavbar() {
                                         </Link>
                                         <ProfileWrapperMini>
                                             <img
-                                                src=""
+                                                src={logoutIcon}
                                                 alt=""
                                             />
                                             <p>Log Out</p>
