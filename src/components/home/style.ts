@@ -1698,7 +1698,6 @@ export const PurpleButton = styled.button`
 
     &:hover{
         transform: translateY(0);
-        /* background: linear-gradient(to left, #E3D3FB 5%, #CDE8BF 90%);   */
         box-shadow: 5px 0px 10px 0px #00000021;
         transition: 0.3s;
         color: black;

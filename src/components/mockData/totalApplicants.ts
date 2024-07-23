@@ -7,9 +7,10 @@ export interface Employee {
     hiringStage: 'Inreview' | 'Applied' | 'Declined' | 'Hired' | 'Accepted';
     appliedDate: string; // Masalan: '13 July, 2024'
     jobRole: 'Designer' | 'JavaScript Dev' | 'Golang Dev' | '.NET Dev' | 'Graphic Design';
+    id: number;
 }
   
-export const mockData: Employee[] = [
+export const totalApplicantsMock: Employee[] = [
 {
     photo: '',
     fullName: 'Dilshod Tashkentov',
@@ -17,6 +18,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Applied',
     appliedDate: '15 June, 2024',
     jobRole: 'Designer',
+    id: 1,
 },
 {
     photo: '',
@@ -25,6 +27,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Inreview',
     appliedDate: '20 June, 2024',
     jobRole: 'JavaScript Dev',
+    id: 2,
 },
 {
     photo: '',
@@ -33,6 +36,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Hired',
     appliedDate: '05 July, 2024',
     jobRole: 'Golang Dev',
+    id: 3,
 },
 {
     photo: '',
@@ -41,6 +45,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Accepted',
     appliedDate: '10 July, 2024',
     jobRole: 'Graphic Design',
+    id: 4,
 },
 {
     photo: '',
@@ -49,6 +54,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Declined',
     appliedDate: '25 June, 2024',
     jobRole: '.NET Dev',
+    id: 5,
 },
 {
     photo: '',
@@ -57,6 +63,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Applied',
     appliedDate: '12 July, 2024',
     jobRole: 'JavaScript Dev',
+    id: 6,
 },
 {
     photo: '',
@@ -65,6 +72,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Hired',
     appliedDate: '30 June, 2024',
     jobRole: 'Designer',
+    id: 7,
 },
 {
     photo: '',
@@ -73,6 +81,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Inreview',
     appliedDate: '08 July, 2024',
     jobRole: 'Golang Dev',
+    id: 8,
 },
 {
     photo: '',
@@ -81,6 +90,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Accepted',
     appliedDate: '18 July, 2024',
     jobRole: 'Graphic Design',
+    id: 9,
 },
 {
     photo: '',
@@ -89,6 +99,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Declined',
     appliedDate: '02 July, 2024',
     jobRole: 'JavaScript Dev',
+    id: 10,
 },
 {
     photo: '',
@@ -97,6 +108,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Inreview',
     appliedDate: '22 June, 2024',
     jobRole: 'Golang Dev',
+    id: 11,
 },
 {
     photo: '',
@@ -105,6 +117,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Hired',
     appliedDate: '07 July, 2024',
     jobRole: '.NET Dev',
+    id: 12,
 },
 {
     photo: '',
@@ -113,6 +126,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Applied',
     appliedDate: '01 July, 2024',
     jobRole: 'Designer',
+    id: 13,
 },
 {
     photo: '',
@@ -121,6 +135,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Accepted',
     appliedDate: '13 July, 2024',
     jobRole: 'JavaScript Dev',
+    id: 14,
 },
 {
     photo: '',
@@ -129,6 +144,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Hired',
     appliedDate: '19 June, 2024',
     jobRole: 'Graphic Design',
+    id: 15,
 },
 {
     photo: '',
@@ -137,6 +153,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Declined',
     appliedDate: '28 June, 2024',
     jobRole: 'Golang Dev',
+    id: 16,
 },
 {
     photo: '',
@@ -145,6 +162,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Inreview',
     appliedDate: '23 June, 2024',
     jobRole: '.NET Dev',
+    id: 17,
 },
 {
     photo: '',
@@ -153,6 +171,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Accepted',
     appliedDate: '29 June, 2024',
     jobRole: 'Designer',
+    id: 18,
 },
 {
     photo: '',
@@ -161,6 +180,7 @@ export const mockData: Employee[] = [
     hiringStage: 'Applied',
     appliedDate: '11 July, 2024',
     jobRole: 'JavaScript Dev',
+    id: 19,
 },
 ];
   

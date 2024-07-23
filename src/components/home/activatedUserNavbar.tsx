@@ -128,7 +128,7 @@ function ActivatedUserNavbar() {
                                 <MenuItem sx={{ padding: '0', borderRadius: '14px', background: '#fff'}}>
                                     <ProfileWrapper>
                                         <Link
-                                            to={"/application"}
+                                            to={"/profile"}
                                             style={{ textDecoration: 'none' }}
                                             onClick={handleProfileLinkClick}
                                         >
@@ -154,7 +154,7 @@ function ActivatedUserNavbar() {
                                             </ProfileWrapperMini>
                                         </Link>
                                         <Link
-                                            to={"/jop-posting-step1"}
+                                            to={"/total-applicants"}
                                             style={{ textDecoration: 'none' }}
                                             onClick={handleProfileLinkClick}
                                         >
