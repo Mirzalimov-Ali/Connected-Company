@@ -389,12 +389,7 @@ function Home() {
           <SavedWrapper>
             <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
                 <SavedWorkTitle>
-                  <p>Saved Workers</p>
-                    <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <g id="ic:round-navigate-next">
-                    <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
-                    </g>
-                  </svg>
+                  <ViewAllPostingsText className='long-text'>Saved Workers</ViewAllPostingsText>
                 </SavedWorkTitle>
               <SavedItem borderColor={getRandomColor()}>
                 <SavedItemTop>
@@ -545,12 +540,7 @@ function Home() {
             {/* ============= job-offer ================ */}
             <div style={{display:"flex", gap:"30px", flexDirection:"column"}}>
                 <SavedWorkTitle>
-                  <p>Job Offer</p>
-                  <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g id="ic:round-navigate-next">
-                  <path id="Vector" d="M8.35529 8.26309C8.24267 8.34595 8.15331 8.44436 8.09235 8.5527C8.03138 8.66105 8 8.77719 8 8.89448C8 9.01178 8.03138 9.12792 8.09235 9.23626C8.15331 9.34461 8.24267 9.44302 8.35529 9.52588L13.0691 13.0008L8.35529 16.4757C8.12813 16.6431 8.00051 16.8703 8.00051 17.1071C8.00051 17.3439 8.12813 17.571 8.35529 17.7385C8.58245 17.9059 8.89055 18 9.2118 18C9.53305 18 9.84114 17.9059 10.0683 17.7385L15.6447 13.6277C15.7573 13.5448 15.8467 13.4464 15.9077 13.3381C15.9686 13.2297 16 13.1136 16 12.9963C16 12.879 15.9686 12.7629 15.9077 12.6545C15.8467 12.5462 15.7573 12.4478 15.6447 12.3649L10.0683 8.25414C9.60664 7.91381 8.8291 7.91381 8.35529 8.26309Z" fill="#161C1C"/>
-                  </g>
-                  </svg>
+                  <ViewAllPostingsText>Job Offer</ViewAllPostingsText>
                 </SavedWorkTitle>
               <SavedItem borderColor={getRandomColor()}>
                 <SavedItemTop>

@@ -294,13 +294,9 @@ export const ViewAllPostingsText = styled.h2`
     &:hover {
         margin-right: 30px;
         transition: 0.7s;
-        color: #9322C8;
+        /* color: #9322C8; */
+        color: #161c1c;
     }
-
-
-
-
-
 
     position: relative;
     color: #161c1c;
@@ -319,13 +315,14 @@ export const ViewAllPostingsText = styled.h2`
         bottom: 0;
         left: 0;
         width: 0;
-        height: 100%;
+        /* height: 100%; */
         height: 9px;
         background: #e3d3fb;
         box-shadow: 0px 4px 5px 0px #dbd8d8, 0px -5px 9px 5px #dfcbfd;
         z-index: -99;
         transition: width 0.5s ease;
     }
+
 
     &.new::before{
         background: #c4dfdd;
@@ -350,6 +347,10 @@ export const ViewAllPostingsText = styled.h2`
     &:hover{
         transform: scale(1.06);
         transition: 0.3s;
+    }
+
+    &.long-text {
+        min-width: 240px;
     }
 `
 
@@ -573,7 +574,8 @@ export const AllAplicationsButton = styled.button`
     }
 
     @media only screen and (max-width: 1130px) {
-        width: 260px;
+        /* width: 260px; */
+        width: 100%;
         margin-top: 5px;
     }
 

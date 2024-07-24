@@ -13,6 +13,7 @@ export const Wrapper = styled.div`
     align-items: center;
     flex-direction: column;
     gap: 16px;
+    margin-bottom: 100px;
 `
 
 export const TotalApplicantsWrapper = styled.div`
@@ -21,6 +22,7 @@ export const TotalApplicantsWrapper = styled.div`
     width: 1119px;
     background: var(--Neutrals-0, #FFF);
     height: 163px;
+    user-select: none;
 `
 
 export const TotalApplicantsWrapperTop = styled.div`
@@ -106,14 +108,13 @@ export const TotalApplicantsBottomText = styled.p`
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
-    line-height: 160%; /* 28.8px */
+    line-height: 160%; 
 `
 
 export const TotalApplicantsDiv = styled.div`
     display: flex;
     align-items: center;
     gap: 24px;
-    /* width: 254px; */
     width: 300px;
 `
 
@@ -136,10 +137,6 @@ export const TotalApplicantsBox = styled.div`
     }
     cursor: pointer;
 `
-
-
-
-
 
 export const TotalTableContainer = styled.table`
     display: flex;
