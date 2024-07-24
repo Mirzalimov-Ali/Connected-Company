@@ -1,4 +1,4 @@
-// import React, { useState } from 'react';
+// import React, { useState, useEffect } from 'react';
 // import { Container, FilterButton, Profile, SearchApplicantsInput, SeeApplicationButton, StageWrapper, TableRow, TableText, TotalApplicantsBottomText, TotalApplicantsBox, TotalApplicantsDiv, TotalApplicantsTopRight, TotalApplicantsWrapper, TotalApplicantsWrapperBottom, TotalApplicantsWrapperTop, TotalTableContainer, TotalText, Wrapper } from './style';
 // import { totalApplicantsMock } from '../mockData/totalApplicants';
 
@@ -14,7 +14,17 @@
 
 // const label = { inputProps: { 'aria-label': 'Checkbox demo' } };
 
-// const getStageColor = (stage: string) => {
+// interface Applicant {
+//   id: number;
+//   photo: string;
+//   fullName: string;
+//   level: string;
+//   hiringStage: string;
+//   appliedDate: string;
+//   jobRole: string;
+// }
+
+// const getStageColor = (stage: string): string => {
 //   switch(stage) {
 //     case 'Inreview':
 //       return '#E3D3FB';
@@ -31,7 +41,7 @@
 //   }
 // }
 
-// const sortApplicants = (applicants: any, key: any, order: string) => {
+// const sortApplicants = (applicants: Applicant[], key: keyof Applicant, order: string): Applicant[] => {
 //   return [...applicants].sort((a, b) => {
 //     if (a[key] < b[key]) return order === 'asc' ? -1 : 1;
 //     if (a[key] > b[key]) return order === 'asc' ? 1 : -1;
@@ -39,7 +49,7 @@
 //   });
 // }
 
-// const sortLevels = (applicants: any, order: string) => {
+// const sortLevels = (applicants: Applicant[], order: string): Applicant[] => {
 //   const levelOrder = ['Entry', 'Middle', 'Senior', 'Director'];
 //   return [...applicants].sort((a, b) => {
 //     if (levelOrder.indexOf(a.level) < levelOrder.indexOf(b.level)) return order === 'asc' ? -1 : 1;
@@ -48,7 +58,7 @@
 //   });
 // }
 
-// const sortHiringStage = (applicants: any, order: any) => {
+// const sortHiringStage = (applicants: Applicant[], order: string): Applicant[] => {
 //   const stageOrder = ['Accepted', 'Applied', 'Hired', 'Inreview', 'Declined'];
 //   return [...applicants].sort((a, b) => {
 //     if (stageOrder.indexOf(a.hiringStage) < stageOrder.indexOf(b.hiringStage)) return order === 'asc' ? -1 : 1;
@@ -58,26 +68,36 @@
 // }
 
 // function TotalApplicants() {
-//   const [sortedApplicants, setSortedApplicants] = useState(totalApplicantsMock);
-//   const [sortConfig, setSortConfig] = useState({ key: '', order: '' });
+//   const [sortedApplicants, setSortedApplicants] = useState<Applicant[]>(totalApplicantsMock);
+//   const [sortConfig, setSortConfig] = useState<{ key: string, order: string }>({ key: '', order: '' });
+//   const [searchTerm, setSearchTerm] = useState<string>('');
 
-//   const handleSort = (key: string) => {
+//   useEffect(() => {
+//     handleSearch();
+//   }, [searchTerm]);
+
+//   const handleSort = (key: keyof Applicant) => {
 //     let order = 'asc';
 //     if (sortConfig.key === key && sortConfig.order === 'asc') {
 //       order = 'desc';
 //     }
 //     let sortedData;
 //     if (key === 'level') {
-//       sortedData = sortLevels(totalApplicantsMock, order);
+//       sortedData = sortLevels(sortedApplicants, order);
 //     } else if (key === 'hiringStage') {
-//       sortedData = sortHiringStage(totalApplicantsMock, order);
-//     } else if (key === 'appliedDate') {
-//       sortedData = sortApplicants(totalApplicantsMock, key, order);
+//       sortedData = sortHiringStage(sortedApplicants, order);
 //     } else {
-//       sortedData = sortApplicants(totalApplicantsMock, key, order);
+//       sortedData = sortApplicants(sortedApplicants, key, order);
 //     }
 //     setSortedApplicants(sortedData);
 //     setSortConfig({ key, order });
+//   }
+
+//   const handleSearch = () => {
+//     const filteredApplicants = totalApplicantsMock.filter(applicant => 
+//       applicant.fullName.toLowerCase().includes(searchTerm.toLowerCase())
+//     );
+//     setSortedApplicants(filteredApplicants);
 //   }
 
 //   return (
@@ -86,13 +106,18 @@
 //       <Wrapper>
 //         <TotalApplicantsWrapper>
 //           <TotalApplicantsWrapperTop>
-//             <TotalText>Total Applicants : {totalApplicantsMock.length}</TotalText>
+//             <TotalText>Total Applicants : {sortedApplicants.length}</TotalText>
 //             <TotalApplicantsTopRight>
 //               <div style={{display: "flex"}}>
-//                 <SearchApplicantsInput type='text' style={{position: 'relative'}} placeholder='Search Applicants'/>
+//                 <SearchApplicantsInput 
+//                   type='text' 
+//                   value={searchTerm} 
+//                   onChange={(e) => setSearchTerm(e.target.value)}
+//                   style={{position: 'relative'}}
+//                 />
 //                 <img src={searchIcon} alt="" style={{position: 'absolute', top: "277px", marginLeft: "10px"}}/>
 //               </div>
-//               <FilterButton>
+//               <FilterButton onClick={handleSearch}>
 //                 <img src={filterIcon} alt="" />
 //                 <p>Filter</p>
 //               </FilterButton>
@@ -102,23 +127,37 @@
 //           <TotalApplicantsWrapperBottom>
 //             <TotalApplicantsDiv>
 //               <Checkbox {...label} />
-//               <TotalApplicantsBox onClick={() => handleSort('fullName')}>
+//               <TotalApplicantsBox
+//                 onClick={() => handleSort('fullName')}
+//               >
 //                 <TotalApplicantsBottomText>Full Name</TotalApplicantsBottomText>
 //                 <img src={arrowsIcon} alt="" />
 //               </TotalApplicantsBox>
 //             </TotalApplicantsDiv>
 
-//             <TotalApplicantsBox className='level' onClick={() => handleSort('level')}>
+//             <TotalApplicantsBox
+//               className='level'
+//               onClick={() => handleSort('level')}
+             
+//             >
 //               <TotalApplicantsBottomText>Level</TotalApplicantsBottomText>
 //               <img src={arrowsIcon} alt="" />
 //             </TotalApplicantsBox>
 
-//             <TotalApplicantsBox className='stage' onClick={() => handleSort('hiringStage')}>
+//             <TotalApplicantsBox
+//               className='stage'
+//               onClick={() => handleSort('hiringStage')}
+              
+//             >
 //               <TotalApplicantsBottomText>Hiring Stage</TotalApplicantsBottomText>
 //               <img src={arrowsIcon} alt="" />
 //             </TotalApplicantsBox>
 
-//             <TotalApplicantsBox className='date' onClick={() => handleSort('appliedDate')}>
+//             <TotalApplicantsBox
+//               className='date'
+//               onClick={() => handleSort('appliedDate')}
+              
+//             >
 //               <TotalApplicantsBottomText>Applied Date</TotalApplicantsBottomText>
 //               <img src={arrowsIcon} alt="" />
 //             </TotalApplicantsBox>
@@ -246,6 +285,8 @@ function TotalApplicants() {
   const [sortedApplicants, setSortedApplicants] = useState<Applicant[]>(totalApplicantsMock);
   const [sortConfig, setSortConfig] = useState<{ key: string, order: string }>({ key: '', order: '' });
   const [searchTerm, setSearchTerm] = useState<string>('');
+  const [selectAll, setSelectAll] = useState<boolean>(false);
+  const [selectedApplicants, setSelectedApplicants] = useState<Set<number>>(new Set());
 
   useEffect(() => {
     handleSearch();
@@ -275,6 +316,28 @@ function TotalApplicants() {
     setSortedApplicants(filteredApplicants);
   }
 
+  const handleSelectAll = () => {
+    const newSelectAll = !selectAll;
+    setSelectAll(newSelectAll);
+    if (newSelectAll) {
+      const newSelectedApplicants = new Set<number>();
+      sortedApplicants.forEach(applicant => newSelectedApplicants.add(applicant.id));
+      setSelectedApplicants(newSelectedApplicants);
+    } else {
+      setSelectedApplicants(new Set());
+    }
+  }
+
+  const handleCheckboxChange = (id: number) => {
+    const newSelectedApplicants = new Set(selectedApplicants);
+    if (newSelectedApplicants.has(id)) {
+      newSelectedApplicants.delete(id);
+    } else {
+      newSelectedApplicants.add(id);
+    }
+    setSelectedApplicants(newSelectedApplicants);
+  }
+
   return (
     <Container>
       <ActivatedUserNavbar/>
@@ -301,7 +364,11 @@ function TotalApplicants() {
 
           <TotalApplicantsWrapperBottom>
             <TotalApplicantsDiv>
-              <Checkbox {...label} />
+              <Checkbox
+                {...label}
+                checked={selectAll}
+                onChange={handleSelectAll}
+              />
               <TotalApplicantsBox
                 onClick={() => handleSort('fullName')}
               >
@@ -313,7 +380,6 @@ function TotalApplicants() {
             <TotalApplicantsBox
               className='level'
               onClick={() => handleSort('level')}
-             
             >
               <TotalApplicantsBottomText>Level</TotalApplicantsBottomText>
               <img src={arrowsIcon} alt="" />
@@ -322,7 +388,6 @@ function TotalApplicants() {
             <TotalApplicantsBox
               className='stage'
               onClick={() => handleSort('hiringStage')}
-              
             >
               <TotalApplicantsBottomText>Hiring Stage</TotalApplicantsBottomText>
               <img src={arrowsIcon} alt="" />
@@ -330,9 +395,7 @@ function TotalApplicants() {
 
             <TotalApplicantsBox
               className='date'
-              onClick={() => handleSort('appliedDate')}
-              
-            >
+              onClick={() => handleSort('appliedDate')}            >
               <TotalApplicantsBottomText>Applied Date</TotalApplicantsBottomText>
               <img src={arrowsIcon} alt="" />
             </TotalApplicantsBox>
@@ -348,7 +411,11 @@ function TotalApplicants() {
           {sortedApplicants.map((data, key) => (
             <TableRow key={key} style={{ background: key % 2 === 0 ? '#F8F8FD' : '#FFFFFF' }}>
               <TotalApplicantsDiv>
-                <Checkbox {...label} />
+                <Checkbox
+                  {...label}
+                  checked={selectedApplicants.has(data.id)}
+                  onChange={() => handleCheckboxChange(data.id)}
+                />
                 <Profile/>
                 <TableText>{data.fullName}</TableText>
               </TotalApplicantsDiv>
