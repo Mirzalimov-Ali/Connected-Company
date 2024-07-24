@@ -12,6 +12,7 @@ export const Wrapper = styled.div`
     display: flex;
     justify-content: center;
     gap: 15px;
+    margin-bottom: 100px;
 `
 
 export const Left = styled.div`
@@ -287,4 +288,299 @@ export const OpenButton = styled.div`
     line-height: 160%; /* 22.4px */
 
     margin-top: 25px;
+`
+
+
+export const Right = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px 53px;
+    border: 1px solid var(--Lights-Border, #D6DDEB);
+    background: var(--Neutrals-0, #FFF);
+    width: 829px;
+
+    padding-bottom: 100px;
+`
+
+export const RightTop = styled.div`
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+`
+
+export const RightTopLeft = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 40px;
+`
+
+export const RightTopText = styled.p`
+    color: var(--Neutrals-60, var(--gray, #7C8493));
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 25.6px */
+    cursor: pointer;
+`
+
+export const RightTopLine = styled.div`
+    width: 100%;
+    height: 1px;
+    background: var(--Neutrals-20, #D6DDEB);
+`
+
+export const PersonalInfoContainer = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    h3 {
+        color: var(--Neutrals-100, #25324B);
+        font-family: 'Pretendard-Regular';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 160%; /* 28.8px */
+    }
+`
+
+export const AboutMeWrapper = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    p {
+        color: var(--Neutrals-60, var(--gray, #7C8493));
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+    }
+    b {
+        color: var(--Neutrals-100, #25324B);
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 25.6px */
+        width: 672px;
+    }
+`
+
+export const DataRowDiv = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 118px;
+`
+
+export const DataRow = styled.div`
+    display: flex;
+    flex-direction: column;
+    width: 174px;
+
+    p {
+        color: var(--Neutrals-60, var(--gray, #7C8493));
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+    }
+    b {
+        color: var(--Neutrals-100, #25324B);
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 25.6px */
+    }
+    span {
+        color: #A8ADB7;
+    }
+`
+
+export const ProJob = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    margin-top: 49px;
+`
+
+export const BlueBox = styled.div`
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background: var(--Neutrals-10i, #F8F8FD);
+    color: var(--Brands-Primary, #4640DE);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; /* 25.6px */
+    padding: 4px 12px;
+`
+
+export const BlueBoxWrapper = styled.div`
+    display: flex;
+    gap: 4px;
+    min-width: 368px;
+`
+
+export const P = styled.p`
+    color: var(--Neutrals-60, var(--gray, #7C8493));
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; /* 25.6px */
+`
+
+export const Desc = styled.b`
+    color: var(--Neutrals-100, #25324B);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%; /* 25.6px */
+`
+
+export const DataBox = styled.div`
+    display: flex;
+    flex-direction: column;
+`
+
+export const DataWrapper = styled.div`
+    display: flex;
+    gap: 22px;
+`
+
+export const EducationWrapper = styled.div`
+    display: flex;
+    gap: 24px;
+    align-items: start;
+`
+
+export const EducationWrapperLeft = styled.div`
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    b {
+        color: var(--black-main, #161C1C);
+        font-family: 'Pretendard-Regular';
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 25.6px */
+        width: 611px;
+        margin-top: 5px;
+    }
+
+    span {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        width: 349px;
+    }
+`
+
+export const StageLineOne = styled.div`
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+    h3 {
+        color: var(--Neutrals-100, #25324B);
+        font-family: 'Pretendard-Regular';
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 160%; /* 28.8px */
+    }
+`
+
+export const RatingButton = styled.button`
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--Brands-Secondary, #CCCCF5);
+    background: none;
+    cursor: pointer;
+
+    color: var(--pastel-blue, #6E86FF);
+    text-align: center;
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 160%; /* 25.6px */
+
+    width: 149px;
+    height: 50px;
+
+    &:hover {
+        background: gainsboro;
+    }
+`
+
+export const StageWrapper = styled.div`
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    width: 90%;
+`
+
+export const StageBox = styled.div`
+`
+
+export const Stage = styled.div`
+    width: 184.42px;
+    height: 50px;
+    transform: rotate(100deg);
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #F8F8FD;
+
+    color: var(--pastel-blue, #7C8493);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%;
+    
+    transform: skew(-21deg);
+
+    &.left-none {
+        transform: skew(-21deg);
+        transform: skew();
+    }
+`
+
+export const StageText = styled.p`
+    /* transform: skewY(0deg); */
+    transform: skew(20deg);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--pastel-blue, #7C8493);
+    line-height: 160%; /* 25.6px */
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 `

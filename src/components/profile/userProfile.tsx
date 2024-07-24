@@ -1,14 +1,22 @@
-import React from 'react'
-import { Avatar, B, BlueLink, Container, Country, DetailsBox, DetailsWrapper, GrayText, JobWrapper, JobWrapperBottom, JobWrapperDiv, JobWrapperLine, JobWrapperTop, Left, LeftPurple, Name, NameWrapper, OpenButton, ProfileImg, ScheduleButton, ScheduleWrapper, SocialLinksWrapper, Title, Value, Wrapper } from './style'
+import React, { useState } from 'react'
+import { Avatar, B, BlueLink, Container, Country, DetailsBox, DetailsWrapper, GrayText, JobWrapper, JobWrapperBottom, JobWrapperDiv, JobWrapperLine, JobWrapperTop, Left, LeftPurple, Name, NameWrapper, OpenButton, P, ProfileImg, Right, RightTop, RightTopLeft, RightTopLine, RightTopText, ScheduleButton, ScheduleWrapper, SocialLinksWrapper, Title, Value, Wrapper } from './style'
 import ActivatedUserNavbar from '../home/activatedUserNavbar'
 import { useParams } from 'react-router-dom'
 import { totalApplicantsMock } from '../mockData/totalApplicants'
 
 import chatIcon from '../../assets/blue-chat-img.svg'
+import Resume from './Resume'
+import HiringProgress from './hiringProgress'
 
 function UserProfile() {
   const { id } = useParams<{ id: string }>();
   const data = totalApplicantsMock.find((value) => value.id === parseInt(id || '', 10));
+
+  const [selected, setSelected] = useState<boolean>(false);
+
+  const handleTextClick = (text: boolean) => {
+    setSelected(text);
+  }
 
   return (
     <Container>
@@ -150,7 +158,29 @@ function UserProfile() {
               <p>OPEN FOR OPPORTUNITIES</p>
             </OpenButton>
           </div>
-          </Left>
+        </Left>
+
+        <Right>
+          <RightTop>
+            <RightTopLeft>
+              <RightTopText onClick={() => handleTextClick(false)} style={{ color: selected === false ? 'black' : 'var(--Neutrals-60, var(--gray, #7C8493))' }}>Resume</RightTopText>
+              <RightTopText onClick={() => handleTextClick(true)} style={{ color: selected === true ? 'black' : 'var(--Neutrals-60, var(--gray, #7C8493))' }}>Hiring Progress</RightTopText>
+            </RightTopLeft>
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <path d="M7.125 25.875C7.42337 25.875 7.70952 25.9935 7.9205 26.2045C8.13147 26.4155 8.25 26.7016 8.25 27V30.375C8.25 30.582 8.418 30.75 8.625 30.75H27.375C27.4745 30.75 27.5698 30.7105 27.6402 30.6402C27.7105 30.5698 27.75 30.4745 27.75 30.375V27C27.75 26.7016 27.8685 26.4155 28.0795 26.2045C28.2905 25.9935 28.5766 25.875 28.875 25.875C29.1734 25.875 29.4595 25.9935 29.6705 26.2045C29.8815 26.4155 30 26.7016 30 27V30.375C30 31.0712 29.7234 31.7389 29.2312 32.2312C28.7389 32.7234 28.0712 33 27.375 33H8.625C7.92881 33 7.26113 32.7234 6.76884 32.2312C6.27656 31.7389 6 31.0712 6 30.375V27C6 26.7016 6.11853 26.4155 6.3295 26.2045C6.54048 25.9935 6.82663 25.875 7.125 25.875Z" fill="#7C8493"/>
+              <path d="M7.82999 14.955C8.04092 14.7443 8.32686 14.626 8.62499 14.626C8.92311 14.626 9.20905 14.7443 9.41999 14.955L16.875 22.4085V4.125C16.875 3.82663 16.9935 3.54048 17.2045 3.3295C17.4155 3.11853 17.7016 3 18 3C18.2984 3 18.5845 3.11853 18.7955 3.3295C19.0065 3.54048 19.125 3.82663 19.125 4.125V22.4085L26.58 14.955C26.7908 14.7442 27.0768 14.6257 27.375 14.6257C27.6732 14.6257 27.9591 14.7442 28.17 14.955C28.3808 15.1658 28.4993 15.4518 28.4993 15.75C28.4993 16.0482 28.3808 16.3342 28.17 16.545L18.795 25.92C18.584 26.1307 18.2981 26.249 18 26.249C17.7019 26.249 17.4159 26.1307 17.205 25.92L7.82999 16.545C7.61931 16.3341 7.50098 16.0481 7.50098 15.75C7.50098 15.4519 7.61931 15.1659 7.82999 14.955Z" fill="#7C8493"/>
+            </svg>
+          </RightTop>
+          <RightTopLine/>
+
+          {/* {selected ? <HiringProgress/> : <Resume data={data || ""}/>} */}
+          {selected ? (
+            data ? <HiringProgress data={data}/> : <p>No data available</p>
+          ) : (
+            data ? <Resume data={data}/> : <p>No data available</p>  // Handle the case where `data` is undefined
+          )}
+
+        </Right>
       </Wrapper>
     </Container>
   )
