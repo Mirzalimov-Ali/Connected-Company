@@ -1,5 +1,6 @@
 import React from 'react';
-import { RatingButton, Stage, StageBox, StageLineOne, StageText, StageWrapper } from './style';
+import { InterviewStatus, NextButton, P, RatingButton, Stage, StageBox, StageInfoText, StageInfoWrapper, StageLineOne, StageText, StageWrapper } from './style';
+import { Link } from 'react-router-dom';
 
 interface Employee {
   id: number;
@@ -15,9 +16,13 @@ interface HiringProgressProps {
 }
 
 function HiringProgress({ data }: HiringProgressProps) {
-  console.log("Current stage: ", data.hiringStage);
-
   const currentStage = data.hiringStage;
+
+
+  const stages = ["Applied", "Accepted", "Interview", "Hired", "Declined"];
+
+  const currentStageIndex = stages.indexOf(currentStage);
+  
   return (
     <div>
       <StageLineOne>
@@ -32,8 +37,8 @@ function HiringProgress({ data }: HiringProgressProps) {
 
       <StageWrapper>
         <StageBox>
-          <Stage style={{ background: currentStage === "Applied" ? "#6E86FF" : ""}}>
-            <StageText style={{color: currentStage === "Applied" ? "#fff" : ""}}>Applied</StageText>
+          <Stage className='left-none' style={{ background: currentStage === "Applied" ? "#6E86FF" : ""}}>
+            <StageText className='left-none' style={{color: currentStage === "Applied" ? "#fff" : ""}}>Applied</StageText>
           </Stage>
         </StageBox>
 
@@ -50,12 +55,38 @@ function HiringProgress({ data }: HiringProgressProps) {
         </StageBox>
 
         <StageBox>
-          <Stage style={{ background: (currentStage === "Hired" || currentStage === "Declined") ? "#6E86FF" : ""}}>
-            <StageText style={{color: (currentStage === "Hired" || currentStage === "Declined") ? "#fff" : ""}}>Hired / Declined</StageText>
+          <Stage className='right-none' style={{ background: (currentStage === "Hired" || currentStage === "Declined") ? "#6E86FF" : ""}}>
+            <StageText className='right-none' style={{color: (currentStage === "Hired" || currentStage === "Declined") ? "#fff" : ""}}>Hired / Declined</StageText>
           </Stage>
         </StageBox>
       </StageWrapper>
-    </div>
+
+      <StageInfoText>Stage Info</StageInfoText>
+
+      <StageInfoWrapper style={{marginBottom: "16px"}}>
+        <div style={{width: "267px"}}>
+          <P>Interview Date</P>
+          <b>10 - 13 July 2024</b>
+        </div>
+        <div>
+          <P>Interview Status</P>
+          <InterviewStatus>On Progress</InterviewStatus>
+        </div>
+      </StageInfoWrapper>
+
+      <StageInfoWrapper>
+        <div>
+          <P>Interview Location</P>
+          <b>Silver Crysta Room, Nomad Office <br />
+          3517 W. Gray St. Utica, <br /> Pennsylvania 57867</b>
+        </div>
+        <div>
+          <P>Assigned to</P>
+        </div>
+      </StageInfoWrapper>
+
+      <NextButton>Move To Next Step</NextButton>
+      </div>
   );
 }
 

@@ -539,8 +539,8 @@ export const StageWrapper = styled.div`
     width: 90%;
 `
 
-export const StageBox = styled.div`
-`
+export const StageBox = styled.div``
+
 
 export const Stage = styled.div`
     width: 184.42px;
@@ -564,23 +564,92 @@ export const Stage = styled.div`
     transform: skew(-21deg);
 
     &.left-none {
-        transform: skew(-21deg);
-        transform: skew();
+        transform: none;
+    }
+
+    &.right-none {
+        transform: none;
     }
 `
 
 export const StageText = styled.p`
-    /* transform: skewY(0deg); */
     transform: skew(20deg);
     font-family: 'Pretendard-Regular';
     font-size: 16px;
     font-weight: 600;
     color: var(--pastel-blue, #7C8493);
-    line-height: 160%; /* 25.6px */
+    line-height: 160%;
     text-align: center;
     width: 100%;
     height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
+
+    &.left-none {
+        transform: none;
+    }
+
+    &.right-none {
+        transform: none;
+    }
+`
+
+export const StageInfoWrapper = styled.div`
+    display: flex;
+    gap: 53px;
+`
+
+export const StageInfoText = styled.h4`
+    color: var(--Neutrals-100, #25324B);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 25.6px */
+
+    margin: 20px 0 8px 0;
+`
+
+export const InterviewStatus = styled.div`
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 80px;
+    background: var(--green-light, #CDE8BF);
+
+    color: var(--black-main, #161C1C);
+    font-family: 'Pretendard-Regular';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 22.4px */
+`
+
+export const NextButton = styled.button`
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 189px;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px solid var(--Brands-Secondary, #CCCCF5);
+    background: var(--Neutrals-10i, #F8F8FD);
+    cursor: pointer;
+
+    color: rgba(110, 134, 255, 0.50);
+    text-align: center;
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 160%; /* 25.6px */
+
+    margin-top: 24px;
+
+    &:hover {
+        background: rgb(110, 134, 255);
+        color: white;
+    }
 `
