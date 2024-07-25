@@ -23,6 +23,10 @@ export const TotalApplicantsWrapper = styled.div`
     background: var(--Neutrals-0, #FFF);
     height: 163px;
     user-select: none;
+
+    @media only screen and (max-width: 1130px) {
+        width: 927px;
+    }
 `
 
 export const TotalApplicantsWrapperTop = styled.div`
@@ -143,6 +147,10 @@ export const TotalTableContainer = styled.table`
     flex-direction: column;
     width: 1119px;
     border: 1px solid var(--Lights-Border, #D6DDEB);
+
+    @media only screen and (max-width: 1130px) {
+        width: 927px;
+    }
 `
 
 export const TableRow = styled.div`

@@ -8,6 +8,7 @@ import JobDescription from './components/PostingJobs/jobDescription'
 import JobBenefit from './components/PostingJobs/jobBenefits'
 import TotalApplicants from './components/totalApplicants/totalApplicants'
 import UserProfile from './components/profile/userProfile'
+import CompanyProfile from './components/companyProfile/companyProfile'
 
 function RouterComponent() {
   return (
@@ -21,6 +22,7 @@ function RouterComponent() {
           <Route path='/job-postings/step3' element={<JobBenefit />}/>
           <Route path='/total-applicants' element={<TotalApplicants />}/>
           <Route path='/user/:id' element={<UserProfile />}/>
+          <Route path='/profile' element={<CompanyProfile />}/>
       </Routes>
     </div>
   )

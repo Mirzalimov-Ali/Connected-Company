@@ -183,14 +183,21 @@ export const WelcomeBoxButton = styled.button`
     border: none;
     cursor: pointer;
     transition: 0.2s ease;
-    &:hover{
+    /* &:hover{
         transform: translateY(0);
-        /* background: linear-gradient(to left, #ceb6f369 5%, #8f56e5 90%);   */
         background: linear-gradient(to left, rgb(110, 205, 179) 5%, #8f56e5 90%);  
         box-shadow: 5px 0px 10px 0px #00000021;
-        transition: 0.3s;
+        transition: 1s;
         gap: 10px;
         color: black;
+    } */
+
+    &:hover {
+        background: #6E86FF;
+        color: #fff;
+        svg > path {
+            stroke: #fff;
+        }
     }
 
     @media only screen and (max-width: 450px) {
@@ -569,7 +576,7 @@ export const AllAplicationsButton = styled.button`
         transform: translateY(0);
         background: linear-gradient(to left, #ceb6f369 5%, #8f56e5 90%);  
         box-shadow: 5px 0px 10px 0px #00000021;
-        transition: 0.3s;
+        transition: 1s;
         gap: 60px;
     }
 
@@ -1004,7 +1011,7 @@ export const ChartDate = styled.div`
 export const ChartColorData = styled.div`
     display: flex;
     gap: 29px;
-    margin-top: 8px;
+    margin: auto;
     div {
         display: flex;
         align-items: center;
