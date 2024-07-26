@@ -13,7 +13,7 @@ export const Wrapper = styled.div`
     justify-content: center;
     gap: 15px;
     margin-bottom: 100px;
-`
+`   
 
 export const Left = styled.div`
     width: 275px;
@@ -287,7 +287,8 @@ export const OpenButton = styled.div`
     font-weight: 600;
     line-height: 160%; /* 22.4px */
 
-    margin-top: 25px;
+    /* margin-top: 25px; */
+    /* margin-bottom: 30px; */
 `
 
 
@@ -301,6 +302,10 @@ export const Right = styled.div`
     width: 829px;
 
     padding-bottom: 100px;
+
+    @media only screen and (max-width: 1130px) {
+        width: 638px;
+    }
 `
 
 export const RightTop = styled.div`
@@ -369,6 +374,12 @@ export const AboutMeWrapper = styled.div`
         line-height: 160%; /* 25.6px */
         width: 672px;
     }
+    
+    @media only screen and (max-width: 1130px) {
+        b {
+            width: 456px;
+        }
+    }
 `
 
 export const DataRowDiv = styled.div`
@@ -410,26 +421,67 @@ export const ProJob = styled.div`
     margin-top: 49px;
 `
 
+// export const BlueBox = styled.div`
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     border-radius: 8px;
+//     background: var(--Neutrals-10i, #F8F8FD);
+//     color: var(--Brands-Primary, #4640DE);
+//     font-family: 'Pretendard-Regular';
+//     font-size: 16px;
+//     font-style: normal;
+//     font-weight: 400;
+//     line-height: 160%; /* 25.6px */
+//     padding: 4px 12px;
+
+//     @media only screen and (max-width: 1130px) {
+//         width: 100px;
+//     }
+// `
+
+// export const BlueBoxWrapper = styled.div`
+//     display: flex;
+//     gap: 4px;
+//     min-width: 368px;
+
+//     @media only screen and (max-width: 1130px) {
+//         display: grid;
+//         grid-template-columns: repeat(2, 1fr);
+//     }
+// `
+
 export const BlueBox = styled.div`
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 8px;
-    background: var(--Neutrals-10i, #F8F8FD);
-    color: var(--Brands-Primary, #4640DE);
-    font-family: 'Pretendard-Regular';
-    font-size: 16px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 160%; /* 25.6px */
-    padding: 4px 12px;
-`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: var(--Neutrals-10i, #F8F8FD);
+  color: var(--Brands-Primary, #4640DE);
+  font-family: 'Pretendard-Regular';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 25.6px */
+  padding: 4px 12px;
+  /* width: auto; */
+
+  @media only screen and (max-width: 1130px) {
+    width: 120px;
+  }
+`;
 
 export const BlueBoxWrapper = styled.div`
-    display: flex;
-    gap: 4px;
-    min-width: 368px;
-`
+  display: flex;
+  gap: 4px;
+  min-width: 368px;
+
+  @media only screen and (max-width: 1130px) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    min-width: 200px;
+  }
+`;
 
 export const P = styled.p`
     color: var(--Neutrals-60, var(--gray, #7C8493));
@@ -479,6 +531,12 @@ export const EducationWrapperLeft = styled.div`
         line-height: 160%; /* 25.6px */
         width: 611px;
         margin-top: 5px;
+    }
+
+    @media only screen and (max-width: 1130px) {
+        b {
+            width: 328px;
+        }
     }
 
     span {
@@ -569,6 +627,10 @@ export const Stage = styled.div`
 
     &.right-none {
         transform: none;
+    }
+
+    @media only screen and (max-width: 1130px) {
+        width: 131px;
     }
 `
 

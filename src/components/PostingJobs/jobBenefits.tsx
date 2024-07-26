@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { AddBenefitButton, CloseIcon, Grid, GridBox, GridBoxBottom, GridBoxTop, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, SalaryRight, StepTextWrapper, StepWrapper, StepWrapperMini, Title, VerticalLine } from './style';
+import { AddBenefitButton, CloseIcon, Grid, GridBox, GridBoxBottom, GridBoxTop, InformationBox, InformationCircle, InformationDesc, InformationDiv, InformationTextWrapper, InformationTitle, InformationWrapper, InformationWrapperLeft, Line, NextStep, PostJobContainer, PostJobMiniWrapper, PostJobWrapper, SalaryRight, StepTextWrapper, StepWrapper, StepWrapperMini, Title, VerticalLine, WorkingImg, WorkingImgWrapper } from './style';
 import ActivatedUserNavbar from '../home/activatedUserNavbar';
 import InformationImg from '../../assets/jobInformation-icon.svg';
 import jobDescription from '../../assets/active-job-description-icon.svg';
@@ -10,6 +10,14 @@ import HealthIcon from '../../assets/Health-icon.svg';
 import vacationIcon from '../../assets/vacation-icon.svg';
 import developmentIcon from '../../assets/development-icon.svg';
 import closeIcon from '../../assets/close-icon-black.svg';
+import { ButtonWrapper, EditButton, SpaceBetween } from '../companyProfile/style';
+
+import edit from '../../assets/edit-icon.svg'
+import plus from '../../assets/blue-add-icon.svg'
+
+import workingImg from '../../assets/working-img-2.png'
+import workingImg2 from '../../assets/working-img.png'
+
 
 const benefitsData = [
   {
@@ -127,6 +135,26 @@ function JobBenefit() {
               </div>
             </InformationWrapper>
             <Line />
+
+            <WorkingImgWrapper>
+              <SpaceBetween>
+                <h3>Working at URconnection</h3>
+                <ButtonWrapper>
+                  <EditButton><img src={plus} alt="" /></EditButton>
+                  <EditButton><img src={edit} alt="" /></EditButton>
+                </ButtonWrapper>
+              </SpaceBetween>
+              <WorkingImg>
+                <img src={workingImg} alt="" />
+                <img src={workingImg2} alt="" />
+                <img src={workingImg} alt="" />
+                <img src={workingImg2} alt="" />
+                <img src={workingImg} alt="" />
+                <img src={workingImg2} alt="" />
+              </WorkingImg>
+            </WorkingImgWrapper>
+
+
           </InformationDiv>
           <div style={{ display: "flex", justifyContent: "end", marginBottom: "100px", marginTop: "30px", gap: "20px" }}>
             <NextStep onClick={handleClick}>Previous</NextStep>

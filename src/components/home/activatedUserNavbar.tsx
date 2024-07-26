@@ -167,7 +167,7 @@ function ActivatedUserNavbar() {
                                             </ProfileWrapperMini>
                                         </Link>
                                         <Link
-                                            to={"/application"}
+                                            to={"/job-statistics"}
                                             style={{ textDecoration: 'none' }}
                                             onClick={handleProfileLinkClick}
                                         >

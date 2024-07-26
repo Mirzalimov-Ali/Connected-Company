@@ -645,3 +645,15 @@ export const ConditionBox = styled.div`
         line-height: 160%; /* 25.6px */
     }
 `
+
+export const WorkingImgWrapper = styled.div`
+    @media only screen and (max-width: 1130px) {
+        display: none;
+    }
+`
+
+export const WorkingImg = styled.div`
+    display: grid;
+    grid-template-columns: repeat(2, 0fr);
+    gap: 12px;
+`

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
 
 * {
   margin: 0;
@@ -16,12 +16,12 @@ img {
 }
 
 @font-face {
-  font-family: 'Pretendard-Regular';
-  src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+  font-family: "Pretendard-Regular";
+  src: url("https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff")
+    format("woff");
   font-weight: 500;
   font-style: normal;
 }
-
 
 /* Chart */
 .css-1k2u9zb-MuiChartsAxis-root {
@@ -30,14 +30,14 @@ img {
 
 .css-1u0lry5-MuiChartsLegend-root {
   display: none !important;
-} 
+}
 
 .css-3dcfwk-MuiBarElement-root {
-  fill: #E3D3FB !important;
+  fill: #e3d3fb !important;
 }
 
 .css-1qdzy9k-MuiBarElement-root {
-  fill: #C4DFDD !important;
+  fill: #c4dfdd !important;
 }
 
 .css-m5rwh5-MuiBarLabel-root {
@@ -48,19 +48,19 @@ img {
   display: none !important;
 }
 
-
 /* CheckBox */
-.css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.Mui-checked, .css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+.css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+.css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
   color: green !important;
 }
 
 .css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root {
-  color: #D6DDEB !important;
+  color: #d6ddeb !important;
 }
 
 .css-j204z7-MuiFormControlLabel-root .MuiFormControlLabel-label {
-  color: var(--Neutrals-80, #515B6F) !important;
-  font-family: 'Pretendard-Regular' !important;
+  color: var(--Neutrals-80, #515b6f) !important;
+  font-family: "Pretendard-Regular" !important;
   font-size: 16px !important;
   font-style: normal !important;
   font-weight: 400 !important;
@@ -73,11 +73,11 @@ img {
 
 /* Slider */
 .css-188mx6n-MuiSlider-root {
-  color: #6E86FF !important;
+  color: #6e86ff !important;
 }
 
 .css-7o8aqz-MuiSlider-rail {
-  background-color: #D6DDEB !important;
+  background-color: #d6ddeb !important;
 }
 
 /* Select */
@@ -85,7 +85,6 @@ img {
   width: 314px !important;
   height: 50px !important;
 }
-
 
 /* Input */
 .editor-container {
@@ -121,11 +120,11 @@ img {
 
 .big-input p {
   color: var(--Neutrals-40, black) !important;
-  font-family: 'Pretendard-Regular' !important;
+  font-family: "Pretendard-Regular" !important;
   font-size: 16px !important;
   font-style: normal !important;
   font-weight: 400 !important;
-  line-height: 160% !important; 
+  line-height: 160% !important;
 }
 
 .ql-toolbar.ql-snow .ql-formats:last-child {
@@ -133,11 +132,8 @@ img {
 }
 
 .ql-editor {
-  background: #F8F8FD;
+  background: #f8f8fd;
 }
-
-
-
 
 @media only screen and (max-width: 1130px) {
   .chart {

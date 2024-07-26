@@ -8,11 +8,18 @@ export const Container = styled.div`
 `
 
 export const Wrapper = styled.div`
-    margin: 100px 0;
+    margin: 100px auto;
 
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    background: #FFF;
+    width: 1120px;
+
+    @media only screen and (max-width: 1130px) {
+        width: 928px;
+    }
 `
 
 export const CompanyData = styled.div`
@@ -23,6 +30,10 @@ export const CompanyData = styled.div`
     gap: 24px;
     background: var(--Neutrals-0, #FFF);
     box-shadow: 0px -1px 0px 0px #D6DDEB inset;
+
+    @media only screen and (max-width: 1130px) {
+        width: 928px;
+    }
 `
 
 export const CompanyData_Left = styled.div` 
@@ -71,7 +82,7 @@ export const CompanyTitle = styled.h1`
 export const CompanyData_Right_LineOne = styled.div`
     display: flex;
     align-items: center;
-    width: 140%;
+    width: 100%;
     justify-content: space-between;
 `
 
@@ -145,7 +156,7 @@ export const P = styled.p`
     line-height: 160%; /* 25.6px */
 
     &.long {
-        width: 1062px;
+        width: 100%;
         margin-top: 21.5px;
     }
 `
@@ -171,6 +182,10 @@ export const Wrapper2 = styled.div`
     flex-direction: column;
     gap: 32px;
     padding: 24px 32px;
+
+    @media only screen and (max-width: 1130px) {
+        width: 928px;
+    }
 `
 
 export const Line = styled.div`
@@ -262,6 +277,9 @@ export const BenefitBox = styled.div`
     }
     p {
         width: 333px;
+        @media only screen and (max-width: 1130px) {
+            width: 277px;
+        }
     }
     img {
         width: 48px;
@@ -299,13 +317,16 @@ export const PositionItem = styled.div`
     width: 100%;
     height: 143px;
     border-radius: 12px;
-    background: var(--Neutrals-0, #FFF);
     box-shadow: var(--sds-size-depth-0) var(--sds-size-depth-400) var(--sds-size-depth-400) var(--sds-size-depth-negative-200) var(--sds-color-black-200), var(--sds-size-depth-0) var(--sds-size-depth-100) var(--sds-size-depth-100) var(--sds-size-depth-negative-100) var(--sds-color-black-100);
 
     display: flex;
     gap: 24px;
     padding: 24px;
     align-items: start;
+
+    border-radius: 12px;
+    border: 1px solid #D6DDEB;
+    background: var(--Neutrals-0, #FFF);
 `
 
 export const Position_Right = styled.div`

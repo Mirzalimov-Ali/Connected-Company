@@ -31,7 +31,7 @@ function HiringProgress({ data }: HiringProgressProps) {
           <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
             <path d="M16.3332 7.0835L10.4998 12.9168L4.6665 7.0835" stroke="#6E86FF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
-          Give Rating
+          Choose Status
         </RatingButton>
       </StageLineOne>
 

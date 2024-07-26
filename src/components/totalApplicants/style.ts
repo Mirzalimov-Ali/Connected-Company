@@ -26,6 +26,9 @@ export const TotalApplicantsWrapper = styled.div`
 
     @media only screen and (max-width: 1130px) {
         width: 927px;
+    }    
+    @media only screen and (max-width: 950px) {
+        width: 90%;
     }
 `
 
@@ -34,6 +37,13 @@ export const TotalApplicantsWrapperTop = styled.div`
     justify-content: space-between;
     align-items: center;
     padding: 24px 32px;
+
+    @media only screen and (max-width: 800px) {
+        flex-direction: column;
+        align-items: start;
+        gap: 29px;
+    }
+
 `
 
 export const TotalText = styled.p`
@@ -44,11 +54,21 @@ export const TotalText = styled.p`
     font-style: normal;
     font-weight: 600;
     line-height: 120%; /* 28.8px */
+
+    @media only screen and (max-width: 800px) {
+        text-align: start;
+    }
 `
 
 export const TotalApplicantsTopRight = styled.div`
     display: flex;
     gap: 6px;
+
+    @media only screen and (max-width: 800px) {
+        .img {
+            top: 338px !important;
+        }
+    }
 `
 
 export const SearchApplicantsInput = styled.input`
@@ -72,6 +92,10 @@ export const SearchApplicantsInput = styled.input`
     background: var(--Neutrals-0, #FFF);
     *:focus {
         outline-style: groove;
+    }
+
+    @media only screen and (max-width: 550px) {
+        width: 100%;
     }
 `
 
@@ -104,6 +128,10 @@ export const TotalApplicantsWrapperBottom = styled.div`
     height: 61px;
     border: 1px solid var(--Lights-Border, #D6DDEB);
     padding: 0 16px;
+
+    @media only screen and (max-width: 950px) {
+        display: none;
+    }
 `
 
 export const TotalApplicantsBottomText = styled.p`
@@ -120,6 +148,10 @@ export const TotalApplicantsDiv = styled.div`
     align-items: center;
     gap: 24px;
     width: 300px;
+
+    @media only screen and (max-width: 950px) {
+        width: 80px;
+    }
 `
 
 export const TotalApplicantsBox = styled.div`
@@ -139,6 +171,27 @@ export const TotalApplicantsBox = styled.div`
     &.role {
         width: 170px;
     }
+
+    @media only screen and (max-width: 1130px) {
+        &.level {
+            width: 111px;
+        }
+    }
+
+    @media only screen and (max-width: 950px) {
+        &.date {
+            display: none;
+        }
+        &.role {
+            display: none;
+        }
+        &.level {
+            display: none;
+        }
+        &.stage {
+            display: none;
+        }
+    }
     cursor: pointer;
 `
 
@@ -151,6 +204,54 @@ export const TotalTableContainer = styled.table`
     @media only screen and (max-width: 1130px) {
         width: 927px;
     }
+
+    @media only screen and (max-width: 950px) {
+        width: 85%;
+        .checkbox {
+            display: none;
+        }
+    }
+`
+
+export const MobileTableRow = styled.div`
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+
+    @media only screen and (max-width: 950px) {
+        display: flex;
+    }
+`
+
+export const MobileTableRowName = styled.b` 
+    color: var(--Neutrals-100, #25324B);
+    font-family: 'Pretendard-Regular';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%; /* 25.6px */
+`
+
+export const MobileTableRowDiv = styled.div`
+    display: flex;
+    align-items: center;
+    gap: 8px;
+`
+
+export const MobileLevel = styled.div`
+    display: flex;
+    padding: 4px 19px 4px 10px;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid var(--Neutrals-20, #D6DDEB);
+    width: 140px;
+
+    color: var(--Neutrals-100, #25324B);
+    font-family: 'Epilogue';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%; /* 22.4px */
 `
 
 export const TableRow = styled.div`
@@ -166,6 +267,11 @@ export const Profile = styled.div`
     min-height: 40px;
     border-radius: 50%;
     background: gainsboro;
+
+    @media only screen and (max-width: 950px) {
+        min-width: 64px;
+        min-height: 64px;
+    }
 `
 
 export const TableText = styled.p`
@@ -175,6 +281,12 @@ export const TableText = styled.p`
     font-style: normal;
     font-weight: 500;
     line-height: 160%; /* 25.6px */
+
+    @media only screen and (max-width: 950px) {
+        &.name-none {
+            display: none;
+        }
+    }
 `
 
 export const StageWrapper = styled.div`
@@ -202,4 +314,8 @@ export const SeeApplicationButton = styled.button`
     cursor: pointer;
     width: 170px;
     height: 53px;
+
+    @media only screen and (max-width: 950px) {
+        display: none;
+    }
 `
