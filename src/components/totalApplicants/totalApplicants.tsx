@@ -288,7 +288,7 @@ const sortApplicants = (
 };
 
 const sortLevels = (applicants: Applicant[], order: string): Applicant[] => {
-  const levelOrder = ["Entry", "Middle", "Senior", "Director"];
+  const levelOrder = ["A Level / Entry", "B Level / Middle", "C Level / Senior", "Director"];
   return [...applicants].sort((a, b) => {
     if (levelOrder.indexOf(a.level) < levelOrder.indexOf(b.level))
       return order === "asc" ? -1 : 1;
